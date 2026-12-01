@@ -3496,10 +3496,17 @@ PDC_Client_transfer_request(hg_bulk_t *bulk_handle, void *buf, pdcid_t obj_id, u
         pdc_dg_t *  an_dg    = PDCan_get_dg(an_dg_id);
         PDC_VECTOR *an_maps  = PDCan_get_client_dg_mappings(an_dg_id);
 
-        if (an_dg == NULL)
-            PGOTO_ERROR(FAIL, "analysis dg was NULL");
-
-        in.an_pkg.json_filepath = (hg_string_t)an_dg->data;
+        if (an_dg == NULL) {
+            /* The graph handle was closed: send this request without
+             * analysis info, as the PDC TF path does. The server keeps the
+             * bindings it already received (PDCan_close_dg does not affect
+             * server-side state). */
+            LOG_DEBUG("Analysis graph %" PRIu64 " attached to this region was closed; sending without it\n",
+                      (uint64_t)an_dg_id);
+            an_maps = NULL;
+        }
+        else
+            in.an_pkg.json_filepath = (hg_string_t)an_dg->data;
 
         uint32_t             n       = 0;
         PDC_VECTOR_ITERATOR *an_iter = an_maps != NULL ? pdc_vector_iterator_new(an_maps) : NULL;
