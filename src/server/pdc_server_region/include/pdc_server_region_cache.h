@@ -25,10 +25,10 @@ extern int close_time_g;
 
 pthread_mutex_t pdc_obj_cache_list_mutex;
 
-int   PDC_region_server_cache_init();
-int   PDC_region_server_cache_finalize();
-int   PDC_region_cache_flush_all();
-int   PDC_region_cache_flush(uint64_t obj_id);
+int PDC_region_server_cache_init();
+int PDC_region_server_cache_finalize();
+int PDC_region_cache_flush_all();
+int PDC_region_cache_flush(uint64_t obj_id);
 /* PDC_region_cache_flush for a caller that already holds pdc_obj_cache_list_mutex. */
 int   PDC_region_cache_flush_locked(uint64_t obj_id);
 int   PDC_region_fetch(uint64_t obj_id, int obj_ndim, const uint64_t *obj_dims,
