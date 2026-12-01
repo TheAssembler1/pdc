@@ -90,6 +90,18 @@ PDCan_get_graph_path(uint32_t graph_id)
  *    the redundant flush avoids that reentrancy entirely. */
 static bool an_eager_exec_in_progress_g = false;
 
+/* Set for the duration of a read-triggered PDCan_exec_graph call (see
+ * PDC_Server_data_io_region_analysis) to the object being read, else 0.
+ * That read sets an_eager_exec_in_progress_g too, so the output persisted
+ * by the exec doesn't trigger another eager pass, but unlike the write
+ * hook its leaf inputs are NOT already on disk: they may only be in the
+ * write-back cache, so PDCan_exec_graph must still flush them. Such a read
+ * always runs inside PDC_transfer_request_data_read_from, which holds
+ * pdc_obj_cache_list_mutex, so the flush must not take it again. The object
+ * being read is skipped: PDC_region_fetch already flushed it before falling
+ * through to the storage read that got us here. */
+static uint64_t an_read_exec_obj_id_g = 0;
+
 /* Pairs a binding (input or output) with the graph entry it belongs to, so
  * the reverse index can hand both back to the read/write-path hooks in one
  * lookup. */
@@ -722,9 +734,10 @@ PDCan_exec_graph(pdc_an_dg_entry_t *entry, char **target_state_names, int num_ta
              * itself run nested inside that same wrapper's locked section
              * (this exec is often triggered as the fallback of an outer
              * PDC_region_fetch, e.g. for the output object being read),
-             * and its mutex isn't recursive -- calling it again here would
-             * self-deadlock. PDC_region_cache_flush() takes no lock, so
-             * it's always safe to call directly.
+             * and its mutex isn't recursive. PDC_region_cache_flush()
+             * takes that same mutex too, so a read-triggered exec (where
+             * the read wrapper already holds it) must use
+             * PDC_region_cache_flush_locked() instead.
              *
              * Skip it, though, when this exec was itself triggered by a
              * write's post-write hook (an_eager_exec_in_progress_g): the
@@ -735,7 +748,11 @@ PDCan_exec_graph(pdc_an_dg_entry_t *entry, char **target_state_names, int num_ta
              * up this same call stack -- see the comment on
              * an_eager_exec_in_progress_g. */
 #ifdef PDC_SERVER_CACHE
-            if (!an_eager_exec_in_progress_g)
+            if (an_read_exec_obj_id_g != 0) {
+                if (binding->obj_id != an_read_exec_obj_id_g)
+                    PDC_region_cache_flush_locked(binding->obj_id);
+            }
+            else if (!an_eager_exec_in_progress_g)
                 PDC_region_cache_flush(binding->obj_id);
 #endif
             if (PDC_Server_transfer_request_io(binding->obj_id, binding->obj_ndim, binding->obj_dims,
@@ -1055,10 +1072,13 @@ PDC_Server_data_io_region_analysis(uint64_t obj_id, int obj_ndim, const uint64_t
         char *targets[1];
         targets[0] = binding->state_name;
 
-        bool was_in_progress        = an_eager_exec_in_progress_g;
+        bool     was_in_progress    = an_eager_exec_in_progress_g;
+        uint64_t was_read_obj_id    = an_read_exec_obj_id_g;
         an_eager_exec_in_progress_g = true;
+        an_read_exec_obj_id_g       = obj_id;
         perr_t exec_ret = PDCan_exec_graph(entry, targets, 1, binding->ndim, binding->offset, binding->size);
         an_eager_exec_in_progress_g = was_in_progress;
+        an_read_exec_obj_id_g       = was_read_obj_id;
 
         if (exec_ret != SUCCEED)
             PGOTO_ERROR(FAIL, "Failed to compute analysis output \"%s\"\n", binding->state_name);

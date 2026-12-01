@@ -834,8 +834,6 @@ PDC_region_cache_flush(uint64_t obj_id)
 {
     FUNC_ENTER(NULL);
 
-    pdc_obj_cache *obj_cache = NULL, *obj_cache_iter;
-
     /* PDC_region_cache_clock_cycle (the background flush thread) takes
      * pdc_obj_cache_list_mutex around its own call to
      * PDC_region_cache_flush_by_pointer for this same obj_cache -- this
@@ -847,6 +845,18 @@ PDC_region_cache_flush(uint64_t obj_id)
      * (observed as a segfault dereferencing a freed region_cache_iter
      * node). */
     pthread_mutex_lock(&pdc_obj_cache_list_mutex);
+    int ret_value = PDC_region_cache_flush_locked(obj_id);
+    pthread_mutex_unlock(&pdc_obj_cache_list_mutex);
+
+    FUNC_LEAVE(ret_value);
+}
+
+int
+PDC_region_cache_flush_locked(uint64_t obj_id)
+{
+    FUNC_ENTER(NULL);
+
+    pdc_obj_cache *obj_cache = NULL, *obj_cache_iter;
 
     obj_cache_iter = obj_cache_list;
     while (obj_cache_iter != NULL) {
@@ -856,13 +866,10 @@ PDC_region_cache_flush(uint64_t obj_id)
         }
         obj_cache_iter = obj_cache_iter->next;
     }
-    if (obj_cache == NULL) {
-        pthread_mutex_unlock(&pdc_obj_cache_list_mutex);
+    if (obj_cache == NULL)
         FUNC_LEAVE(1);
-    }
 
     PDC_region_cache_flush_by_pointer(obj_id, obj_cache, 0);
-    pthread_mutex_unlock(&pdc_obj_cache_list_mutex);
     FUNC_LEAVE(0);
 }
 
