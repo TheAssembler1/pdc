@@ -1,3 +1,4 @@
+#include <inttypes.h>
 #include <string.h>
 #include <stdlib.h>
 #include <math.h>
@@ -380,10 +381,10 @@ PDCan_store_attach_mapping(char *json_filepath, char *state_name, pdcid_t obj_id
     pdc_an_state_t *state = PDCan_dg_get_state(entry->dg, state_name);
     if (state == NULL)
         PGOTO_ERROR(FAIL, "State \"%s\" not found in analysis graph \"%s\"\n", state_name, json_filepath);
-    if (state->persistence == PDC_AN_TRANSIENT)
+    if (!PDCan_state_is_attachable(state))
         PGOTO_ERROR(FAIL,
-                    "Cannot attach a region to transient state \"%s\"; transient states have no "
-                    "addressable object\n",
+                    "Cannot attach a region to transient state \"%s\"; only persistent states and lazy "
+                    "transient outputs (views) can be attached\n",
                     state_name);
 
     /* A *different* object attaching to the exact same (state_name,
@@ -659,14 +660,22 @@ an_update_exec_time(pdc_an_func_variant_t *v, double projected_time, const char 
     v->cur_exec_avg_time_index = (v->cur_exec_avg_time_index + 1) % NUM_TF_FUNC_TIMES;
 }
 
-perr_t
-PDCan_exec_graph(pdc_an_dg_entry_t *entry, char **target_state_names, int num_targets, uint8_t ref_ndim,
-                 const uint64_t *ref_offset, const uint64_t *ref_size)
+/*
+ * PDCan_exec_graph, plus: if copy_state is not NULL, the buffer computed
+ * for that state is copied into copy_buf (copy_bytes long) before it is
+ * freed. That is how a view (see PDCan_state_is_view) hands its result to
+ * the read that triggered it without writing it anywhere.
+ */
+static perr_t
+an_exec_graph(pdc_an_dg_entry_t *entry, char **target_state_names, int num_targets, uint8_t ref_ndim,
+              const uint64_t *ref_offset, const uint64_t *ref_size, const char *copy_state, void *copy_buf,
+              uint64_t copy_bytes)
 {
     FUNC_ENTER(NULL);
 
     perr_t    ret_value = SUCCEED;
     pdc_dg_t *dg        = entry->dg;
+    bool      copied    = false;
 
     PDC_VECTOR *needed_funcs = pdc_vector_create(8, 2.0);
     PDC_VECTOR *exec_order   = pdc_vector_create(8, 2.0);
@@ -860,6 +869,15 @@ PDCan_exec_graph(pdc_an_dg_entry_t *entry, char **target_state_names, int num_ta
                 binding->materialized = true;
             }
 
+            if (copy_state != NULL && !strcmp(out_name, copy_state)) {
+                uint64_t bytes = PDCtf_get_pdc_region_t_bytes(output_regions[o]);
+                if (bytes != copy_bytes)
+                    PGOTO_ERROR(FAIL, "View \"%s\" produced %" PRIu64 " bytes, but %" PRIu64 " were read\n",
+                                out_name, bytes, copy_bytes);
+                memcpy(copy_buf, output_bufs[o], bytes);
+                copied = true;
+            }
+
             pdc_vector_add(scratch_names, strdup(out_name));
             pdc_vector_add(scratch_bufs, output_bufs[o]);
             pdc_tf_region_t *stored_region = PDC_malloc(sizeof(pdc_tf_region_t));
@@ -872,6 +890,9 @@ PDCan_exec_graph(pdc_an_dg_entry_t *entry, char **target_state_names, int num_ta
         PDC_free(output_bufs);
         PDC_free(output_regions);
     }
+
+    if (copy_state != NULL && !copied)
+        PGOTO_ERROR(FAIL, "View \"%s\" was not produced by any transformation\n", copy_state);
 
 done:
     if (order_iter != NULL)
@@ -897,6 +918,14 @@ done:
     an_vector_destroy_shallow(exec_order);
 
     FUNC_LEAVE(ret_value);
+}
+
+perr_t
+PDCan_exec_graph(pdc_an_dg_entry_t *entry, char **target_state_names, int num_targets, uint8_t ref_ndim,
+                 const uint64_t *ref_offset, const uint64_t *ref_size)
+{
+    return an_exec_graph(entry, target_state_names, num_targets, ref_ndim, ref_offset, ref_size, NULL, NULL,
+                         0);
 }
 
 perr_t
@@ -1068,20 +1097,33 @@ PDC_Server_data_io_region_analysis(uint64_t obj_id, int obj_ndim, const uint64_t
      * the comment on an_eager_exec_in_progress_g's declaration for why
      * that specific reentrancy corrupts a linked list rather than just
      * recursing. */
-    if (!binding->materialized) {
+    /* A view (transient lazy output) is computed on every read straight
+     * into the reader's buffer and never stored, so it is never
+     * materialized and there is nothing on storage to read back. */
+    bool is_view = PDCan_state_is_view(PDCan_dg_get_state(entry->dg, binding->state_name));
+
+    if (is_view || !binding->materialized) {
         char *targets[1];
         targets[0] = binding->state_name;
+
+        uint64_t view_bytes = unit;
+        for (size_t d = 0; d < region_info->ndim; d++)
+            view_bytes *= region_info->size[d];
 
         bool     was_in_progress    = an_eager_exec_in_progress_g;
         uint64_t was_read_obj_id    = an_read_exec_obj_id_g;
         an_eager_exec_in_progress_g = true;
         an_read_exec_obj_id_g       = obj_id;
-        perr_t exec_ret = PDCan_exec_graph(entry, targets, 1, binding->ndim, binding->offset, binding->size);
+        perr_t exec_ret = an_exec_graph(entry, targets, 1, binding->ndim, binding->offset, binding->size,
+                                        is_view ? binding->state_name : NULL, is_view ? buf : NULL,
+                                        is_view ? view_bytes : 0);
         an_eager_exec_in_progress_g = was_in_progress;
         an_read_exec_obj_id_g       = was_read_obj_id;
 
         if (exec_ret != SUCCEED)
             PGOTO_ERROR(FAIL, "Failed to compute analysis output \"%s\"\n", binding->state_name);
+        if (is_view)
+            PGOTO_DONE(SUCCEED);
     }
 
     /* Can't just call PDC_Server_transfer_request_io here (it would

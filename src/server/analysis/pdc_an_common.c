@@ -403,6 +403,19 @@ PDCan_dg_get_state(pdc_dg_t *dg, const char *name)
     return &node->u.state;
 }
 
+bool
+PDCan_state_is_view(const pdc_an_state_t *state)
+{
+    return state != NULL && state->persistence == PDC_AN_TRANSIENT && state->is_output &&
+           state->trigger == PDC_AN_TRIGGER_LAZY;
+}
+
+bool
+PDCan_state_is_attachable(const pdc_an_state_t *state)
+{
+    return state != NULL && (state->persistence == PDC_AN_PERSISTENT || PDCan_state_is_view(state));
+}
+
 pdc_dg_t *
 PDCan_dg_json_create_common(char *filepath)
 {

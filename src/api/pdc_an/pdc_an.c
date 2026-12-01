@@ -148,8 +148,14 @@ PDCan_attach_to_region(pdcid_t dg_id, char *state_name, pdcid_t obj_id, pdcid_t 
         PGOTO_ERROR(FAIL, "Cannot locate region ID");
     struct pdc_region_info *region_info = region_id_info->obj_ptr;
 
-    if (PDCan_dg_get_state(dg, state_name) == NULL)
+    pdc_an_state_t *state = PDCan_dg_get_state(dg, state_name);
+    if (state == NULL)
         PGOTO_ERROR(FAIL, "State \"%s\" not found in analysis graph", state_name);
+    if (!PDCan_state_is_attachable(state))
+        PGOTO_ERROR(FAIL,
+                    "Cannot attach transient state \"%s\": only persistent states and lazy transient "
+                    "outputs (views) can be attached",
+                    state_name);
 
     /* Client-local only -- no RPC. Exactly like PDCtf_attach_to_region:
      * the server never sees this call at all. The actual registration

@@ -59,8 +59,13 @@ perr_t PDCan_close_dg(pdcid_t dg_id);
  * @param obj_id     Object whose region backs this state.
  * @param region     Region of the object (the global region passed to
  *                   PDCregion_transfer_create) backing this state.
- * @return SUCCEED on success; FAIL if dg_id, obj_id or region is invalid or
- *         state_name is not a state of this graph.
+ * A transient state can be attached only if it is a view (a transient output
+ * with a "lazy" trigger): every read of its region recomputes it from the
+ * current inputs, and it is never written to storage.
+ *
+ * @return SUCCEED on success; FAIL if dg_id, obj_id or region is invalid,
+ *         state_name is not a state of this graph, or it is a transient
+ *         state that is not a view.
  */
 perr_t PDCan_attach_to_region(pdcid_t dg_id, char *state_name, pdcid_t obj_id, pdcid_t region);
 

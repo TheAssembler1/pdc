@@ -117,6 +117,7 @@ set(PROGRAMS
 
   analysis/vector_magnitude_test
   analysis/vector_magnitude_2d_test
+  analysis/vector_magnitude_view_test
   analysis/vector_magnitude_compressed_test
   analysis/vector_magnitude_gpu_test
   analysis/bench_magnitude
@@ -353,7 +354,8 @@ add_test(NAME region_transfer_write_read WORKING_DIRECTORY ${CMAKE_RUNTIME_OUTPU
 #   compression_encryption_transform{,_2D,_3D}, zfp_libsod.json          ZFP + libsodium
 #     multi_region_transform
 #   compression_transform_gpu                 zfp_gpu.json               ZFP + CUDA
-#   vector_magnitude_test, _2d_test           an_client/graphs/*.json    (built-in only)
+#   vector_magnitude_test, _2d_test,          an_client/graphs/*.json    (built-in only)
+#     vector_magnitude_view_test
 #   vector_magnitude_compressed_test          vector_magnitude + zfp     ZFP
 #   cuda_smoke_test, vector_magnitude_gpu_test                           CUDA
 # ---------------------------------------------------------------------------
@@ -408,7 +410,8 @@ endif()
 # Region analysis -- the vector_magnitude built-in has no external dependency
 add_test(NAME vector_magnitude_test WORKING_DIRECTORY ${CMAKE_RUNTIME_OUTPUT_DIRECTORY} COMMAND run_test.sh ./vector_magnitude_test)
 add_test(NAME vector_magnitude_2d_test WORKING_DIRECTORY ${CMAKE_RUNTIME_OUTPUT_DIRECTORY} COMMAND run_test.sh ./vector_magnitude_2d_test)
-set_tests_properties(vector_magnitude_test vector_magnitude_2d_test PROPERTIES LABELS analysis)
+add_test(NAME vector_magnitude_view_test WORKING_DIRECTORY ${CMAKE_RUNTIME_OUTPUT_DIRECTORY} COMMAND run_test.sh ./vector_magnitude_view_test)
+set_tests_properties(vector_magnitude_test vector_magnitude_2d_test vector_magnitude_view_test PROPERTIES LABELS analysis)
 
 if(CUDA_ENABLED)
   # No PDC server involved -- a pure CUDA runtime check, so run directly

@@ -41,16 +41,26 @@ Concepts
    ``persistent`` states are backed by an object region that the client
    attaches; their data is written to storage and survives across executions.
    ``transient`` states exist only in server memory for the duration of one
-   execution -- they are never written, cannot be attached, and are recomputed
-   every time something needs them. Use ``transient`` for intermediate results
-   you never want to read back.
+   execution -- they are never written and are recomputed every time something
+   needs them. Use ``transient`` for intermediate results you never want to
+   read back. The one transient state that can be attached is a *view*: a
+   transient output with a ``lazy`` trigger (below).
 
 **Trigger** (per *output* state: ``eager`` | ``lazy``, default ``eager``)
    ``eager``: the transformation runs as soon as the last of its inputs is
    written, inside that write's RPC, and the result is persisted.
    ``lazy``: nothing runs on write; the transformation runs the first time the
-   output is read. Either way, every later read is served straight from
-   storage.
+   output is read. For a persistent output, every later read is served
+   straight from storage.
+
+**View** (a ``transient`` output with ``"trigger": "lazy"``)
+   Attached to an object region like a persistent output, but never written
+   to storage or materialized: every read of that region recomputes it from
+   the current inputs and returns the result in the read. Use a view for a
+   derived quantity you want to read on demand without storing it, at the
+   cost of recomputing it on each read. See
+   ``an_client/graphs/vector_magnitude_view.json`` and
+   ``src/tests/analysis/vector_magnitude_view_test.c``.
 
 **Materialization**
    The server tracks, per attached persistent region, whether its data is on
@@ -185,6 +195,7 @@ State fields:
    * - ``trigger``
      - no
      - ``"eager"`` (default) or ``"lazy"``. Only meaningful on output states.
+       A transient output with ``"lazy"`` is a view.
 
 Transformation fields:
 
@@ -298,8 +309,9 @@ All functions are declared in ``pdc_an.h`` (included by ``pdc.h``).
    region transfer that touches a matching object region (no extra RPC).
 
    :param dg_id: Handle from :c:func:`PDCan_dg_json_create`.
-   :param state_name: A state declared in the graph. Attaching a ``transient``
-      state is meaningless; attach only persistent ones.
+   :param state_name: A state declared in the graph: a persistent state, or a
+      view (transient output with a ``lazy`` trigger). Other transient states
+      cannot be attached.
    :param obj_id: Object backing the state. Its type must already be set.
    :param region: The region *in the object* (the ``reg_global`` you pass to
       ``PDCregion_transfer_create``) that backs this state for this rank.

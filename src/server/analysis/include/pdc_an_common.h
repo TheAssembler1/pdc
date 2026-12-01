@@ -189,4 +189,19 @@ pdc_an_node_t *PDCan_dg_get_node(pdc_dg_t *dg, const char *name);
  */
 pdc_an_state_t *PDCan_dg_get_state(pdc_dg_t *dg, const char *name);
 
+/**
+ * @brief Whether a state is a view: a transient output with a lazy trigger.
+ * A view can be attached to an object region like a persistent output, but
+ * every read of that region recomputes it from the current inputs, and the
+ * result is returned to the reader without ever being written to storage.
+ */
+bool PDCan_state_is_view(const pdc_an_state_t *state);
+
+/**
+ * @brief Whether a state can be attached to an object region: persistent
+ * states, and views (see PDCan_state_is_view). Other transient states only
+ * exist inside one execution and have no region to read or write.
+ */
+bool PDCan_state_is_attachable(const pdc_an_state_t *state);
+
 #endif /* PDC_AN_COMMON_H */
