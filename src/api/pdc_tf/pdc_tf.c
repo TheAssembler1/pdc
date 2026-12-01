@@ -40,10 +40,8 @@ PDCtf_dg_json_create(char *json_filepath)
     pdcid_t ret_value = 0;
 
     pdc_dg_t *dg = PDCtf_dg_json_create_common(json_filepath);
-    if (dg == NULL) {
-        abort();
-        PGOTO_ERROR(FAIL, "Error with PDCtf_open_dg_json_common");
-    }
+    if (dg == NULL)
+        PGOTO_ERROR(0, "Failed to parse transformation graph JSON \"%s\"\n", json_filepath);
 
     ret_value = PDC_id_register(PDC_TF_DG, dg);
 
