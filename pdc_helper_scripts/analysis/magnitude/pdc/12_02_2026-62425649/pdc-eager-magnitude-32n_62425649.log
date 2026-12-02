@@ -1,0 +1,369 @@
++ pushd /pscratch/sd/n/nlewi26/src/work_space/source/pdc/pdc_helper_scripts/analysis/magnitude/pdc/../../../../build/bin
+/pscratch/sd/n/nlewi26/src/work_space/source/pdc/build/bin /pscratch/sd/n/nlewi26/src/work_space/source/pdc/pdc_helper_scripts/analysis/magnitude/pdc
++ rm -rf '/pscratch/sd/n/nlewi26/pdc_analysis_bench/*'
++ popd
++ srun -N 32 -n 256 -c 2 --overlap --cpu-bind=cores --ntasks-per-node=8 --error=server_eager32n_32.err --output=server_eager32n_32.log bash -c 'unset HG_HOST; exec ./pdc_server'
+/pscratch/sd/n/nlewi26/src/work_space/source/pdc/pdc_helper_scripts/analysis/magnitude/pdc
++ sleep 10
+srun: error: nid004242: tasks 0-7: Exited with exit code 127
+srun: Terminating StepId=62425649.0
+srun: error: nid004717: tasks 136-143: Exited with exit code 127
+srun: error: nid005212: tasks 248-255: Exited with exit code 127
+srun: error: nid005035: tasks 200-207: Exited with exit code 127
+srun: error: nid004671: tasks 88-95: Exited with exit code 127
+srun: error: nid004320: tasks 64-71: Exited with exit code 127
+srun: error: nid004293: tasks 32-39: Exited with exit code 127
+srun: error: nid005091: tasks 224-231: Exited with exit code 127
+srun: error: nid004300: tasks 40-47: Exited with exit code 127
+srun: error: nid004751: tasks 160-167: Exited with exit code 127
+srun: error: nid005065: tasks 216-223: Exited with exit code 127
+srun: error: nid004714: tasks 128-135: Exited with exit code 127
+srun: error: nid004583: tasks 80-87: Exited with exit code 127
+srun: error: nid004689: tasks 120-127: Exited with exit code 127
+srun: error: nid004261: tasks 16-23: Exited with exit code 127
+srun: error: nid004248: tasks 8-15: Exited with exit code 127
+srun: error: nid004675: tasks 96-103: Exited with exit code 127
+srun: error: nid005047: tasks 208-215: Exited with exit code 127
+srun: error: nid005094: tasks 232-239: Exited with exit code 127
+srun: error: nid004307: tasks 48-55: Exited with exit code 127
+srun: error: nid004785: tasks 176-183: Exited with exit code 127
+srun: error: nid004310: tasks 56-63: Exited with exit code 127
+srun: error: nid004753: tasks 168-175: Exited with exit code 127
+srun: error: nid004580: tasks 72-79: Exited with exit code 127
+srun: error: nid004819: tasks 192-199: Exited with exit code 127
+srun: error: nid004685: tasks 112-119: Exited with exit code 127
+srun: error: nid004728: tasks 144-151: Exited with exit code 127
+srun: error: nid004678: tasks 104-111: Exited with exit code 127
+srun: error: nid004815: tasks 184-191: Exited with exit code 127
+srun: error: nid005210: tasks 240-247: Exited with exit code 127
+srun: error: nid004737: tasks 152-159: Exited with exit code 127
+srun: error: nid004288: tasks 24-31: Exited with exit code 127
++ pushd /pscratch/sd/n/nlewi26/src/work_space/source/pdc/pdc_helper_scripts/analysis/magnitude/pdc/../../../../build/bin
+/pscratch/sd/n/nlewi26/src/work_space/source/pdc/build/bin /pscratch/sd/n/nlewi26/src/work_space/source/pdc/pdc_helper_scripts/analysis/magnitude/pdc
++ srun -N 32 -n 1024 -c 2 --overlap --cpu-bind=cores --ntasks-per-node=32 --output=client_eager32n_32.log --error=client_eager32n_32.err bash -c 'unset HG_HOST; exec ./bench_magnitude eager "$N_ELEM"'
+srun: error: nid004293: task 129: Exited with exit code 127
+srun: Terminating StepId=62425649.1
+srun: error: nid004675: tasks 384-395,398-399,403,407,409-413,415: Terminated
+srun: error: nid004689: tasks 480,482,484,486-491,493-496,498,500-503,505,507-511: Terminated
+srun: error: nid004675: tasks 396-397,400-402,404-406,408,414: Exited with exit code 127
+srun: error: nid004689: tasks 481,483,485,492,497,499,504,506: Exited with exit code 127
+srun: error: nid004300: tasks 160-164,166-168,170,172,175-176,178,180-184,186,188,190-191: Exited with exit code 127
+srun: error: nid004300: tasks 165,169,171,173-174,177,179,185,187,189: Terminated
+srun: error: nid005035: tasks 800,802-814,816-830: Exited with exit code 127
+srun: error: nid005035: tasks 801,815,831: Terminated
+srun: error: nid005094: tasks 928,931-937,940-941,944-953,956-959: Terminated
+srun: error: nid005094: tasks 929-930,938-939,942-943,954-955: Exited with exit code 127
+srun: error: nid005065: tasks 864-865,867,870,872-873,875-876,879,883,885-886,888-889,892,894: Exited with exit code 127
+srun: error: nid005065: tasks 866,868-869,871,874,877-878,880-882,884,887,890-891,893,895: Terminated
+srun: error: nid004714: tasks 512-525,527-541,543: Terminated
+srun: error: nid004714: tasks 526,542: Exited with exit code 127
+srun: error: nid004751: tasks 640-655,658-664,666-671: Terminated
+srun: error: nid004751: tasks 656-657,665: Exited with exit code 127
+srun: error: nid005091: tasks 896-900,902-907,909,912-915,919-921,924,926-927: Exited with exit code 127
+srun: error: nid005091: tasks 901,908,910-911,916-918,922-923,925: Terminated
+srun: error: nid004815: tasks 736-751,753-757,759-767: Terminated
+srun: error: nid004815: tasks 752,758: Exited with exit code 127
+srun: error: nid004261: tasks 64,66-72,75-80,82-88,90-93,95: Terminated
+srun: error: nid004261: tasks 65,73-74,81,89,94: Exited with exit code 127
+srun: error: nid004320: tasks 256-257,259-264,266-272,276-287: Terminated
+srun: error: nid004320: tasks 258,265,273-275: Exited with exit code 127
+srun: error: nid005210: tasks 960,962,966,970,981,983: Exited with exit code 127
+srun: error: nid005210: tasks 961,963-965,967-969,971-980,982,984-991: Terminated
+srun: error: nid004728: tasks 576-585,587-594,596-607: Terminated
+srun: error: nid004728: tasks 586,595: Exited with exit code 127
+srun: error: nid004580: tasks 288-294,296-302,304-309,311-319: Terminated
+srun: error: nid004580: tasks 295,303,310: Exited with exit code 127
+srun: error: nid004307: tasks 192-202,204-210,212-213,215-222: Terminated
+srun: error: nid004248: tasks 32-45,47-55,57-63: Terminated
+srun: error: nid004307: tasks 203,211,214,223: Exited with exit code 127
+srun: error: nid004248: tasks 46,56: Exited with exit code 127
+srun: error: nid004819: tasks 768-774,777,779-781,783-789,791-799: Terminated
+srun: error: nid004819: tasks 775-776,778,782,790: Exited with exit code 127
+srun: error: nid004288: tasks 96-103,105-107,109-113,115,117-118,120-123,125-126: Exited with exit code 127
+srun: error: nid004288: tasks 104,108,114,116,119,124,127: Terminated
+srun: error: nid004717: tasks 544-571,573-575: Terminated
+srun: error: nid004717: task 572: Exited with exit code 127
+srun: error: nid004293: tasks 128,130-159: Terminated
+srun: error: nid004671: tasks 352-360,362-383: Terminated
+srun: error: nid004671: task 361: Exited with exit code 127
+srun: error: nid004310: tasks 224-247,249-255: Terminated
+srun: error: nid004310: task 248: Exited with exit code 127
+srun: error: nid004678: tasks 416-435,437-438,440-443,445-447: Terminated
+srun: error: nid004678: tasks 436,439,444: Exited with exit code 127
+srun: error: nid004753: tasks 672-689,691,693-694,696-703: Terminated
+srun: error: nid004737: tasks 608-610,612-625,627-631,633,635-639: Terminated
+srun: error: nid004753: tasks 690,692,695: Exited with exit code 127
+srun: error: nid004737: tasks 611,626,632,634: Exited with exit code 127
+srun: error: nid004583: tasks 320-351: Terminated
+srun: error: nid005047: tasks 832-839,841,843,846-852,854-860,862-863: Terminated
+srun: error: nid005047: tasks 840,842,844-845,853,861: Exited with exit code 127
+srun: error: nid004785: tasks 704-735: Terminated
+srun: error: nid004685: tasks 448-455,457-466,468-479: Terminated
+srun: error: nid004685: tasks 456,467: Exited with exit code 127
+srun: error: nid005212: tasks 992-997,999-1006,1008-1011,1013,1015-1019,1021-1023: Terminated
+srun: error: nid005212: tasks 998,1007,1012,1014,1020: Exited with exit code 127
+srun: error: nid004242: tasks 0-11,13-17,19-20,22-25,27,29-31: Terminated
+srun: error: nid004242: tasks 12,18,21,26,28: Exited with exit code 127
+srun: Force Terminated StepId=62425649.1
++ pushd /pscratch/sd/n/nlewi26/src/work_space/source/pdc/pdc_helper_scripts/analysis/magnitude/pdc/../../../../build/bin
+/pscratch/sd/n/nlewi26/src/work_space/source/pdc/build/bin /pscratch/sd/n/nlewi26/src/work_space/source/pdc/pdc_helper_scripts/analysis/magnitude/pdc
++ srun -N 32 -n 256 -c 2 --overlap --cpu-bind=cores --ntasks-per-node=8 --error=close_server_eager32n_32.err --output=close_server_eager32n_32.log bash -c 'unset HG_HOST; exec ./close_server'
+srun: error: nid004689: tasks 120-127: Exited with exit code 127
+srun: Terminating StepId=62425649.2
+srun: error: nid004675: tasks 96-103: Exited with exit code 127
+srun: error: nid004293: tasks 32-39: Exited with exit code 127
+srun: error: nid004320: tasks 64-71: Exited with exit code 127
+srun: error: nid004300: tasks 40-47: Exited with exit code 127
+srun: error: nid005035: tasks 200-207: Exited with exit code 127
+srun: error: nid005212: tasks 248-255: Exited with exit code 127
+srun: error: nid005210: tasks 240-247: Exited with exit code 127
+srun: error: nid004288: tasks 24-31: Exited with exit code 127
+srun: error: nid004815: tasks 184-191: Exited with exit code 127
+srun: error: nid005094: tasks 232-239: Exited with exit code 127
+srun: error: nid004310: tasks 56-63: Exited with exit code 127
+srun: error: nid004678: tasks 104-111: Exited with exit code 127
+srun: error: nid005065: tasks 216-223: Exited with exit code 127
+srun: error: nid005091: tasks 224-231: Exited with exit code 127
+srun: error: nid004580: tasks 72-79: Exited with exit code 127
+srun: error: nid004819: tasks 192-199: Exited with exit code 127
+srun: error: nid004717: tasks 136-143: Exited with exit code 127
+srun: error: nid004737: tasks 152-159: Exited with exit code 127
+srun: error: nid005047: tasks 208-215: Exited with exit code 127
+srun: error: nid004261: tasks 16-23: Exited with exit code 127
+srun: error: nid004751: tasks 160-167: Exited with exit code 127
+srun: error: nid004753: tasks 168-175: Exited with exit code 127
+srun: error: nid004583: tasks 80-87: Exited with exit code 127
+srun: error: nid004307: tasks 48-55: Exited with exit code 127
+srun: error: nid004242: tasks 0-7: Exited with exit code 127
+srun: error: nid004248: tasks 8-15: Exited with exit code 127
+srun: error: nid004714: tasks 128-135: Exited with exit code 127
+srun: error: nid004671: tasks 88-95: Exited with exit code 127
+srun: error: nid004728: tasks 144-151: Exited with exit code 127
+srun: error: nid004785: tasks 176-183: Exited with exit code 127
+srun: error: nid004685: tasks 112-119: Exited with exit code 127
++ pushd /pscratch/sd/n/nlewi26/src/work_space/source/pdc/pdc_helper_scripts/analysis/magnitude/pdc/../../../../build/bin
+/pscratch/sd/n/nlewi26/src/work_space/source/pdc/build/bin /pscratch/sd/n/nlewi26/src/work_space/source/pdc/pdc_helper_scripts/analysis/magnitude/pdc
++ rm -rf '/pscratch/sd/n/nlewi26/pdc_analysis_bench/*'
++ popd
++ srun -N 32 -n 512 -c 2 --overlap --cpu-bind=cores --ntasks-per-node=16 --error=server_eager32n_32.err --output=server_eager32n_32.log bash -c 'unset HG_HOST; exec ./pdc_server'
+/pscratch/sd/n/nlewi26/src/work_space/source/pdc/pdc_helper_scripts/analysis/magnitude/pdc
++ sleep 10
+srun: error: nid004242: tasks 0-15: Exited with exit code 127
+srun: Terminating StepId=62425649.3
+srun: error: nid005091: tasks 448-463: Exited with exit code 127
+srun: error: nid004293: tasks 64-79: Exited with exit code 127
+srun: error: nid004583: tasks 160-175: Exited with exit code 127
+srun: error: nid004714: tasks 256-271: Exited with exit code 127
+srun: error: nid005210: tasks 480-495: Exited with exit code 127
+srun: error: nid004580: tasks 144-159: Exited with exit code 127
+srun: error: nid004261: tasks 32-47: Exited with exit code 127
+srun: error: nid004689: tasks 240-255: Exited with exit code 127
+srun: error: nid004678: tasks 208-223: Exited with exit code 127
+srun: error: nid004751: tasks 320-335: Exited with exit code 127
+srun: error: nid004300: tasks 80-95: Exited with exit code 127
+srun: error: nid004675: tasks 192-207: Exited with exit code 127
+srun: error: nid005065: tasks 432-447: Exited with exit code 127
+srun: error: nid004310: tasks 112-127: Exited with exit code 127
+srun: error: nid004248: tasks 16-31: Exited with exit code 127
+srun: error: nid004753: tasks 336-351: Exited with exit code 127
+srun: error: nid005035: tasks 400-415: Exited with exit code 127
+srun: error: nid005212: tasks 496-511: Exited with exit code 127
+srun: error: nid004288: tasks 48-63: Exited with exit code 127
+srun: error: nid004815: tasks 368-383: Exited with exit code 127
+srun: error: nid005094: tasks 464-479: Exited with exit code 127
+srun: error: nid004737: tasks 304-319: Exited with exit code 127
+srun: error: nid005047: tasks 416-431: Exited with exit code 127
+srun: error: nid004819: tasks 384-399: Exited with exit code 127
+srun: error: nid004785: tasks 352-367: Exited with exit code 127
+srun: error: nid004320: tasks 128-143: Exited with exit code 127
+srun: error: nid004728: tasks 288-303: Exited with exit code 127
+srun: error: nid004307: tasks 96-111: Exited with exit code 127
+srun: error: nid004671: tasks 176-191: Exited with exit code 127
+srun: error: nid004685: tasks 224-239: Exited with exit code 127
+srun: error: nid004717: tasks 272-287: Exited with exit code 127
++ pushd /pscratch/sd/n/nlewi26/src/work_space/source/pdc/pdc_helper_scripts/analysis/magnitude/pdc/../../../../build/bin
+/pscratch/sd/n/nlewi26/src/work_space/source/pdc/build/bin /pscratch/sd/n/nlewi26/src/work_space/source/pdc/pdc_helper_scripts/analysis/magnitude/pdc
++ srun -N 32 -n 1024 -c 2 --overlap --cpu-bind=cores --ntasks-per-node=32 --output=client_eager32n_32.log --error=client_eager32n_32.err bash -c 'unset HG_HOST; exec ./bench_magnitude eager "$N_ELEM"'
+srun: error: nid004242: tasks 0-31: Exited with exit code 127
+srun: Terminating StepId=62425649.4
+srun: error: nid004689: tasks 480-511: Exited with exit code 127
+srun: error: nid004728: tasks 576-607: Exited with exit code 127
+srun: error: nid004675: tasks 384-415: Exited with exit code 127
+srun: error: nid004261: tasks 64-95: Exited with exit code 127
+srun: error: nid004785: tasks 704-735: Exited with exit code 127
+srun: error: nid004288: tasks 96-127: Exited with exit code 127
+srun: error: nid004310: tasks 224-255: Exited with exit code 127
+srun: error: nid004307: tasks 192-223: Exited with exit code 127
+srun: error: nid004714: tasks 512-543: Exited with exit code 127
+srun: error: nid004685: tasks 448-479: Exited with exit code 127
+srun: error: nid004717: tasks 544-575: Exited with exit code 127
+srun: error: nid005065: tasks 864-895: Exited with exit code 127
+srun: error: nid004737: tasks 608-639: Exited with exit code 127
+srun: error: nid005091: tasks 896-927: Exited with exit code 127
+srun: error: nid005035: tasks 800-831: Exited with exit code 127
+srun: error: nid004300: tasks 160-191: Exited with exit code 127
+srun: error: nid004815: tasks 736-767: Exited with exit code 127
+srun: error: nid005210: tasks 960-991: Exited with exit code 127
+srun: error: nid004583: tasks 320-351: Exited with exit code 127
+srun: error: nid004751: tasks 640-671: Exited with exit code 127
+srun: error: nid004678: tasks 416-447: Exited with exit code 127
+srun: error: nid004320: tasks 256-287: Exited with exit code 127
+srun: error: nid005094: tasks 928-959: Exited with exit code 127
+srun: error: nid005212: tasks 992-1023: Exited with exit code 127
+srun: error: nid004293: tasks 128-159: Exited with exit code 127
+srun: error: nid005047: tasks 832-863: Exited with exit code 127
+srun: error: nid004819: tasks 768-799: Exited with exit code 127
+srun: error: nid004580: tasks 288-319: Exited with exit code 127
+srun: error: nid004248: tasks 32-63: Exited with exit code 127
+srun: error: nid004671: tasks 352-383: Exited with exit code 127
+srun: error: nid004753: tasks 672-703: Exited with exit code 127
++ pushd /pscratch/sd/n/nlewi26/src/work_space/source/pdc/pdc_helper_scripts/analysis/magnitude/pdc/../../../../build/bin
+/pscratch/sd/n/nlewi26/src/work_space/source/pdc/build/bin /pscratch/sd/n/nlewi26/src/work_space/source/pdc/pdc_helper_scripts/analysis/magnitude/pdc
++ srun -N 32 -n 512 -c 2 --overlap --cpu-bind=cores --ntasks-per-node=16 --error=close_server_eager32n_32.err --output=close_server_eager32n_32.log bash -c 'unset HG_HOST; exec ./close_server'
+srun: error: nid004717: tasks 272-287: Exited with exit code 127
+srun: Terminating StepId=62425649.5
+srun: error: nid004678: tasks 208-223: Exited with exit code 127
+srun: error: nid005212: tasks 496-511: Exited with exit code 127
+srun: error: nid004714: tasks 256-271: Exited with exit code 127
+srun: error: nid004248: tasks 16-31: Exited with exit code 127
+srun: error: nid004261: tasks 32-47: Exited with exit code 127
+srun: error: nid004815: tasks 368-383: Exited with exit code 127
+srun: error: nid004307: tasks 96-111: Exited with exit code 127
+srun: error: nid004671: tasks 176-191: Exited with exit code 127
+srun: error: nid004580: tasks 144-159: Exited with exit code 127
+srun: error: nid004751: tasks 320-335: Exited with exit code 127
+srun: error: nid005065: tasks 432-447: Exited with exit code 127
+srun: error: nid004819: tasks 384-399: Exited with exit code 127
+srun: error: nid004685: tasks 224-239: Exited with exit code 127
+srun: error: nid004753: tasks 336-351: Exited with exit code 127
+srun: error: nid005035: tasks 400-415: Exited with exit code 127
+srun: error: nid005210: tasks 480-495: Exited with exit code 127
+srun: error: nid004675: tasks 192-207: Exited with exit code 127
+srun: error: nid004728: tasks 288-303: Exited with exit code 127
+srun: error: nid004689: tasks 240-255: Exited with exit code 127
+srun: error: nid004310: tasks 112-127: Exited with exit code 127
+srun: error: nid004293: tasks 64-79: Exited with exit code 127
+srun: error: nid004288: tasks 48-63: Exited with exit code 127
+srun: error: nid004320: tasks 128-143: Exited with exit code 127
+srun: error: nid004785: tasks 352-367: Exited with exit code 127
+srun: error: nid005091: tasks 448-463: Exited with exit code 127
+srun: error: nid004300: tasks 80-95: Exited with exit code 127
+srun: error: nid005094: tasks 464-479: Exited with exit code 127
+srun: error: nid005047: tasks 416-431: Exited with exit code 127
+srun: error: nid004737: tasks 304-319: Exited with exit code 127
+srun: error: nid004583: tasks 160-175: Exited with exit code 127
+srun: error: nid004242: tasks 0-15: Exited with exit code 127
++ pushd /pscratch/sd/n/nlewi26/src/work_space/source/pdc/pdc_helper_scripts/analysis/magnitude/pdc/../../../../build/bin
+/pscratch/sd/n/nlewi26/src/work_space/source/pdc/build/bin /pscratch/sd/n/nlewi26/src/work_space/source/pdc/pdc_helper_scripts/analysis/magnitude/pdc
++ rm -rf '/pscratch/sd/n/nlewi26/pdc_analysis_bench/*'
++ popd
++ srun -N 32 -n 1024 -c 2 --overlap --cpu-bind=cores --ntasks-per-node=32 --error=server_eager32n_32.err --output=server_eager32n_32.log bash -c 'unset HG_HOST; exec ./pdc_server'
+/pscratch/sd/n/nlewi26/src/work_space/source/pdc/pdc_helper_scripts/analysis/magnitude/pdc
++ sleep 10
+srun: error: nid004737: tasks 614,624,638: Exited with exit code 127
+srun: Terminating StepId=62425649.6
+srun: error: nid004819: tasks 768-799: Exited with exit code 127
+srun: error: nid005091: tasks 896-927: Exited with exit code 127
+srun: error: nid004751: tasks 640-671: Exited with exit code 127
+srun: error: nid004300: tasks 160-191: Exited with exit code 127
+srun: error: nid004288: tasks 96-127: Exited with exit code 127
+srun: error: nid005035: tasks 800-831: Exited with exit code 127
+srun: error: nid005065: tasks 864-895: Exited with exit code 127
+srun: error: nid005210: tasks 960-991: Exited with exit code 127
+srun: error: nid004293: tasks 128-159: Exited with exit code 127
+srun: error: nid004320: tasks 256-287: Exited with exit code 127
+srun: error: nid004261: tasks 64-95: Exited with exit code 127
+srun: error: nid004728: tasks 576-607: Exited with exit code 127
+srun: error: nid005094: tasks 928-959: Exited with exit code 127
+srun: error: nid004689: tasks 480-511: Exited with exit code 127
+srun: error: nid004675: tasks 384-415: Exited with exit code 127
+srun: error: nid005212: tasks 992-1023: Exited with exit code 127
+srun: error: nid004714: tasks 512-543: Exited with exit code 127
+srun: error: nid004307: tasks 192-223: Exited with exit code 127
+srun: error: nid004671: tasks 352-383: Exited with exit code 127
+srun: error: nid004815: tasks 736-767: Exited with exit code 127
+srun: error: nid004580: tasks 288-319: Exited with exit code 127
+srun: error: nid005047: tasks 832-863: Exited with exit code 127
+srun: error: nid004310: tasks 224-255: Exited with exit code 127
+srun: error: nid004678: tasks 416-447: Exited with exit code 127
+srun: error: nid004242: tasks 0-31: Exited with exit code 127
+srun: error: nid004753: tasks 672-703: Exited with exit code 127
+srun: error: nid004785: tasks 704-735: Exited with exit code 127
+srun: error: nid004583: tasks 320-351: Exited with exit code 127
+srun: error: nid004717: tasks 544-575: Exited with exit code 127
+srun: error: nid004248: tasks 32-63: Exited with exit code 127
+srun: error: nid004685: tasks 448-479: Exited with exit code 127
+srun: error: nid004737: tasks 608-613,615-623,625-637,639: Exited with exit code 127
++ pushd /pscratch/sd/n/nlewi26/src/work_space/source/pdc/pdc_helper_scripts/analysis/magnitude/pdc/../../../../build/bin
+/pscratch/sd/n/nlewi26/src/work_space/source/pdc/build/bin /pscratch/sd/n/nlewi26/src/work_space/source/pdc/pdc_helper_scripts/analysis/magnitude/pdc
++ srun -N 32 -n 1024 -c 2 --overlap --cpu-bind=cores --ntasks-per-node=32 --output=client_eager32n_32.log --error=client_eager32n_32.err bash -c 'unset HG_HOST; exec ./bench_magnitude eager "$N_ELEM"'
+srun: error: nid004751: tasks 640-671: Exited with exit code 127
+srun: Terminating StepId=62425649.7
+srun: error: nid004815: tasks 736-767: Exited with exit code 127
+srun: error: nid005047: tasks 832-863: Exited with exit code 127
+srun: error: nid005210: tasks 960-991: Exited with exit code 127
+srun: error: nid004320: tasks 256-287: Exited with exit code 127
+srun: error: nid004310: tasks 224-255: Exited with exit code 127
+srun: error: nid005065: tasks 864-895: Exited with exit code 127
+srun: error: nid004728: tasks 576-607: Exited with exit code 127
+srun: error: nid005091: tasks 896-927: Exited with exit code 127
+srun: error: nid004671: tasks 352-383: Exited with exit code 127
+srun: error: nid004242: tasks 0-31: Exited with exit code 127
+srun: error: nid005212: tasks 992-1023: Exited with exit code 127
+srun: error: nid004261: tasks 64-95: Exited with exit code 127
+srun: error: nid004300: tasks 160-191: Exited with exit code 127
+srun: error: nid004675: tasks 384-415: Exited with exit code 127
+srun: error: nid005035: tasks 800-831: Exited with exit code 127
+srun: error: nid004580: tasks 288-319: Exited with exit code 127
+srun: error: nid004293: tasks 128-159: Exited with exit code 127
+srun: error: nid004288: tasks 96-127: Exited with exit code 127
+srun: error: nid005094: tasks 928-959: Exited with exit code 127
+srun: error: nid004714: tasks 512-543: Exited with exit code 127
+srun: error: nid004717: tasks 544-575: Exited with exit code 127
+srun: error: nid004307: tasks 192-223: Exited with exit code 127
+srun: error: nid004678: tasks 416-447: Exited with exit code 127
+srun: error: nid004248: tasks 32-63: Exited with exit code 127
+srun: error: nid004737: tasks 608-639: Exited with exit code 127
+srun: error: nid004689: tasks 480-511: Exited with exit code 127
+srun: error: nid004753: tasks 672-703: Exited with exit code 127
+srun: error: nid004685: tasks 448-479: Exited with exit code 127
+srun: error: nid004785: tasks 704-735: Exited with exit code 127
+srun: error: nid004583: tasks 320-351: Exited with exit code 127
+srun: error: nid004819: tasks 768-799: Exited with exit code 127
++ pushd /pscratch/sd/n/nlewi26/src/work_space/source/pdc/pdc_helper_scripts/analysis/magnitude/pdc/../../../../build/bin
+/pscratch/sd/n/nlewi26/src/work_space/source/pdc/build/bin /pscratch/sd/n/nlewi26/src/work_space/source/pdc/pdc_helper_scripts/analysis/magnitude/pdc
++ srun -N 32 -n 1024 -c 2 --overlap --cpu-bind=cores --ntasks-per-node=32 --error=close_server_eager32n_32.err --output=close_server_eager32n_32.log bash -c 'unset HG_HOST; exec ./close_server'
+srun: error: nid004261: tasks 64-95: Exited with exit code 127
+srun: Terminating StepId=62425649.8
+srun: error: nid004583: tasks 320-351: Exited with exit code 127
+srun: error: nid005091: tasks 896-927: Exited with exit code 127
+srun: error: nid004288: tasks 96-127: Exited with exit code 127
+srun: error: nid004293: tasks 128-159: Exited with exit code 127
+srun: error: nid004751: tasks 640-671: Exited with exit code 127
+srun: error: nid004753: tasks 672-703: Exited with exit code 127
+srun: error: nid005065: tasks 864-895: Exited with exit code 127
+srun: error: nid005035: tasks 800-831: Exited with exit code 127
+srun: error: nid004320: tasks 256-287: Exited with exit code 127
+srun: error: nid005210: tasks 960-991: Exited with exit code 127
+srun: error: nid004300: tasks 160-191: Exited with exit code 127
+srun: error: nid005094: tasks 928-959: Exited with exit code 127
+srun: error: nid004689: tasks 480-511: Exited with exit code 127
+srun: error: nid004580: tasks 288-319: Exited with exit code 127
+srun: error: nid004675: tasks 384-415: Exited with exit code 127
+srun: error: nid005212: tasks 992-1023: Exited with exit code 127
+srun: error: nid004815: tasks 736-767: Exited with exit code 127
+srun: error: nid004671: tasks 352-383: Exited with exit code 127
+srun: error: nid005047: tasks 832-863: Exited with exit code 127
+srun: error: nid004310: tasks 224-255: Exited with exit code 127
+srun: error: nid004307: tasks 192-223: Exited with exit code 127
+srun: error: nid004717: tasks 544-575: Exited with exit code 127
+srun: error: nid004678: tasks 416-447: Exited with exit code 127
+srun: error: nid004714: tasks 512-543: Exited with exit code 127
+srun: error: nid004737: tasks 608-639: Exited with exit code 127
+srun: error: nid004819: tasks 768-799: Exited with exit code 127
+srun: error: nid004785: tasks 704-735: Exited with exit code 127
+srun: error: nid004728: tasks 576-607: Exited with exit code 127
+srun: error: nid004248: tasks 32-63: Exited with exit code 127
+srun: error: nid004685: tasks 448-479: Exited with exit code 127
+srun: error: nid004242: tasks 0-31: Exited with exit code 127
+Done. Results in /pscratch/sd/n/nlewi26/src/work_space/source/pdc/pdc_helper_scripts/analysis/magnitude/pdc/12_02_2026-62425649/results_eager_32n_62425649.csv
