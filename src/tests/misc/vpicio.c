@@ -33,22 +33,90 @@
 #include "pdc.h"
 #include "pdc_timing.h"
 
-#define dLEAP          2
-#define PRECISION_INIT 2
-#define PRECISION_HEX  20000000
+#define NPARTICLES 8388608
 
-#define WARP_SIZE         32
-#define WARPS_PER_BLOCK   2
-#define THREADS_PER_BLOCK (WARPS_PER_BLOCK * WARP_SIZE)
-#define BLOCKS_NUM        ((PRECISION_HEX / dLEAP / THREADS_PER_BLOCK) + 1)
-
-#define NUM_ITERATIONS 1
-#define NPARTICLES     8388608
+/* Hex digit positions the BBP kernel works on. Every digit near this
+ * position costs about the same, so digits/second is a steady measure of
+ * how much CPU a rank got during the compute phase. */
+#define BBP_DIGIT_BASE 100000
+#define BBP_DIGIT_SPAN 1024
 
 void
 print_usage()
 {
-    LOG_JUST_PRINT("Usage: srun -n ./vpicio #particles #steps sleep_time(s) [transform]\n");
+    LOG_JUST_PRINT("Usage: srun -n ./vpicio #particles #steps compute_time(s) [transform]\n");
+}
+
+static double
+wall_time(void)
+{
+    struct timeval tv;
+
+    gettimeofday(&tv, NULL);
+    return tv.tv_sec + tv.tv_usec / 1e6;
+}
+
+/* 16^e mod m. m stays below 2^32, so the products fit in 64 bits. */
+static uint64_t
+bbp_modpow16(uint64_t e, uint64_t m)
+{
+    uint64_t r = 1 % m, b = 16 % m;
+
+    while (e) {
+        if (e & 1)
+            r = r * b % m;
+        b = b * b % m;
+        e >>= 1;
+    }
+    return r;
+}
+
+/* Fractional part of sum_{k>=0} 16^(d-k) / (8k+j). */
+static double
+bbp_series(uint64_t d, int j)
+{
+    double   s = 0.0;
+    uint64_t k;
+
+    for (k = 0; k <= d; k++) {
+        s += (double)bbp_modpow16(d - k, 8 * k + j) / (double)(8 * k + j);
+        s -= floor(s);
+    }
+    for (k = d + 1; k <= d + 16; k++)
+        s += pow(16.0, (double)d - (double)k) / (double)(8 * k + j);
+    return s - floor(s);
+}
+
+/* Hex digit d+1 of pi after the point (Bailey-Borwein-Plouffe). */
+static int
+bbp_hex_digit(uint64_t d)
+{
+    double x = 4 * bbp_series(d, 1) - 2 * bbp_series(d, 4) - bbp_series(d, 5) - bbp_series(d, 6);
+
+    x -= floor(x);
+    return (int)(x * 16.0);
+}
+
+/* CPU port of the BBP pi kernel that used to run on the GPU here: compute
+ * pi hex digits for `seconds` of wall time. Unlike sleep() this keeps the
+ * rank's core busy, so a PDC server sharing the core competes with it.
+ * Returns the number of digits computed. */
+static uint64_t
+bbp_compute(double seconds, int rank, unsigned *checksum)
+{
+    double   start = wall_time();
+    uint64_t n     = 0;
+    uint64_t base  = BBP_DIGIT_BASE + (uint64_t)rank % BBP_DIGIT_SPAN;
+    unsigned sum   = 0;
+
+    if (seconds <= 0)
+        return 0;
+    do {
+        sum = sum * 31 + (unsigned)bbp_hex_digit(base + n % BBP_DIGIT_SPAN);
+        n++;
+    } while (wall_time() - start < seconds);
+    *checksum = sum;
+    return n;
 }
 
 /* In addition to the existing per-operation LOG_WARNING lines (left
@@ -60,8 +128,8 @@ print_usage()
  * create + transfer create/start/wait/close + object close, summed) are
  * real MPI_Wtime brackets around a barrier, matching the timing
  * convention used throughout pdc_helper_scripts/analysis_scripts/ and
- * curl_analysis_scripts/. write_s deliberately EXCLUDES the sleep(3)
- * call between transfer_start and transfer_wait (the synthetic
+ * curl_analysis_scripts/. write_s deliberately EXCLUDES the BBP compute
+ * phase between transfer_start and transfer_wait (the synthetic
  * "emulate compute" delay, up to 100s/step in the real sweep scripts)
  * -- that's an injected artificial gap, not real I/O cost, and folding
  * it into write_s would make every transform look identically,
@@ -85,9 +153,9 @@ main(int argc, char **argv)
     pdcid_t     pdc_id, cont_prop, cont_id, region_local, region_remote;
     pdcid_t     obj_prop_float, obj_prop_int;
     pdcid_t     obj_ids[8];
-    float *     dx, *dy, *dz, *ux, *uy, *uz, *q;
-    int *       id;
-    int         ndim = 1, steps = 1, sleeptime = 0;
+    float      *dx, *dy, *dz, *ux, *uy, *uz, *q;
+    int        *id;
+    int         ndim = 1, steps = 1, compute_time = 0;
     uint64_t    numparticles, dims[1], offset_local[1], offset_remote[1], mysize[1];
     double      t0, t1, t_setup0 = 0, t_setup1 = 0, setup_s = 0, step_write_s;
     const char *obj_names[] = {"dX", "dY", "dZ", "Ux", "Uy", "Uz", "q", "i"};
@@ -108,13 +176,13 @@ main(int argc, char **argv)
     if (argc >= 3)
         steps = atoi(argv[2]);
     if (argc >= 4)
-        sleeptime = atoi(argv[3]);
+        compute_time = atoi(argv[3]);
     if (argc >= 5)
         transformation_str = argv[4];
 
     if (rank == 0)
-        LOG_WARNING("Writing %" PRIu64 " particles per rank for %d steps with %d sec sleep time.\n",
-                    numparticles, steps, sleeptime);
+        LOG_WARNING("Writing %" PRIu64 " particles per rank for %d steps with %d sec BBP compute time.\n",
+                    numparticles, steps, compute_time);
 
     dims[0] = numparticles * size;
 
@@ -320,19 +388,25 @@ main(int argc, char **argv)
         if (rank == 0)
             LOG_WARNING("Transfer start time: %.5e\n", t1 - t0);
 #endif
-        // Emulate compute with sleep
+        // Emulate the simulation's compute phase while the transfers are in flight.
         if (iter != steps - 1) {
-            if (rank == 0)
-                LOG_WARNING("Sleep start: %llu.00\n", sleeptime);
-            double loop_start = MPI_Wtime();
-            // Call C function which launches kernel here
-            sleep(sleeptime);
-            double loop_end = MPI_Wtime();
+            unsigned checksum   = 0;
+            double   c0         = wall_time();
+            uint64_t digits     = bbp_compute(compute_time, rank, &checksum);
+            double   c1         = wall_time();
+            uint64_t digits_sum = digits, digits_min = digits, digits_max = digits;
+
+#ifdef ENABLE_MPI
+            MPI_Reduce(&digits, &digits_sum, 1, MPI_UINT64_T, MPI_SUM, 0, MPI_COMM_WORLD);
+            MPI_Reduce(&digits, &digits_min, 1, MPI_UINT64_T, MPI_MIN, 0, MPI_COMM_WORLD);
+            MPI_Reduce(&digits, &digits_max, 1, MPI_UINT64_T, MPI_MAX, 0, MPI_COMM_WORLD);
+#endif
+            // mode,step,n_ranks,compute_s,digits_total,digits_min_rank,digits_max_rank,checksum
             if (rank == 0) {
-                LOG_WARNING("\nTotal time for %d iterations: %f s\n", NUM_ITERATIONS, loop_end - loop_start);
+                printf("vpicio_compute,%d,%d,%.6f,%" PRIu64 ",%" PRIu64 ",%" PRIu64 ",%u\n", iter, size,
+                       c1 - c0, digits_sum, digits_min, digits_max, checksum);
+                fflush(stdout);
             }
-            if (rank == 0)
-                LOG_WARNING("Sleep end: %llu.00\n", sleeptime);
         }
 
 #ifdef ENABLE_MPI
