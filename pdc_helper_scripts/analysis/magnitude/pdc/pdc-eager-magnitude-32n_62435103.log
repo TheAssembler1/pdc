@@ -1,0 +1,7 @@
+ERROR: /pscratch/sd/n/nlewi26/src/work_space/source/pdc/pdc_helper_scripts/analysis/magnitude/pdc/../../../../build/bin/pdc_server has missing libraries (PDC_ENV=/pscratch/sd/n/nlewi26/src/work_space/source/pdc/pdc_helper_scripts/analysis/magnitude/pdc/../../../../../../pdc_env.sh):
+	libmercury.so.2 => not found
+	libna.so.3 => not found
+	libmercury_util.so.3 => not found
+	libmercury.so.2 => not found
+	libna.so.6 => not found
+	libmercury_util.so.4 => not found
