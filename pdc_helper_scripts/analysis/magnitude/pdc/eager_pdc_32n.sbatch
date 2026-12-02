@@ -2,9 +2,10 @@
 # PDC DataFlyway (eager) magnitude analysis on 32 nodes with 32 client
 # ranks/node, run three times in one job: 8, 16 and 32 PDC servers/node.
 # Same workflow as eager_pdc.sbatch, which is left unchanged; this job only
-# overrides the sweep and uses srun_client_eager_32n.sh and
-# srun_close_server_32n.sh, whose client endpoints start past the server
-# endpoints (the originals assume at most 8 servers/node).
+# overrides the sweep and uses the *_32n.sh steps, which leave HG_HOST unset
+# so PDC picks non-overlapping CXI endpoints itself (servers cxi0:128+,
+# clients cxi0:256+). The originals hard-code cxi0:<local rank> for servers
+# and +8 for clients, which only works up to 8 servers/node.
 #
 # Submit: sbatch eager_pdc_32n.sbatch
 # Results and per-step logs land in ./<MM_DD_YYYY>-<jobid>/.
@@ -46,7 +47,7 @@ for SERVERS_PER_NODE in $SERVER_SWEEP; do
   export SERVERS_PER_NODE
   export SERVER_TOTAL_TASKS=$((NUM_NODES * SERVERS_PER_NODE))
 
-  ./srun_server.sh
+  ./srun_server_32n.sh
   STEP_RAW=$(mktemp "$OUTDIR/.step_raw.XXXXXX")
   RESULTS="$STEP_RAW" ./srun_client_eager_32n.sh
   ./srun_close_server_32n.sh

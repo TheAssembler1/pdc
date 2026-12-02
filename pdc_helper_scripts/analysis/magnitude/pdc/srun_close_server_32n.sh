@@ -1,7 +1,7 @@
 #!/bin/bash
-# srun_close_server.sh for eager_pdc_32n.sbatch: identical, except the
-# close_server endpoints start after the servers' (cxi0:SERVERS_PER_NODE+)
-# instead of at a fixed +8, which collides with 16 or 32 servers/node.
+# srun_close_server.sh for eager_pdc_32n.sbatch: identical, except HG_HOST
+# is left unset so PDC picks the close_server endpoints itself (cxi0:256 +
+# local rank, clear of the servers' cxi0:128 + local rank).
 #
 # Required env: BIN_DIR, NUM_NODES, SERVERS_PER_NODE, SERVER_TOTAL_TASKS,
 #   LOG_TAG
@@ -15,7 +15,7 @@ srun \
   --ntasks-per-node="$SERVERS_PER_NODE" \
   --error="close_server_${LOG_TAG}_${NUM_NODES}.err" \
   --output="close_server_${LOG_TAG}_${NUM_NODES}.log" \
-  bash -c 'export HG_HOST=cxi0:$((SLURM_LOCALID + SERVERS_PER_NODE)); exec ./close_server'
+  bash -c 'unset HG_HOST; exec ./close_server'
 popd
 
 # Let the backgrounded server step fully exit before the job script moves on.
