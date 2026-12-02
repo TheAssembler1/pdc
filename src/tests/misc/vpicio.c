@@ -153,8 +153,8 @@ main(int argc, char **argv)
     pdcid_t     pdc_id, cont_prop, cont_id, region_local, region_remote;
     pdcid_t     obj_prop_float, obj_prop_int;
     pdcid_t     obj_ids[8];
-    float      *dx, *dy, *dz, *ux, *uy, *uz, *q;
-    int        *id;
+    float *     dx, *dy, *dz, *ux, *uy, *uz, *q;
+    int *       id;
     int         ndim = 1, steps = 1, compute_time = 0;
     uint64_t    numparticles, dims[1], offset_local[1], offset_remote[1], mysize[1];
     double      t0, t1, t_setup0 = 0, t_setup1 = 0, setup_s = 0, step_write_s;
