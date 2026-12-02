@@ -19,7 +19,7 @@
 #SBATCH --ntasks-per-node=32
 #SBATCH --cpus-per-task=2
 #SBATCH --account=m2621
-#SBATCH --time=01:15:00
+#SBATCH --time=00:15:00
 #SBATCH --constraint=cpu
 #SBATCH --qos=regular
 #SBATCH --output=%x_%j.log
