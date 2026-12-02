@@ -36,6 +36,22 @@ export NUM_NODES=$SLURM_JOB_NUM_NODES
 export CLIENT_TOTAL_TASKS=$((NUM_NODES * CLIENTS_PER_NODE))
 
 export BIN_DIR=${BIN_DIR:-$PWD/../../../../build/bin}
+
+# sbatch only inherits the submitting shell's environment, so a job
+# submitted from a fresh login can't find libmercury. Source the workspace
+# env script (default: <work_space>/pdc_env.sh, six levels up from here),
+# then refuse to start if any binary still has unresolved libraries.
+PDC_ENV=${PDC_ENV:-$SLURM_SUBMIT_DIR/../../../../../../pdc_env.sh}
+if [ -f "$PDC_ENV" ]; then
+  source "$PDC_ENV"
+fi
+for b in pdc_server bench_magnitude close_server; do
+  if ldd "$BIN_DIR/$b" | grep -q 'not found'; then
+    echo "ERROR: $BIN_DIR/$b has missing libraries (PDC_ENV=$PDC_ENV):" >&2
+    ldd "$BIN_DIR/$b" | grep 'not found' >&2
+    exit 1
+  fi
+done
 export PDC_DATA_LOC=${PDC_DATA_LOC:-$SCRATCH/pdc_analysis_bench}
 export PDC_TMPDIR=${PDC_TMPDIR:-$PDC_DATA_LOC}
 mkdir -p "$PDC_DATA_LOC"
