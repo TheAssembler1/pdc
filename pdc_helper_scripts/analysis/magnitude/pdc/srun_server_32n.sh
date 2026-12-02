@@ -3,7 +3,8 @@
 # unset so PDC picks each server's CXI endpoint itself (cxi0:128 + local
 # rank on Perlmutter). The explicit cxi0:$SLURM_LOCALID in srun_server.sh
 # uses the low PIDs that MPI ranks can also take, which is fragile with 16
-# or 32 servers plus 32 clients per node.
+# or 32 servers plus 32 clients per node. Runs with --overlap so the
+# servers share the job's 32 cores/node with the clients.
 #
 # Required env: BIN_DIR, PDC_DATA_LOC, NUM_NODES, SERVERS_PER_NODE,
 #   SERVER_TOTAL_TASKS, LOG_TAG
@@ -29,6 +30,9 @@ rm -rf "${PDC_DATA_LOC:?}"/*
 srun \
   -N "$NUM_NODES" \
   -n "$SERVER_TOTAL_TASKS" \
+  -c 2 \
+  --overlap \
+  --cpu-bind=cores \
   --ntasks-per-node="$SERVERS_PER_NODE" \
   --error="server_${LOG_TAG}_${NUM_NODES}.err" \
   --output="server_${LOG_TAG}_${NUM_NODES}.log" \

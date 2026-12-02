@@ -7,13 +7,17 @@
 # clients cxi0:256+). The originals hard-code cxi0:<local rank> for servers
 # and +8 for clients, which only works up to 8 servers/node.
 #
+# Each node gets 32 cores (32 tasks x 2 hardware threads). Servers, clients
+# and close_server all run with srun --overlap on those same 32 cores, so at
+# 32 servers/node every core runs one server and one client.
+#
 # Submit: sbatch eager_pdc_32n.sbatch
 # Results and per-step logs land in ./<MM_DD_YYYY>-<jobid>/.
 
 #SBATCH --job-name=pdc-eager-magnitude-32n
 #SBATCH --nodes=32
-#SBATCH --ntasks-per-node=64
-#SBATCH --cpus-per-task=3
+#SBATCH --ntasks-per-node=32
+#SBATCH --cpus-per-task=2
 #SBATCH --account=m2621
 #SBATCH --time=01:15:00
 #SBATCH --constraint=cpu
@@ -24,7 +28,7 @@ set -u
 cd "$SLURM_SUBMIT_DIR"
 
 source "$SLURM_SUBMIT_DIR/../../common.sh"
-# #SBATCH --ntasks-per-node above = largest sweep step (32) + 32 clients.
+# Servers and clients overlap on the 32 cores/node allocated above.
 export SERVER_SWEEP="8 16 32"
 export CLIENTS_PER_NODE=32
 
