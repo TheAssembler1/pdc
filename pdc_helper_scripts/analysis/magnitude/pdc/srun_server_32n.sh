@@ -1,10 +1,11 @@
 #!/bin/bash
-# srun_server.sh for eager_pdc_32n.sbatch: identical, except HG_HOST is left
-# unset so PDC picks each server's CXI endpoint itself (cxi0:128 + local
-# rank on Perlmutter). The explicit cxi0:$SLURM_LOCALID in srun_server.sh
-# uses the low PIDs that MPI ranks can also take, which is fragile with 16
-# or 32 servers plus 32 clients per node. Runs with --overlap so the
-# servers share the job's 32 cores/node with the clients.
+# srun_server.sh for eager_pdc_32n.sbatch: identical, except servers use
+# CXI endpoints cxi0:128 + local rank instead of cxi0:<local rank>, so they
+# never overlap the clients (PDC picks cxi0:256 + local rank for clients when
+# HG_HOST is unset). pdc_server, unlike the client, does not choose a CXI
+# endpoint itself: with HG_HOST unset it falls back to hostname:port, which
+# ofi+cxi rejects. Runs with --overlap so the servers share the job's 32
+# cores/node with the clients.
 #
 # Required env: BIN_DIR, PDC_DATA_LOC, NUM_NODES, SERVERS_PER_NODE,
 #   SERVER_TOTAL_TASKS, LOG_TAG
@@ -36,7 +37,7 @@ srun \
   --ntasks-per-node="$SERVERS_PER_NODE" \
   --error="server_${LOG_TAG}_${NUM_NODES}.err" \
   --output="server_${LOG_TAG}_${NUM_NODES}.log" \
-  bash -c 'unset HG_HOST; exec ./pdc_server' &
+  bash -c 'export HG_HOST=cxi0:$((128 + SLURM_LOCALID)); exec ./pdc_server' &
 popd
 
 # Give the servers time to stand up and publish their address info before
