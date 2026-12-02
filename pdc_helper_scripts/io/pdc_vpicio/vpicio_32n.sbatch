@@ -8,8 +8,9 @@
 #     same 32 cores/node (32 tasks x 2 hardware threads);
 #   - servers use CXI endpoints cxi0:128+, clients cxi0:256+.
 #
-# Each step's BBP throughput lands in the CSV next to its write time
-# (bbp_digits_total / bbp_digits_min_rank); fewer digits at more servers
+# The BBP kernel is launched back to back until COMPUTE_TIME (40 s) has
+# passed; each step's launch count lands in the CSV next to its write time
+# (bbp_launches_total / bbp_launches_min_rank). Fewer launches at more servers
 # per node means the servers took CPU away from the simulation.
 #
 # Submit: sbatch vpicio_32n.sbatch
@@ -68,7 +69,7 @@ mkdir -p "$OUTDIR"
 export RESULTS=$OUTDIR/results_vpicio_bbp_32n_${SLURM_JOB_ID}.csv
 export SERVER_PID_FILE=$OUTDIR/.server_pid
 
-echo "servers_per_node,mode,step,n_ranks,transform,setup_s,write_s,step_total_s,compute_s,bbp_digits_total,bbp_digits_min_rank,avg_close_s,total_with_close_s,last_step_write_s" > "$RESULTS"
+echo "servers_per_node,mode,step,n_ranks,transform,setup_s,write_s,step_total_s,compute_s,bbp_launches_total,bbp_launches_min_rank,avg_close_s,total_with_close_s,last_step_write_s" > "$RESULTS"
 
 for SERVERS_PER_NODE in $SERVER_SWEEP; do
   export SERVERS_PER_NODE
@@ -103,7 +104,7 @@ for SERVERS_PER_NODE in $SERVER_SWEEP; do
   last_step_write_s=$(grep '^vpicio,' "$CLIENT_LOG" 2>/dev/null | tail -1 | awk -F, '{print $6}')
 
   # vpicio,step,n_ranks,transform,setup_s,write_s,step_total_s
-  # vpicio_compute,step,n_ranks,compute_s,digits_total,digits_min,digits_max,checksum
+  # vpicio_compute,step,n_ranks,compute_s,launches_total,launches_min,launches_max,checksum
   # The last step has no compute phase, so its compute columns stay empty.
   if grep -q '^vpicio,' "$CLIENT_LOG" 2>/dev/null; then
     grep '^vpicio' "$CLIENT_LOG" | awk -F, -v OFS=, -v srv="$SERVERS_PER_NODE" \

@@ -35,11 +35,13 @@
 
 #define NPARTICLES 8388608
 
-/* Hex digit positions the BBP kernel works on. Every digit near this
- * position costs about the same, so digits/second is a steady measure of
- * how much CPU a rank got during the compute phase. */
-#define BBP_DIGIT_BASE 100000
-#define BBP_DIGIT_SPAN 1024
+/* One BBP kernel launch computes BBP_KERNEL_DIGITS consecutive pi hex
+ * digits starting near BBP_DIGIT_BASE. Every launch costs about the same
+ * (under a second on one core), so launches completed in the compute
+ * phase measure how much CPU a rank got. */
+#define BBP_DIGIT_BASE    100000
+#define BBP_DIGIT_SPAN    1024
+#define BBP_KERNEL_DIGITS 8
 
 void
 print_usage()
@@ -97,26 +99,40 @@ bbp_hex_digit(uint64_t d)
     return (int)(x * 16.0);
 }
 
-/* CPU port of the BBP pi kernel that used to run on the GPU here: compute
- * pi hex digits for `seconds` of wall time. Unlike sleep() this keeps the
- * rank's core busy, so a PDC server sharing the core competes with it.
- * Returns the number of digits computed. */
+/* One launch of the BBP pi kernel (a CPU port of the one that used to run
+ * on the GPU here). Returns a checksum of the digits so the work can't be
+ * optimized away. */
+static unsigned
+bbp_kernel(uint64_t first_digit)
+{
+    unsigned sum = 0;
+    int      i;
+
+    for (i = 0; i < BBP_KERNEL_DIGITS; i++)
+        sum = sum * 31 + (unsigned)bbp_hex_digit(first_digit + i);
+    return sum;
+}
+
+/* Launch the BBP kernel back to back until at least `seconds` of wall time
+ * have passed. Unlike sleep() this keeps the rank's core busy, so a PDC
+ * server sharing the core competes with it. Returns the number of
+ * launches. */
 static uint64_t
 bbp_compute(double seconds, int rank, unsigned *checksum)
 {
-    double   start = wall_time();
-    uint64_t n     = 0;
-    uint64_t base  = BBP_DIGIT_BASE + (uint64_t)rank % BBP_DIGIT_SPAN;
-    unsigned sum   = 0;
+    double   start    = wall_time();
+    uint64_t launches = 0;
+    uint64_t base     = BBP_DIGIT_BASE + (uint64_t)rank % BBP_DIGIT_SPAN;
+    unsigned sum      = 0;
 
     if (seconds <= 0)
         return 0;
     do {
-        sum = sum * 31 + (unsigned)bbp_hex_digit(base + n % BBP_DIGIT_SPAN);
-        n++;
+        sum = sum * 31 + bbp_kernel(base + launches * BBP_KERNEL_DIGITS % BBP_DIGIT_SPAN);
+        launches++;
     } while (wall_time() - start < seconds);
     *checksum = sum;
-    return n;
+    return launches;
 }
 
 /* In addition to the existing per-operation LOG_WARNING lines (left
@@ -390,21 +406,21 @@ main(int argc, char **argv)
 #endif
         // Emulate the simulation's compute phase while the transfers are in flight.
         if (iter != steps - 1) {
-            unsigned checksum   = 0;
-            double   c0         = wall_time();
-            uint64_t digits     = bbp_compute(compute_time, rank, &checksum);
-            double   c1         = wall_time();
-            uint64_t digits_sum = digits, digits_min = digits, digits_max = digits;
+            unsigned checksum     = 0;
+            double   c0           = wall_time();
+            uint64_t launches     = bbp_compute(compute_time, rank, &checksum);
+            double   c1           = wall_time();
+            uint64_t launches_sum = launches, launches_min = launches, launches_max = launches;
 
 #ifdef ENABLE_MPI
-            MPI_Reduce(&digits, &digits_sum, 1, MPI_UINT64_T, MPI_SUM, 0, MPI_COMM_WORLD);
-            MPI_Reduce(&digits, &digits_min, 1, MPI_UINT64_T, MPI_MIN, 0, MPI_COMM_WORLD);
-            MPI_Reduce(&digits, &digits_max, 1, MPI_UINT64_T, MPI_MAX, 0, MPI_COMM_WORLD);
+            MPI_Reduce(&launches, &launches_sum, 1, MPI_UINT64_T, MPI_SUM, 0, MPI_COMM_WORLD);
+            MPI_Reduce(&launches, &launches_min, 1, MPI_UINT64_T, MPI_MIN, 0, MPI_COMM_WORLD);
+            MPI_Reduce(&launches, &launches_max, 1, MPI_UINT64_T, MPI_MAX, 0, MPI_COMM_WORLD);
 #endif
-            // mode,step,n_ranks,compute_s,digits_total,digits_min_rank,digits_max_rank,checksum
+            // mode,step,n_ranks,compute_s,launches_total,launches_min_rank,launches_max_rank,checksum
             if (rank == 0) {
                 printf("vpicio_compute,%d,%d,%.6f,%" PRIu64 ",%" PRIu64 ",%" PRIu64 ",%u\n", iter, size,
-                       c1 - c0, digits_sum, digits_min, digits_max, checksum);
+                       c1 - c0, launches_sum, launches_min, launches_max, checksum);
                 fflush(stdout);
             }
         }
