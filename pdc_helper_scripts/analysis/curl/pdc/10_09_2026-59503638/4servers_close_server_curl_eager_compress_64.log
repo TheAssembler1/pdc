@@ -1,0 +1,519 @@
+[INFO] PDC_CLIENT[0]: PDC_DEBUG set to 0
+[INFO] PDC_CLIENT[136]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[201]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[41]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[45]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[138]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[160]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[248]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[180]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[101]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[4]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[202]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[56]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[192]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[0]: Found 256 PDC Metadata servers, running with 256 PDC clients
+[INFO] PDC_CLIENT[43]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[46]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[212]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[80]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[240]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[137]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[161]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[184]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[249]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[112]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[181]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[102]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[5]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[65]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[203]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[216]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[8]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[57]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[193]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[168]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[0]: Environment variable HG_TRANSPORT was NOT set, default to ofi+cxi
+[INFO] PDC_CLIENT[0]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[40]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[116]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[76]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[252]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[44]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[213]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[220]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[145]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[81]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[241]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[139]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[162]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[185]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[250]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[113]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[182]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[103]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[6]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[172]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[28]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[66]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[200]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[217]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[9]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[58]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[195]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[169]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[0]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[0]: Connection string: ofi+cxi://cxi0:8
+[INFO] PDC_CLIENT[42]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[117]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[245]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[77]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[165]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[254]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[69]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[85]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[47]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[236]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[191]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[215]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[221]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[152]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[146]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[83]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[242]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[128]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[163]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[72]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[186]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[251]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[115]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[183]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[100]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[148]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[132]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[60]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[7]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[175]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[54]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[29]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[108]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[156]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[104]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[48]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[67]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[218]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[10]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[59]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[194]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[170]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[1]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[118]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[246]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[79]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[197]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[164]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[228]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[255]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[70]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[84]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[96]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[237]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[188]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[214]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[222]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[153]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[147]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[82]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[243]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[129]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[208]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[16]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[176]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[120]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[73]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[187]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[114]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[205]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[149]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[36]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[134]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[61]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[140]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[173]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[12]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[52]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[31]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[109]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[157]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[107]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[49]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[32]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[64]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[219]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[24]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[11]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[232]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[171]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[2]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[89]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[119]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[124]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[244]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[78]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[198]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[166]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[20]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[229]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[253]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[92]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[71]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[86]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[224]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[97]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[238]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[189]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[223]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[154]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[144]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[130]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[210]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[17]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[178]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[121]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[75]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[206]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[150]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[37]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[135]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[62]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[141]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[174]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[13]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[53]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[30]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[110]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[158]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[105]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[50]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[34]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[25]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[233]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[3]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[90]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[125]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[247]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[199]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[167]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[21]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[230]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[94]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[68]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[87]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[225]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[98]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[239]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[190]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[155]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[131]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[209]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[18]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[179]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[122]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[74]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[207]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[151]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[38]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[133]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[63]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[142]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[14]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[55]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[111]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[159]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[106]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[51]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[35]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[26]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[235]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[91]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[126]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[196]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[22]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[231]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[95]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[226]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[99]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[211]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[19]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[177]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[123]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[204]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[39]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[143]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[15]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[33]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[27]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[234]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[88]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[127]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[23]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[93]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[227]: Environment variable HG_HOST was set
+[INFO] PDC_CLIENT[0]: Scoped Slingshot CXI auth for Mercury: svc=1 vni=1 device=cxi0
+[INFO] PDC_CLIENT[0]: Using [/pscratch/sd/n/nlewi26/pdc_curl_analysis_bench] as tmp dir, 1 clients per server
+[15:31:12.561533] [WARNING] [close_server.c:56] PDC_CLIENT[4]: total close time = 30.499949
+[15:31:12.561830] [WARNING] [close_server.c:56] PDC_CLIENT[72]: total close time = 30.500216
+[15:31:12.561849] [WARNING] [close_server.c:56] PDC_CLIENT[6]: total close time = 30.500249
+[15:31:12.563192] [WARNING] [close_server.c:56] PDC_CLIENT[204]: total close time = 30.501596
+[15:31:12.563285] [WARNING] [close_server.c:56] PDC_CLIENT[75]: total close time = 30.501669
+[15:31:12.563310] [WARNING] [close_server.c:56] PDC_CLIENT[253]: total close time = 30.501760
+[15:31:12.563382] [WARNING] [close_server.c:56] PDC_CLIENT[16]: total close time = 30.501744
+[15:31:12.563432] [WARNING] [close_server.c:56] PDC_CLIENT[200]: total close time = 30.501827
+[15:31:12.563360] [WARNING] [close_server.c:56] PDC_CLIENT[254]: total close time = 30.501811
+[15:31:12.563514] [WARNING] [close_server.c:56] PDC_CLIENT[222]: total close time = 30.501917
+[15:31:12.563481] [WARNING] [close_server.c:56] PDC_CLIENT[36]: total close time = 30.501869
+[15:31:12.563393] [WARNING] [close_server.c:56] PDC_CLIENT[218]: total close time = 30.501836
+[15:31:12.563472] [WARNING] [close_server.c:56] PDC_CLIENT[252]: total close time = 30.501908
+[15:31:12.563506] [WARNING] [close_server.c:56] PDC_CLIENT[84]: total close time = 30.501912
+[15:31:12.563592] [WARNING] [close_server.c:56] PDC_CLIENT[19]: total close time = 30.501955
+[15:31:12.563593] [WARNING] [close_server.c:56] PDC_CLIENT[38]: total close time = 30.501985
+[15:31:12.563543] [WARNING] [close_server.c:56] PDC_CLIENT[60]: total close time = 30.501973
+[15:31:12.563751] [WARNING] [close_server.c:56] PDC_CLIENT[28]: total close time = 30.501934
+[15:31:12.563459] [WARNING] [close_server.c:56] PDC_CLIENT[216]: total close time = 30.501898
+[15:31:12.564052] [WARNING] [close_server.c:56] PDC_CLIENT[164]: total close time = 30.502112
+[15:31:12.563821] [WARNING] [close_server.c:56] PDC_CLIENT[69]: total close time = 30.502184
+[15:31:12.563908] [WARNING] [close_server.c:56] PDC_CLIENT[48]: total close time = 30.502340
+[15:31:12.563911] [WARNING] [close_server.c:56] PDC_CLIENT[64]: total close time = 30.502298
+[15:31:12.563948] [WARNING] [close_server.c:56] PDC_CLIENT[80]: total close time = 30.502344
+[15:31:12.563973] [WARNING] [close_server.c:56] PDC_CLIENT[205]: total close time = 30.502386
+[15:31:12.563964] [WARNING] [close_server.c:56] PDC_CLIENT[37]: total close time = 30.502365
+[15:31:12.563941] [WARNING] [close_server.c:56] PDC_CLIENT[35]: total close time = 30.502312
+[15:31:12.563932] [WARNING] [close_server.c:56] PDC_CLIENT[124]: total close time = 30.502321
+[15:31:12.564024] [WARNING] [close_server.c:56] PDC_CLIENT[188]: total close time = 30.502471
+[15:31:12.563948] [WARNING] [close_server.c:56] PDC_CLIENT[206]: total close time = 30.502355
+[15:31:12.564033] [WARNING] [close_server.c:56] PDC_CLIENT[151]: total close time = 30.502443
+[15:31:12.564082] [WARNING] [close_server.c:56] PDC_CLIENT[14]: total close time = 30.502482
+[15:31:12.563973] [WARNING] [close_server.c:56] PDC_CLIENT[34]: total close time = 30.502347
+[15:31:12.564087] [WARNING] [close_server.c:56] PDC_CLIENT[171]: total close time = 30.502440
+[15:31:12.564085] [WARNING] [close_server.c:56] PDC_CLIENT[3]: total close time = 30.502463
+[15:31:12.563972] [WARNING] [close_server.c:56] PDC_CLIENT[126]: total close time = 30.502368
+[15:31:12.564176] [WARNING] [close_server.c:56] PDC_CLIENT[112]: total close time = 30.502588
+[15:31:12.564091] [WARNING] [close_server.c:56] PDC_CLIENT[32]: total close time = 30.502448
+[15:31:12.564185] [WARNING] [close_server.c:56] PDC_CLIENT[65]: total close time = 30.502565
+[15:31:12.564168] [WARNING] [close_server.c:56] PDC_CLIENT[201]: total close time = 30.502563
+[15:31:12.564220] [WARNING] [close_server.c:56] PDC_CLIENT[168]: total close time = 30.502570
+[15:31:12.564226] [WARNING] [close_server.c:56] PDC_CLIENT[0]: total close time = 30.502608
+[15:31:12.564223] [WARNING] [close_server.c:56] PDC_CLIENT[197]: total close time = 30.502607
+[15:31:12.564479] [WARNING] [close_server.c:56] PDC_CLIENT[166]: total close time = 30.502550
+[15:31:12.564119] [WARNING] [close_server.c:56] PDC_CLIENT[85]: total close time = 30.502534
+[15:31:12.564354] [WARNING] [close_server.c:56] PDC_CLIENT[212]: total close time = 30.502631
+[15:31:12.564322] [WARNING] [close_server.c:56] PDC_CLIENT[220]: total close time = 30.502713
+[15:31:12.564193] [WARNING] [close_server.c:56] PDC_CLIENT[139]: total close time = 30.502631
+[15:31:12.564305] [WARNING] [close_server.c:56] PDC_CLIENT[156]: total close time = 30.502681
+[15:31:12.564311] [WARNING] [close_server.c:56] PDC_CLIENT[202]: total close time = 30.502692
+[15:31:12.564332] [WARNING] [close_server.c:56] PDC_CLIENT[76]: total close time = 30.502744
+[15:31:12.564317] [WARNING] [close_server.c:56] PDC_CLIENT[198]: total close time = 30.502700
+[15:31:12.564505] [WARNING] [close_server.c:56] PDC_CLIENT[215]: total close time = 30.502789
+[15:31:12.564292] [WARNING] [close_server.c:56] PDC_CLIENT[136]: total close time = 30.502737
+[15:31:12.564373] [WARNING] [close_server.c:56] PDC_CLIENT[207]: total close time = 30.502774
+[15:31:12.564317] [WARNING] [close_server.c:56] PDC_CLIENT[61]: total close time = 30.502739
+[15:31:12.564313] [WARNING] [close_server.c:56] PDC_CLIENT[140]: total close time = 30.502730
+[15:31:12.564658] [WARNING] [close_server.c:56] PDC_CLIENT[29]: total close time = 30.502832
+[15:31:12.564640] [WARNING] [close_server.c:56] PDC_CLIENT[26]: total close time = 30.502825
+[15:31:12.564432] [WARNING] [close_server.c:56] PDC_CLIENT[233]: total close time = 30.502824
+[15:31:12.564323] [WARNING] [close_server.c:56] PDC_CLIENT[192]: total close time = 30.502806
+[15:31:12.564475] [WARNING] [close_server.c:56] PDC_CLIENT[77]: total close time = 30.502899
+[15:31:12.564486] [WARNING] [close_server.c:56] PDC_CLIENT[196]: total close time = 30.502865
+[15:31:12.564428] [WARNING] [close_server.c:56] PDC_CLIENT[225]: total close time = 30.502831
+[15:31:12.564328] [WARNING] [close_server.c:56] PDC_CLIENT[236]: total close time = 30.502772
+[15:31:12.564647] [WARNING] [close_server.c:56] PDC_CLIENT[223]: total close time = 30.503050
+[15:31:12.564649] [WARNING] [close_server.c:56] PDC_CLIENT[81]: total close time = 30.503036
+[15:31:12.564616] [WARNING] [close_server.c:56] PDC_CLIENT[137]: total close time = 30.503052
+[15:31:12.564680] [WARNING] [close_server.c:56] PDC_CLIENT[163]: total close time = 30.503104
+[15:31:12.564550] [WARNING] [close_server.c:56] PDC_CLIENT[102]: total close time = 30.502932
+[15:31:12.564666] [WARNING] [close_server.c:56] PDC_CLIENT[148]: total close time = 30.503072
+[15:31:12.564527] [WARNING] [close_server.c:56] PDC_CLIENT[135]: total close time = 30.502948
+[15:31:12.564475] [WARNING] [close_server.c:56] PDC_CLIENT[63]: total close time = 30.502892
+[15:31:12.564777] [WARNING] [close_server.c:56] PDC_CLIENT[31]: total close time = 30.502945
+[15:31:12.564664] [WARNING] [close_server.c:56] PDC_CLIENT[104]: total close time = 30.503061
+[15:31:12.564279] [WARNING] [close_server.c:56] PDC_CLIENT[50]: total close time = 30.502694
+[15:31:12.564777] [WARNING] [close_server.c:56] PDC_CLIENT[24]: total close time = 30.502946
+[15:31:12.564599] [WARNING] [close_server.c:56] PDC_CLIENT[232]: total close time = 30.502985
+[15:31:12.564624] [WARNING] [close_server.c:56] PDC_CLIENT[56]: total close time = 30.502896
+[15:31:12.564466] [WARNING] [close_server.c:56] PDC_CLIENT[193]: total close time = 30.502950
+[15:31:12.564726] [WARNING] [close_server.c:56] PDC_CLIENT[170]: total close time = 30.503078
+[15:31:12.564548] [WARNING] [close_server.c:56] PDC_CLIENT[119]: total close time = 30.502910
+[15:31:12.564555] [WARNING] [close_server.c:56] PDC_CLIENT[78]: total close time = 30.502979
+[15:31:12.564690] [WARNING] [close_server.c:56] PDC_CLIENT[199]: total close time = 30.503071
+[15:31:12.564617] [WARNING] [close_server.c:56] PDC_CLIENT[20]: total close time = 30.502979
+[15:31:12.564541] [WARNING] [close_server.c:56] PDC_CLIENT[228]: total close time = 30.502986
+[15:31:12.564552] [WARNING] [close_server.c:56] PDC_CLIENT[87]: total close time = 30.502953
+[15:31:12.564576] [WARNING] [close_server.c:56] PDC_CLIENT[224]: total close time = 30.502977
+[15:31:12.564897] [WARNING] [close_server.c:56] PDC_CLIENT[213]: total close time = 30.503175
+[15:31:12.564766] [WARNING] [close_server.c:56] PDC_CLIENT[83]: total close time = 30.503148
+[15:31:12.564836] [WARNING] [close_server.c:56] PDC_CLIENT[209]: total close time = 30.503251
+[15:31:12.564672] [WARNING] [close_server.c:56] PDC_CLIENT[176]: total close time = 30.503126
+[15:31:12.564705] [WARNING] [close_server.c:56] PDC_CLIENT[184]: total close time = 30.503189
+[15:31:12.564729] [WARNING] [close_server.c:56] PDC_CLIENT[181]: total close time = 30.503151
+[15:31:12.564582] [WARNING] [close_server.c:56] PDC_CLIENT[100]: total close time = 30.502976
+[15:31:12.564685] [WARNING] [close_server.c:56] PDC_CLIENT[149]: total close time = 30.503089
+[15:31:12.564631] [WARNING] [close_server.c:56] PDC_CLIENT[132]: total close time = 30.503060
+[15:31:12.564560] [WARNING] [close_server.c:56] PDC_CLIENT[62]: total close time = 30.502979
+[15:31:12.564856] [WARNING] [close_server.c:56] PDC_CLIENT[105]: total close time = 30.503241
+[15:31:12.564464] [WARNING] [close_server.c:56] PDC_CLIENT[51]: total close time = 30.502901
+[15:31:12.564964] [WARNING] [close_server.c:56] PDC_CLIENT[66]: total close time = 30.503349
+[15:31:12.565147] [WARNING] [close_server.c:56] PDC_CLIENT[27]: total close time = 30.503312
+[15:31:12.564947] [WARNING] [close_server.c:56] PDC_CLIENT[234]: total close time = 30.503314
+[15:31:12.564754] [WARNING] [close_server.c:56] PDC_CLIENT[195]: total close time = 30.503231
+[15:31:12.564930] [WARNING] [close_server.c:56] PDC_CLIENT[169]: total close time = 30.503277
+[15:31:12.564865] [WARNING] [close_server.c:56] PDC_CLIENT[1]: total close time = 30.503230
+[15:31:12.564943] [WARNING] [close_server.c:56] PDC_CLIENT[88]: total close time = 30.503342
+[15:31:12.564590] [WARNING] [close_server.c:56] PDC_CLIENT[116]: total close time = 30.502954
+[15:31:12.564748] [WARNING] [close_server.c:56] PDC_CLIENT[125]: total close time = 30.503136
+[15:31:12.564879] [WARNING] [close_server.c:56] PDC_CLIENT[79]: total close time = 30.503300
+[15:31:12.565156] [WARNING] [close_server.c:56] PDC_CLIENT[167]: total close time = 30.503210
+[15:31:12.564671] [WARNING] [close_server.c:56] PDC_CLIENT[21]: total close time = 30.503042
+[15:31:12.564564] [WARNING] [close_server.c:56] PDC_CLIENT[230]: total close time = 30.503006
+[15:31:12.564788] [WARNING] [close_server.c:56] PDC_CLIENT[94]: total close time = 30.503149
+[15:31:12.564815] [WARNING] [close_server.c:56] PDC_CLIENT[71]: total close time = 30.503182
+[15:31:12.564769] [WARNING] [close_server.c:56] PDC_CLIENT[226]: total close time = 30.503179
+[15:31:12.564711] [WARNING] [close_server.c:56] PDC_CLIENT[99]: total close time = 30.503147
+[15:31:12.564788] [WARNING] [close_server.c:56] PDC_CLIENT[238]: total close time = 30.503226
+[15:31:12.564968] [WARNING] [close_server.c:56] PDC_CLIENT[214]: total close time = 30.503251
+[15:31:12.564983] [WARNING] [close_server.c:56] PDC_CLIENT[147]: total close time = 30.503396
+[15:31:12.564994] [WARNING] [close_server.c:56] PDC_CLIENT[240]: total close time = 30.503344
+[15:31:12.564996] [WARNING] [close_server.c:56] PDC_CLIENT[128]: total close time = 30.503432
+[15:31:12.564853] [WARNING] [close_server.c:56] PDC_CLIENT[210]: total close time = 30.503267
+[15:31:12.565043] [WARNING] [close_server.c:56] PDC_CLIENT[162]: total close time = 30.503442
+[15:31:12.564662] [WARNING] [close_server.c:56] PDC_CLIENT[178]: total close time = 30.503107
+[15:31:12.564965] [WARNING] [close_server.c:56] PDC_CLIENT[120]: total close time = 30.503403
+[15:31:12.564984] [WARNING] [close_server.c:56] PDC_CLIENT[248]: total close time = 30.503413
+[15:31:12.565120] [WARNING] [close_server.c:56] PDC_CLIENT[113]: total close time = 30.503523
+[15:31:12.564884] [WARNING] [close_server.c:56] PDC_CLIENT[182]: total close time = 30.503291
+[15:31:12.565009] [WARNING] [close_server.c:56] PDC_CLIENT[101]: total close time = 30.503398
+[15:31:12.565017] [WARNING] [close_server.c:56] PDC_CLIENT[133]: total close time = 30.503452
+[15:31:12.565016] [WARNING] [close_server.c:56] PDC_CLIENT[141]: total close time = 30.503444
+[15:31:12.564962] [WARNING] [close_server.c:56] PDC_CLIENT[173]: total close time = 30.503361
+[15:31:12.564932] [WARNING] [close_server.c:56] PDC_CLIENT[15]: total close time = 30.503337
+[15:31:12.565120] [WARNING] [close_server.c:56] PDC_CLIENT[52]: total close time = 30.503516
+[15:31:12.564951] [WARNING] [close_server.c:56] PDC_CLIENT[108]: total close time = 30.503339
+[15:31:12.565184] [WARNING] [close_server.c:56] PDC_CLIENT[157]: total close time = 30.503562
+[15:31:12.564824] [WARNING] [close_server.c:56] PDC_CLIENT[106]: total close time = 30.503218
+[15:31:12.564755] [WARNING] [close_server.c:56] PDC_CLIENT[49]: total close time = 30.503168
+[15:31:12.564966] [WARNING] [close_server.c:56] PDC_CLIENT[67]: total close time = 30.503336
+[15:31:12.565268] [WARNING] [close_server.c:56] PDC_CLIENT[25]: total close time = 30.503432
+[15:31:12.564970] [WARNING] [close_server.c:56] PDC_CLIENT[8]: total close time = 30.503352
+[15:31:12.565040] [WARNING] [close_server.c:56] PDC_CLIENT[235]: total close time = 30.503424
+[15:31:12.565071] [WARNING] [close_server.c:56] PDC_CLIENT[91]: total close time = 30.503460
+[15:31:12.565079] [WARNING] [close_server.c:56] PDC_CLIENT[42]: total close time = 30.503447
+[15:31:12.565099] [WARNING] [close_server.c:56] PDC_CLIENT[117]: total close time = 30.503450
+[15:31:12.565069] [WARNING] [close_server.c:56] PDC_CLIENT[244]: total close time = 30.503433
+[15:31:12.565350] [WARNING] [close_server.c:56] PDC_CLIENT[165]: total close time = 30.503406
+[15:31:12.564671] [WARNING] [close_server.c:56] PDC_CLIENT[22]: total close time = 30.503037
+[15:31:12.564679] [WARNING] [close_server.c:56] PDC_CLIENT[231]: total close time = 30.503121
+[15:31:12.565085] [WARNING] [close_server.c:56] PDC_CLIENT[68]: total close time = 30.503447
+[15:31:12.564825] [WARNING] [close_server.c:56] PDC_CLIENT[227]: total close time = 30.503219
+[15:31:12.565027] [WARNING] [close_server.c:56] PDC_CLIENT[98]: total close time = 30.503454
+[15:31:12.565023] [WARNING] [close_server.c:56] PDC_CLIENT[44]: total close time = 30.503421
+[15:31:12.564896] [WARNING] [close_server.c:56] PDC_CLIENT[237]: total close time = 30.503322
+[15:31:12.565103] [WARNING] [close_server.c:56] PDC_CLIENT[190]: total close time = 30.503539
+[15:31:12.565031] [WARNING] [close_server.c:56] PDC_CLIENT[144]: total close time = 30.503445
+[15:31:12.565393] [WARNING] [close_server.c:56] PDC_CLIENT[241]: total close time = 30.503752
+[15:31:12.565338] [WARNING] [close_server.c:56] PDC_CLIENT[129]: total close time = 30.503771
+[15:31:12.565184] [WARNING] [close_server.c:56] PDC_CLIENT[211]: total close time = 30.503580
+[15:31:12.565257] [WARNING] [close_server.c:56] PDC_CLIENT[160]: total close time = 30.503670
+[15:31:12.564701] [WARNING] [close_server.c:56] PDC_CLIENT[177]: total close time = 30.503152
+[15:31:12.565050] [WARNING] [close_server.c:56] PDC_CLIENT[122]: total close time = 30.503486
+[15:31:12.565206] [WARNING] [close_server.c:56] PDC_CLIENT[185]: total close time = 30.503691
+[15:31:12.565355] [WARNING] [close_server.c:56] PDC_CLIENT[250]: total close time = 30.503779
+[15:31:12.565157] [WARNING] [close_server.c:56] PDC_CLIENT[115]: total close time = 30.503554
+[15:31:12.564892] [WARNING] [close_server.c:56] PDC_CLIENT[183]: total close time = 30.503320
+[15:31:12.564983] [WARNING] [close_server.c:56] PDC_CLIENT[103]: total close time = 30.503363
+[15:31:12.565091] [WARNING] [close_server.c:56] PDC_CLIENT[134]: total close time = 30.503512
+[15:31:12.565416] [WARNING] [close_server.c:56] PDC_CLIENT[142]: total close time = 30.503834
+[15:31:12.565240] [WARNING] [close_server.c:56] PDC_CLIENT[174]: total close time = 30.503624
+[15:31:12.565037] [WARNING] [close_server.c:56] PDC_CLIENT[12]: total close time = 30.503427
+[15:31:12.565128] [WARNING] [close_server.c:56] PDC_CLIENT[55]: total close time = 30.503534
+[15:31:12.564981] [WARNING] [close_server.c:56] PDC_CLIENT[111]: total close time = 30.503368
+[15:31:12.565163] [WARNING] [close_server.c:56] PDC_CLIENT[158]: total close time = 30.503542
+[15:31:12.565181] [WARNING] [close_server.c:56] PDC_CLIENT[107]: total close time = 30.503559
+[15:31:12.565128] [WARNING] [close_server.c:56] PDC_CLIENT[9]: total close time = 30.503520
+[15:31:12.565456] [WARNING] [close_server.c:56] PDC_CLIENT[58]: total close time = 30.503735
+[15:31:12.565120] [WARNING] [close_server.c:56] PDC_CLIENT[194]: total close time = 30.503597
+[15:31:12.565217] [WARNING] [close_server.c:56] PDC_CLIENT[90]: total close time = 30.503605
+[15:31:12.565178] [WARNING] [close_server.c:56] PDC_CLIENT[41]: total close time = 30.503558
+[15:31:12.565123] [WARNING] [close_server.c:56] PDC_CLIENT[118]: total close time = 30.503470
+[15:31:12.565225] [WARNING] [close_server.c:56] PDC_CLIENT[127]: total close time = 30.503604
+[15:31:12.565234] [WARNING] [close_server.c:56] PDC_CLIENT[245]: total close time = 30.503594
+[15:31:12.565015] [WARNING] [close_server.c:56] PDC_CLIENT[23]: total close time = 30.503380
+[15:31:12.564732] [WARNING] [close_server.c:56] PDC_CLIENT[229]: total close time = 30.503177
+[15:31:12.565273] [WARNING] [close_server.c:56] PDC_CLIENT[70]: total close time = 30.503621
+[15:31:12.565118] [WARNING] [close_server.c:56] PDC_CLIENT[96]: total close time = 30.503546
+[15:31:12.565271] [WARNING] [close_server.c:56] PDC_CLIENT[46]: total close time = 30.503670
+[15:31:12.565422] [WARNING] [close_server.c:56] PDC_CLIENT[189]: total close time = 30.503869
+[15:31:12.565561] [WARNING] [close_server.c:56] PDC_CLIENT[154]: total close time = 30.503963
+[15:31:12.565139] [WARNING] [close_server.c:56] PDC_CLIENT[146]: total close time = 30.503536
+[15:31:12.565416] [WARNING] [close_server.c:56] PDC_CLIENT[242]: total close time = 30.503775
+[15:31:12.565316] [WARNING] [close_server.c:56] PDC_CLIENT[130]: total close time = 30.503750
+[15:31:12.565315] [WARNING] [close_server.c:56] PDC_CLIENT[208]: total close time = 30.503721
+[15:31:12.565285] [WARNING] [close_server.c:56] PDC_CLIENT[161]: total close time = 30.503691
+[15:31:12.564995] [WARNING] [close_server.c:56] PDC_CLIENT[179]: total close time = 30.503450
+[15:31:12.565250] [WARNING] [close_server.c:56] PDC_CLIENT[121]: total close time = 30.503670
+[15:31:12.565318] [WARNING] [close_server.c:56] PDC_CLIENT[186]: total close time = 30.503815
+[15:31:12.565542] [WARNING] [close_server.c:56] PDC_CLIENT[251]: total close time = 30.503959
+[15:31:12.564917] [WARNING] [close_server.c:56] PDC_CLIENT[180]: total close time = 30.503341
+[15:31:12.565722] [WARNING] [close_server.c:56] PDC_CLIENT[150]: total close time = 30.504127
+[15:31:12.565662] [WARNING] [close_server.c:56] PDC_CLIENT[39]: total close time = 30.504060
+[15:31:12.565557] [WARNING] [close_server.c:56] PDC_CLIENT[143]: total close time = 30.503985
+[15:31:12.565282] [WARNING] [close_server.c:56] PDC_CLIENT[172]: total close time = 30.503664
+[15:31:12.565754] [WARNING] [close_server.c:56] PDC_CLIENT[13]: total close time = 30.504164
+[15:31:12.565262] [WARNING] [close_server.c:56] PDC_CLIENT[54]: total close time = 30.503666
+[15:31:12.565809] [WARNING] [close_server.c:56] PDC_CLIENT[30]: total close time = 30.503994
+[15:31:12.565179] [WARNING] [close_server.c:56] PDC_CLIENT[110]: total close time = 30.503565
+[15:31:12.565231] [WARNING] [close_server.c:56] PDC_CLIENT[159]: total close time = 30.503596
+[15:31:12.565173] [WARNING] [close_server.c:56] PDC_CLIENT[10]: total close time = 30.503568
+[15:31:12.565532] [WARNING] [close_server.c:56] PDC_CLIENT[57]: total close time = 30.503801
+[15:31:12.565704] [WARNING] [close_server.c:56] PDC_CLIENT[2]: total close time = 30.504070
+[15:31:12.565345] [WARNING] [close_server.c:56] PDC_CLIENT[89]: total close time = 30.503722
+[15:31:12.565282] [WARNING] [close_server.c:56] PDC_CLIENT[43]: total close time = 30.503663
+[15:31:12.565418] [WARNING] [close_server.c:56] PDC_CLIENT[246]: total close time = 30.503788
+[15:31:12.565715] [WARNING] [close_server.c:56] PDC_CLIENT[95]: total close time = 30.504088
+[15:31:12.565716] [WARNING] [close_server.c:56] PDC_CLIENT[86]: total close time = 30.504132
+[15:31:12.565351] [WARNING] [close_server.c:56] PDC_CLIENT[97]: total close time = 30.503758
+[15:31:12.565448] [WARNING] [close_server.c:56] PDC_CLIENT[45]: total close time = 30.503852
+[15:31:12.565396] [WARNING] [close_server.c:56] PDC_CLIENT[191]: total close time = 30.503831
+[15:31:12.565567] [WARNING] [close_server.c:56] PDC_CLIENT[155]: total close time = 30.503970
+[15:31:12.565287] [WARNING] [close_server.c:56] PDC_CLIENT[145]: total close time = 30.503684
+[15:31:12.565919] [WARNING] [close_server.c:56] PDC_CLIENT[82]: total close time = 30.504317
+[15:31:12.565447] [WARNING] [close_server.c:56] PDC_CLIENT[243]: total close time = 30.503795
+[15:31:12.565347] [WARNING] [close_server.c:56] PDC_CLIENT[131]: total close time = 30.503779
+[15:31:12.565787] [WARNING] [close_server.c:56] PDC_CLIENT[138]: total close time = 30.504231
+[15:31:12.565933] [WARNING] [close_server.c:56] PDC_CLIENT[17]: total close time = 30.504298
+[15:31:12.565387] [WARNING] [close_server.c:56] PDC_CLIENT[123]: total close time = 30.503803
+[15:31:12.565950] [WARNING] [close_server.c:56] PDC_CLIENT[73]: total close time = 30.504322
+[15:31:12.565379] [WARNING] [close_server.c:56] PDC_CLIENT[187]: total close time = 30.503857
+[15:31:12.565564] [WARNING] [close_server.c:56] PDC_CLIENT[249]: total close time = 30.503992
+[15:31:12.565915] [WARNING] [close_server.c:56] PDC_CLIENT[5]: total close time = 30.504312
+[15:31:12.565302] [WARNING] [close_server.c:56] PDC_CLIENT[175]: total close time = 30.503686
+[15:31:12.565398] [WARNING] [close_server.c:56] PDC_CLIENT[53]: total close time = 30.503787
+[15:31:12.565264] [WARNING] [close_server.c:56] PDC_CLIENT[109]: total close time = 30.503649
+[15:31:12.565895] [WARNING] [close_server.c:56] PDC_CLIENT[33]: total close time = 30.504254
+[15:31:12.565795] [WARNING] [close_server.c:56] PDC_CLIENT[219]: total close time = 30.504231
+[15:31:12.565181] [WARNING] [close_server.c:56] PDC_CLIENT[11]: total close time = 30.503559
+[15:31:12.565415] [WARNING] [close_server.c:56] PDC_CLIENT[40]: total close time = 30.503798
+[15:31:12.565783] [WARNING] [close_server.c:56] PDC_CLIENT[255]: total close time = 30.504214
+[15:31:12.565751] [WARNING] [close_server.c:56] PDC_CLIENT[92]: total close time = 30.504124
+[15:31:12.565423] [WARNING] [close_server.c:56] PDC_CLIENT[47]: total close time = 30.503825
+[15:31:12.565706] [WARNING] [close_server.c:56] PDC_CLIENT[239]: total close time = 30.504151
+[15:31:12.566023] [WARNING] [close_server.c:56] PDC_CLIENT[221]: total close time = 30.504410
+[15:31:12.565611] [WARNING] [close_server.c:56] PDC_CLIENT[152]: total close time = 30.504000
+[15:31:12.565949] [WARNING] [close_server.c:56] PDC_CLIENT[18]: total close time = 30.504315
+[15:31:12.565947] [WARNING] [close_server.c:56] PDC_CLIENT[74]: total close time = 30.504332
+[15:31:12.566025] [WARNING] [close_server.c:56] PDC_CLIENT[114]: total close time = 30.504417
+[15:31:12.565899] [WARNING] [close_server.c:56] PDC_CLIENT[7]: total close time = 30.504307
+[15:31:12.565909] [WARNING] [close_server.c:56] PDC_CLIENT[217]: total close time = 30.504347
+[15:31:12.566065] [WARNING] [close_server.c:56] PDC_CLIENT[59]: total close time = 30.504329
+[15:31:12.566036] [WARNING] [close_server.c:56] PDC_CLIENT[247]: total close time = 30.504409
+[15:31:12.565814] [WARNING] [close_server.c:56] PDC_CLIENT[93]: total close time = 30.504176
+[15:31:12.565599] [WARNING] [close_server.c:56] PDC_CLIENT[153]: total close time = 30.503997
+[15:31:12.566062] [WARNING] [close_server.c:56] PDC_CLIENT[203]: total close time = 30.504445

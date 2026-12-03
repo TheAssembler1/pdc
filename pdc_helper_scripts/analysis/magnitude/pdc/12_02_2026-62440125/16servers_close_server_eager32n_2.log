@@ -1,0 +1,40 @@
+[INFO] PDC_CLIENT[0]: PDC_DEBUG set to 0
+[INFO] PDC_CLIENT[0]: Found 32 PDC Metadata servers, running with 32 PDC clients
+[INFO] PDC_CLIENT[0]: Environment variable HG_TRANSPORT was NOT set, default to ofi+cxi
+[INFO] PDC_CLIENT[0]: Environment variable HG_HOST was NOT set, default to nid200073
+[INFO] PDC_CLIENT[0]: Environment variable HG_HOST was NOT set, default to cxi0:256
+[INFO] PDC_CLIENT[0]: Connection string: ofi+cxi://cxi0:256
+[INFO] PDC_CLIENT[0]: Scoped Slingshot CXI auth for Mercury: svc=1 vni=1 device=cxi0
+[INFO] PDC_CLIENT[0]: Using [/pscratch/sd/n/nlewi26/pdc_test] as tmp dir, 1 clients per server
+[12:50:55.468299] [WARNING] [close_server.c:56] PDC_CLIENT[10]: total close time = 1.735004
+[12:50:55.468763] [WARNING] [close_server.c:56] PDC_CLIENT[3]: total close time = 1.735371
+[12:50:55.468907] [WARNING] [close_server.c:56] PDC_CLIENT[2]: total close time = 1.735529
+[12:50:55.468428] [WARNING] [close_server.c:56] PDC_CLIENT[21]: total close time = 1.734944
+[12:50:55.468372] [WARNING] [close_server.c:56] PDC_CLIENT[28]: total close time = 1.734891
+[12:50:55.468881] [WARNING] [close_server.c:56] PDC_CLIENT[29]: total close time = 1.735424
+[12:50:55.469004] [WARNING] [close_server.c:56] PDC_CLIENT[19]: total close time = 1.735508
+[12:50:55.469141] [WARNING] [close_server.c:56] PDC_CLIENT[20]: total close time = 1.735684
+[12:50:55.469264] [WARNING] [close_server.c:56] PDC_CLIENT[7]: total close time = 1.735839
+[12:50:55.469318] [WARNING] [close_server.c:56] PDC_CLIENT[14]: total close time = 1.735891
+[12:50:55.469669] [WARNING] [close_server.c:56] PDC_CLIENT[22]: total close time = 1.736170
+[12:50:55.469878] [WARNING] [close_server.c:56] PDC_CLIENT[30]: total close time = 1.736494
+[12:50:55.470317] [WARNING] [close_server.c:56] PDC_CLIENT[16]: total close time = 1.736839
+[12:50:55.470415] [WARNING] [close_server.c:56] PDC_CLIENT[24]: total close time = 1.736962
+[12:50:55.470465] [WARNING] [close_server.c:56] PDC_CLIENT[11]: total close time = 1.737081
+[12:50:55.470957] [WARNING] [close_server.c:56] PDC_CLIENT[25]: total close time = 1.737468
+[12:50:55.470977] [WARNING] [close_server.c:56] PDC_CLIENT[12]: total close time = 1.737553
+[12:50:55.471355] [WARNING] [close_server.c:56] PDC_CLIENT[26]: total close time = 1.737875
+[12:50:55.471278] [WARNING] [close_server.c:56] PDC_CLIENT[15]: total close time = 1.737984
+[12:50:55.471502] [WARNING] [close_server.c:56] PDC_CLIENT[18]: total close time = 1.738122
+[12:50:55.471453] [WARNING] [close_server.c:56] PDC_CLIENT[23]: total close time = 1.738070
+[12:50:55.471656] [WARNING] [close_server.c:56] PDC_CLIENT[17]: total close time = 1.738221
+[12:50:55.471644] [WARNING] [close_server.c:56] PDC_CLIENT[27]: total close time = 1.738190
+[12:50:55.471618] [WARNING] [close_server.c:56] PDC_CLIENT[31]: total close time = 1.738147
+[12:50:55.471739] [WARNING] [close_server.c:56] PDC_CLIENT[6]: total close time = 1.738361
+[12:50:55.472079] [WARNING] [close_server.c:56] PDC_CLIENT[13]: total close time = 1.738670
+[12:50:55.472419] [WARNING] [close_server.c:56] PDC_CLIENT[0]: total close time = 1.739108
+[12:50:55.472434] [WARNING] [close_server.c:56] PDC_CLIENT[5]: total close time = 1.739041
+[12:50:55.472470] [WARNING] [close_server.c:56] PDC_CLIENT[4]: total close time = 1.739180
+[12:50:55.472677] [WARNING] [close_server.c:56] PDC_CLIENT[8]: total close time = 1.739268
+[12:50:55.472728] [WARNING] [close_server.c:56] PDC_CLIENT[1]: total close time = 1.739441
+[12:50:55.472845] [WARNING] [close_server.c:56] PDC_CLIENT[9]: total close time = 1.739458

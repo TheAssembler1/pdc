@@ -1,0 +1,58 @@
+[21:13:24.804469] [WARNING] [vpicio.c:200] PDC_CLIENT[0]: Writing 8388608 particles per rank for 5 steps with 40 sec BBP compute time.
+[INFO] PDC_CLIENT[0]: PDC_DEBUG set to 0
+[INFO] PDC_CLIENT[0]: Found 256 PDC Metadata servers, running with 1024 PDC clients
+[INFO] PDC_CLIENT[0]: Environment variable HG_TRANSPORT was NOT set, default to ofi+cxi
+[INFO] PDC_CLIENT[0]: Environment variable HG_HOST was NOT set, default to nid004308
+[INFO] PDC_CLIENT[0]: Environment variable HG_HOST was NOT set, default to cxi0:256
+[INFO] PDC_CLIENT[0]: Connection string: ofi+cxi://cxi0:256
+[INFO] PDC_CLIENT[0]: Scoped Slingshot CXI auth for Mercury: svc=1 vni=1 device=cxi0
+[INFO] PDC_CLIENT[0]: Using [/pscratch/sd/n/nlewi26/pdc_vpicio_bench] as tmp dir, 4 clients per server
+[21:13:25.739671] [WARNING] [vpicio.c:304] PDC_CLIENT[0]: 
+#Step  0
+[21:13:25.741281] [WARNING] [vpicio.c:371] PDC_CLIENT[0]: Obj create time: 1.58654e-03
+[21:13:25.741659] [WARNING] [vpicio.c:388] PDC_CLIENT[0]: Transfer create time: 3.78571e-04
+[21:13:26.806474] [WARNING] [vpicio.c:405] PDC_CLIENT[0]: Transfer start time: 1.06480e+00
+vpicio_compute,0,1024,40.237947,137710,75,154,2134332075
+[21:14:07.530468] [WARNING] [vpicio.c:443] PDC_CLIENT[0]: Transfer wait time: 1.39876e-01
+[21:14:07.737445] [WARNING] [vpicio.c:458] PDC_CLIENT[0]: Transfer close time: 2.06981e-01
+[21:14:07.737487] [WARNING] [vpicio.c:473] PDC_CLIENT[0]: Obj close time: 4.55060e-05
+vpicio,0,1024,raw,0.626664,1.413669,2.040333
+[21:14:07.737520] [WARNING] [vpicio.c:304] PDC_CLIENT[0]: 
+#Step  1
+[21:14:07.738608] [WARNING] [vpicio.c:371] PDC_CLIENT[0]: Obj create time: 1.08131e-03
+[21:14:07.738636] [WARNING] [vpicio.c:388] PDC_CLIENT[0]: Transfer create time: 2.90250e-05
+[21:14:08.710474] [WARNING] [vpicio.c:405] PDC_CLIENT[0]: Transfer start time: 9.71826e-01
+vpicio_compute,1,1024,40.056950,137694,76,154,2238536852
+[21:14:49.390465] [WARNING] [vpicio.c:443] PDC_CLIENT[0]: Transfer wait time: 1.15916e-01
+[21:14:49.559477] [WARNING] [vpicio.c:458] PDC_CLIENT[0]: Transfer close time: 1.69014e-01
+[21:14:49.559520] [WARNING] [vpicio.c:473] PDC_CLIENT[0]: Obj close time: 4.57470e-05
+vpicio,1,1024,raw,0.626664,1.257912,1.884576
+[21:14:49.559569] [WARNING] [vpicio.c:304] PDC_CLIENT[0]: 
+#Step  2
+[21:14:49.560820] [WARNING] [vpicio.c:371] PDC_CLIENT[0]: Obj create time: 1.24351e-03
+[21:14:49.560846] [WARNING] [vpicio.c:388] PDC_CLIENT[0]: Transfer create time: 2.75530e-05
+[21:14:50.530471] [WARNING] [vpicio.c:405] PDC_CLIENT[0]: Transfer start time: 9.69612e-01
+vpicio_compute,2,1024,40.002053,137700,75,154,2608180409
+[21:15:31.268605] [WARNING] [vpicio.c:443] PDC_CLIENT[0]: Transfer wait time: 1.62080e-01
+[21:15:31.455477] [WARNING] [vpicio.c:458] PDC_CLIENT[0]: Transfer close time: 1.86874e-01
+[21:15:31.455518] [WARNING] [vpicio.c:473] PDC_CLIENT[0]: Obj close time: 4.40930e-05
+vpicio,2,1024,raw,0.626664,1.319881,1.946544
+[21:15:31.455558] [WARNING] [vpicio.c:304] PDC_CLIENT[0]: 
+#Step  3
+[21:15:31.456837] [WARNING] [vpicio.c:371] PDC_CLIENT[0]: Obj create time: 1.27159e-03
+[21:15:31.456863] [WARNING] [vpicio.c:388] PDC_CLIENT[0]: Transfer create time: 2.73030e-05
+[21:15:32.410467] [WARNING] [vpicio.c:405] PDC_CLIENT[0]: Transfer start time: 9.53593e-01
+vpicio_compute,3,1024,40.285457,137698,75,154,1706919343
+[21:16:13.096593] [WARNING] [vpicio.c:443] PDC_CLIENT[0]: Transfer wait time: 9.59065e-02
+[21:16:13.271465] [WARNING] [vpicio.c:458] PDC_CLIENT[0]: Transfer close time: 1.74872e-01
+[21:16:13.271507] [WARNING] [vpicio.c:473] PDC_CLIENT[0]: Obj close time: 4.69700e-05
+vpicio,3,1024,raw,0.626664,1.225717,1.852381
+[21:16:13.271540] [WARNING] [vpicio.c:304] PDC_CLIENT[0]: 
+#Step  4
+[21:16:13.272839] [WARNING] [vpicio.c:371] PDC_CLIENT[0]: Obj create time: 1.29130e-03
+[21:16:13.272866] [WARNING] [vpicio.c:388] PDC_CLIENT[0]: Transfer create time: 2.80530e-05
+[21:16:14.266465] [WARNING] [vpicio.c:405] PDC_CLIENT[0]: Transfer start time: 9.93589e-01
+[21:16:14.434459] [WARNING] [vpicio.c:443] PDC_CLIENT[0]: Transfer wait time: 1.39988e-01
+[21:16:14.580185] [WARNING] [vpicio.c:458] PDC_CLIENT[0]: Transfer close time: 1.45728e-01
+[21:16:14.580236] [WARNING] [vpicio.c:473] PDC_CLIENT[0]: Obj close time: 5.39330e-05
+vpicio,4,1024,raw,0.626664,1.280678,1.907342

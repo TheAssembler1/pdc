@@ -1,0 +1,11 @@
+[INFO] PDC_CLIENT[0]: PDC_DEBUG set to 0
+[INFO] PDC_CLIENT[0]: Found 256 PDC Metadata servers, running with 1024 PDC clients
+[INFO] PDC_CLIENT[0]: Environment variable HG_TRANSPORT was NOT set, default to ofi+cxi
+[INFO] PDC_CLIENT[0]: Environment variable HG_HOST was NOT set, default to nid004214
+[INFO] PDC_CLIENT[0]: Environment variable HG_HOST was NOT set, default to cxi0:256
+[INFO] PDC_CLIENT[0]: Connection string: ofi+cxi://cxi0:256
+[INFO] PDC_CLIENT[0]: Scoped Slingshot CXI auth for Mercury: svc=1 vni=1 device=cxi0
+[INFO] PDC_CLIENT[0]: Using [/pscratch/sd/n/nlewi26/pdc_analysis_bench] as tmp dir, 4 clients per server
+eager,0,1024,16777216,1.519323,3.724654,0.000000,0.000000,0.000000,0.761917,4.486571,0
+eager,1,1024,16777216,1.519323,4.051528,0.000000,0.000000,0.000000,0.751811,4.803339,0
+eager,2,1024,16777216,1.519323,3.796493,0.000000,0.000000,0.000000,0.724491,4.520984,0

@@ -1,0 +1,4 @@
+servers_per_node,mode,step,n_ranks,nx,ny,nz_per_rank,setup_s,write_s,confirm_read_s,close_s,step_total_s,bad
+0,adios2_inflight_curl,0,4096,256,256,64,0.439768,8.296294,0.048882,0.018466,8.803410,0
+0,adios2_inflight_curl,1,4096,256,256,64,0.439768,8.772029,0.037073,0.018466,9.267335,0
+0,adios2_inflight_curl,2,4096,256,256,64,0.439768,8.765629,0.036985,0.018466,9.260847,0

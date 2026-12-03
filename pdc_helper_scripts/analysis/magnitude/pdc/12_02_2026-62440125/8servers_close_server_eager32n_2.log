@@ -1,0 +1,24 @@
+[INFO] PDC_CLIENT[0]: PDC_DEBUG set to 0
+[INFO] PDC_CLIENT[0]: Found 16 PDC Metadata servers, running with 16 PDC clients
+[INFO] PDC_CLIENT[0]: Environment variable HG_TRANSPORT was NOT set, default to ofi+cxi
+[INFO] PDC_CLIENT[0]: Environment variable HG_HOST was NOT set, default to nid200073
+[INFO] PDC_CLIENT[0]: Environment variable HG_HOST was NOT set, default to cxi0:256
+[INFO] PDC_CLIENT[0]: Connection string: ofi+cxi://cxi0:256
+[INFO] PDC_CLIENT[0]: Scoped Slingshot CXI auth for Mercury: svc=1 vni=1 device=cxi0
+[INFO] PDC_CLIENT[0]: Using [/pscratch/sd/n/nlewi26/pdc_test] as tmp dir, 1 clients per server
+[12:50:33.172852] [WARNING] [close_server.c:56] PDC_CLIENT[9]: total close time = 1.933888
+[12:50:33.173107] [WARNING] [close_server.c:56] PDC_CLIENT[13]: total close time = 1.934115
+[12:50:33.173189] [WARNING] [close_server.c:56] PDC_CLIENT[2]: total close time = 1.934399
+[12:50:33.173316] [WARNING] [close_server.c:56] PDC_CLIENT[7]: total close time = 1.934422
+[12:50:33.173575] [WARNING] [close_server.c:56] PDC_CLIENT[12]: total close time = 1.934592
+[12:50:33.173494] [WARNING] [close_server.c:56] PDC_CLIENT[3]: total close time = 1.934597
+[12:50:33.173687] [WARNING] [close_server.c:56] PDC_CLIENT[10]: total close time = 1.934733
+[12:50:33.173551] [WARNING] [close_server.c:56] PDC_CLIENT[0]: total close time = 1.934752
+[12:50:33.173674] [WARNING] [close_server.c:56] PDC_CLIENT[11]: total close time = 1.934710
+[12:50:33.173558] [WARNING] [close_server.c:56] PDC_CLIENT[5]: total close time = 1.934649
+[12:50:33.173643] [WARNING] [close_server.c:56] PDC_CLIENT[15]: total close time = 1.934762
+[12:50:33.173528] [WARNING] [close_server.c:56] PDC_CLIENT[6]: total close time = 1.934731
+[12:50:33.173670] [WARNING] [close_server.c:56] PDC_CLIENT[8]: total close time = 1.934800
+[12:50:33.173696] [WARNING] [close_server.c:56] PDC_CLIENT[4]: total close time = 1.934807
+[12:50:33.173764] [WARNING] [close_server.c:56] PDC_CLIENT[14]: total close time = 1.934783
+[12:50:33.173656] [WARNING] [close_server.c:56] PDC_CLIENT[1]: total close time = 1.934864

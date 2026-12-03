@@ -1,0 +1,1894 @@
+[INFO] PDC_SERVER[0]: Starting server with no previous data
+[INFO] PDC_SERVER[0]: Using [/pscratch/sd/n/nlewi26/pdc_test/] as tmp dir, 1 OSTs, 1 OSTs per data file, 0% to BB
+[INFO] PDC_SERVER[3]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[19]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[5]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[1]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[2]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[21]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[32]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[26]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[34]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[6]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[13]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[35]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[25]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[30]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[43]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[8]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[50]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[27]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[55]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[11]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[58]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[14]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[41]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[0]: Environment variable HG_TRANSPORT was NOT set, default to ofi+cxi
+[INFO] PDC_SERVER[0]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[0]: Connection string: ofi+cxi://cxi0:128:7000
+[INFO] PDC_SERVER[45]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[7]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[46]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[9]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[60]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[31]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[61]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[10]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[39]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[12]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[16]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[17]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[42]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[20]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[56]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[22]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[62]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[29]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[63]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[4]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[37]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[15]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[53]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[18]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[54]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[23]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[57]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[24]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[33]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[28]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[36]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[38]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[40]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[44]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[47]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[48]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[49]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[51]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[52]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[59]: Environment variable HG_HOST was set
+[INFO] PDC_SERVER[0]: Scoped Slingshot CXI auth for Mercury: svc=1 vni=1 device=cxi0
+[INFO] PDC_SERVER[0]: Without multi-thread
+[INFO] PDC_SERVER[0]: Read cache enabled
+[INFO] PDC_SERVER[0]: Max cache size: 68719476736
+[INFO] PDC_SERVER[0]: Max transformation cache size: 68719476736
+[INFO] PDC_SERVER[0]: Successfully established connection to 63 other PDC servers
+[INFO] PDC_SERVER[0]: Succesfully wrote address to config in dir /pscratch/sd/n/nlewi26/pdc_test/
+[INFO] PDC_SERVER[0]: Server ready!
+
+
+[INFO] PDC_SERVER[0]: Starting flush for obj_id 35000000000, ndim=1
+[12:51:11.825091] [WARNING] [pdc_server_region_cache.c:823] PDC_SERVER[0]: Region mapping lookup took 0.000000 s
+[12:51:11.825112] [WARNING] [pdc_server_region_cache.c:828] PDC_SERVER[0]: No region mapping found for obj_id 35000000000
+[12:51:11.833858] [WARNING] [pdc_server_region_cache.c:834] PDC_SERVER[0]: Flushed region via POSIX I/O in 0.008740 s
+[12:51:11.833878] [WARNING] [pdc_server_region_cache.c:850] PDC_SERVER[0]: [2026-12-02 12:51:11.833873] Flushed 4.00 / 4.00 MB to storage
+[INFO] PDC_SERVER[0]: Region flush iteration took 0.008797 s
+[INFO] PDC_SERVER[0]: Starting flush for obj_id 36000000000, ndim=1
+[12:51:11.933444] [WARNING] [pdc_server_region_cache.c:823] PDC_SERVER[0]: Region mapping lookup took 0.000000 s
+[12:51:11.933452] [WARNING] [pdc_server_region_cache.c:828] PDC_SERVER[0]: No region mapping found for obj_id 36000000000
+[12:51:11.943944] [WARNING] [pdc_server_region_cache.c:834] PDC_SERVER[0]: Flushed region via POSIX I/O in 0.010481 s
+[12:51:11.943958] [WARNING] [pdc_server_region_cache.c:850] PDC_SERVER[0]: [2026-12-02 12:51:11.943953] Flushed 4.00 / 4.00 MB to storage
+[INFO] PDC_SERVER[0]: Region flush iteration took 0.010520 s
+[INFO] PDC_SERVER[0]: Starting flush for obj_id 37000000000, ndim=1
+[12:51:12.036515] [WARNING] [pdc_server_region_cache.c:823] PDC_SERVER[0]: Region mapping lookup took 0.000000 s
+[12:51:12.036522] [WARNING] [pdc_server_region_cache.c:828] PDC_SERVER[0]: No region mapping found for obj_id 37000000000
+[12:51:12.096347] [WARNING] [pdc_server_region_cache.c:834] PDC_SERVER[0]: Flushed region via POSIX I/O in 0.059707 s
+[12:51:12.096369] [WARNING] [pdc_server_region_cache.c:850] PDC_SERVER[0]: [2026-12-02 12:51:12.096365] Flushed 4.00 / 4.00 MB to storage
+[INFO] PDC_SERVER[0]: Region flush iteration took 0.059933 s
+[INFO] PDC_SERVER[18]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[18]: Checking against Object 35000000000
+[INFO] PDC_SERVER[18]: Checking against Object 36000000000
+[INFO] PDC_SERVER[18]: Checking against Object 37000000000
+[INFO] PDC_SERVER[18]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[18]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[10]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[10]: Checking against Object 35000000000
+[INFO] PDC_SERVER[10]: Checking against Object 36000000000
+[INFO] PDC_SERVER[10]: Checking against Object 37000000000
+[INFO] PDC_SERVER[10]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[10]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[41]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[41]: Checking against Object 35000000000
+[INFO] PDC_SERVER[41]: Checking against Object 36000000000
+[INFO] PDC_SERVER[41]: Checking against Object 37000000000
+[INFO] PDC_SERVER[41]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[41]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[21]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[21]: Checking against Object 35000000000
+[INFO] PDC_SERVER[21]: Checking against Object 36000000000
+[INFO] PDC_SERVER[21]: Checking against Object 37000000000
+[INFO] PDC_SERVER[21]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[21]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[42]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[42]: Checking against Object 35000000000
+[INFO] PDC_SERVER[42]: Checking against Object 36000000000
+[INFO] PDC_SERVER[42]: Checking against Object 37000000000
+[INFO] PDC_SERVER[42]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[42]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[26]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[26]: Checking against Object 35000000000
+[INFO] PDC_SERVER[26]: Checking against Object 36000000000
+[INFO] PDC_SERVER[26]: Checking against Object 37000000000
+[INFO] PDC_SERVER[26]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[26]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[50]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[50]: Checking against Object 35000000000
+[INFO] PDC_SERVER[50]: Checking against Object 36000000000
+[INFO] PDC_SERVER[50]: Checking against Object 37000000000
+[INFO] PDC_SERVER[50]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[50]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[14]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[35]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[35]: Checking against Object 35000000000
+[INFO] PDC_SERVER[14]: Checking against Object 35000000000
+[INFO] PDC_SERVER[14]: Checking against Object 36000000000
+[INFO] PDC_SERVER[14]: Checking against Object 37000000000
+[INFO] PDC_SERVER[14]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[37]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[37]: Checking against Object 35000000000
+[INFO] PDC_SERVER[37]: Checking against Object 36000000000
+[INFO] PDC_SERVER[37]: Checking against Object 37000000000
+[INFO] PDC_SERVER[30]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[30]: Checking against Object 35000000000
+[INFO] PDC_SERVER[30]: Checking against Object 36000000000
+[INFO] PDC_SERVER[30]: Checking against Object 37000000000
+[INFO] PDC_SERVER[30]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[51]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[51]: Checking against Object 35000000000
+[INFO] PDC_SERVER[51]: Checking against Object 36000000000
+[INFO] PDC_SERVER[51]: Checking against Object 37000000000
+[INFO] PDC_SERVER[51]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[51]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[14]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[53]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[53]: Checking against Object 35000000000
+[INFO] PDC_SERVER[53]: Checking against Object 36000000000
+[INFO] PDC_SERVER[53]: Checking against Object 37000000000
+[INFO] PDC_SERVER[53]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[53]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[30]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[57]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[57]: Checking against Object 35000000000
+[INFO] PDC_SERVER[57]: Checking against Object 36000000000
+[INFO] PDC_SERVER[57]: Checking against Object 37000000000
+[INFO] PDC_SERVER[57]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[57]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[2]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[35]: Checking against Object 36000000000
+[INFO] PDC_SERVER[35]: Checking against Object 37000000000
+[INFO] PDC_SERVER[35]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[35]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[3]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[3]: Checking against Object 35000000000
+[INFO] PDC_SERVER[3]: Checking against Object 36000000000
+[INFO] PDC_SERVER[3]: Checking against Object 37000000000
+[INFO] PDC_SERVER[3]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[3]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[37]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[37]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[11]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[11]: Checking against Object 35000000000
+[INFO] PDC_SERVER[11]: Checking against Object 36000000000
+[INFO] PDC_SERVER[45]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[45]: Checking against Object 35000000000
+[INFO] PDC_SERVER[45]: Checking against Object 36000000000
+[INFO] PDC_SERVER[45]: Checking against Object 37000000000
+[INFO] PDC_SERVER[45]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[45]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[2]: Checking against Object 35000000000
+[INFO] PDC_SERVER[2]: Checking against Object 36000000000
+[INFO] PDC_SERVER[2]: Checking against Object 37000000000
+[INFO] PDC_SERVER[2]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[2]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[47]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[47]: Checking against Object 35000000000
+[INFO] PDC_SERVER[47]: Checking against Object 36000000000
+[INFO] PDC_SERVER[47]: Checking against Object 37000000000
+[INFO] PDC_SERVER[47]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[47]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[11]: Checking against Object 37000000000
+[INFO] PDC_SERVER[11]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[11]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[55]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[55]: Checking against Object 35000000000
+[INFO] PDC_SERVER[55]: Checking against Object 36000000000
+[INFO] PDC_SERVER[55]: Checking against Object 37000000000
+[INFO] PDC_SERVER[55]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[55]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[6]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[6]: Checking against Object 35000000000
+[INFO] PDC_SERVER[6]: Checking against Object 36000000000
+[INFO] PDC_SERVER[6]: Checking against Object 37000000000
+[INFO] PDC_SERVER[6]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[6]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[58]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[58]: Checking against Object 35000000000
+[INFO] PDC_SERVER[58]: Checking against Object 36000000000
+[INFO] PDC_SERVER[58]: Checking against Object 37000000000
+[INFO] PDC_SERVER[58]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[58]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[19]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[19]: Checking against Object 35000000000
+[INFO] PDC_SERVER[19]: Checking against Object 36000000000
+[INFO] PDC_SERVER[19]: Checking against Object 37000000000
+[INFO] PDC_SERVER[19]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[19]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[61]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[61]: Checking against Object 35000000000
+[INFO] PDC_SERVER[61]: Checking against Object 36000000000
+[INFO] PDC_SERVER[61]: Checking against Object 37000000000
+[INFO] PDC_SERVER[61]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[61]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[27]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[27]: Checking against Object 35000000000
+[INFO] PDC_SERVER[27]: Checking against Object 36000000000
+[INFO] PDC_SERVER[27]: Checking against Object 37000000000
+[INFO] PDC_SERVER[27]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[27]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[63]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[63]: Checking against Object 35000000000
+[INFO] PDC_SERVER[63]: Checking against Object 36000000000
+[INFO] PDC_SERVER[63]: Checking against Object 37000000000
+[INFO] PDC_SERVER[63]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[63]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[20]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[20]: Checking against Object 35000000000
+[INFO] PDC_SERVER[20]: Checking against Object 36000000000
+[INFO] PDC_SERVER[20]: Checking against Object 37000000000
+[INFO] PDC_SERVER[34]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[34]: Checking against Object 35000000000
+[INFO] PDC_SERVER[34]: Checking against Object 36000000000
+[INFO] PDC_SERVER[34]: Checking against Object 37000000000
+[INFO] PDC_SERVER[34]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[34]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[22]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[22]: Checking against Object 35000000000
+[INFO] PDC_SERVER[22]: Checking against Object 36000000000
+[INFO] PDC_SERVER[22]: Checking against Object 37000000000
+[INFO] PDC_SERVER[22]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[22]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[43]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[43]: Checking against Object 35000000000
+[INFO] PDC_SERVER[43]: Checking against Object 36000000000
+[INFO] PDC_SERVER[43]: Checking against Object 37000000000
+[INFO] PDC_SERVER[43]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[43]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[0]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[0]: Checking against Object 35000000000
+[INFO] PDC_SERVER[0]: Checking against Object 36000000000
+[INFO] PDC_SERVER[59]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[59]: Checking against Object 35000000000
+[INFO] PDC_SERVER[59]: Checking against Object 36000000000
+[INFO] PDC_SERVER[59]: Checking against Object 37000000000
+[INFO] PDC_SERVER[59]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[59]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[8]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[8]: Checking against Object 35000000000
+[INFO] PDC_SERVER[8]: Checking against Object 36000000000
+[INFO] PDC_SERVER[8]: Checking against Object 37000000000
+[INFO] PDC_SERVER[8]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[8]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[49]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[49]: Checking against Object 35000000000
+[INFO] PDC_SERVER[49]: Checking against Object 36000000000
+[INFO] PDC_SERVER[49]: Checking against Object 37000000000
+[INFO] PDC_SERVER[16]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[16]: Checking against Object 35000000000
+[INFO] PDC_SERVER[16]: Checking against Object 36000000000
+[INFO] PDC_SERVER[16]: Checking against Object 37000000000
+[INFO] PDC_SERVER[16]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[16]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[49]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[49]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[20]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[20]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[32]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[32]: Checking against Object 35000000000
+[INFO] PDC_SERVER[32]: Checking against Object 36000000000
+[INFO] PDC_SERVER[24]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[24]: Checking against Object 35000000000
+[INFO] PDC_SERVER[24]: Checking against Object 36000000000
+[INFO] PDC_SERVER[24]: Checking against Object 37000000000
+[INFO] PDC_SERVER[24]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[24]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[33]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[33]: Checking against Object 35000000000
+[INFO] PDC_SERVER[33]: Checking against Object 36000000000
+[INFO] PDC_SERVER[33]: Checking against Object 37000000000
+[INFO] PDC_SERVER[33]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[33]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[0]: Checking against Object 37000000000
+[INFO] PDC_SERVER[0]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[0]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[48]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[48]: Checking against Object 35000000000
+[INFO] PDC_SERVER[48]: Checking against Object 36000000000
+[INFO] PDC_SERVER[48]: Checking against Object 37000000000
+[INFO] PDC_SERVER[48]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[5]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[5]: Checking against Object 35000000000
+[INFO] PDC_SERVER[5]: Checking against Object 36000000000
+[INFO] PDC_SERVER[5]: Checking against Object 37000000000
+[INFO] PDC_SERVER[5]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[5]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[32]: Checking against Object 37000000000
+[INFO] PDC_SERVER[32]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[32]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[7]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[7]: Checking against Object 35000000000
+[INFO] PDC_SERVER[7]: Checking against Object 36000000000
+[INFO] PDC_SERVER[7]: Checking against Object 37000000000
+[INFO] PDC_SERVER[7]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[7]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[38]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[38]: Checking against Object 35000000000
+[INFO] PDC_SERVER[38]: Checking against Object 36000000000
+[INFO] PDC_SERVER[38]: Checking against Object 37000000000
+[INFO] PDC_SERVER[38]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[38]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[13]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[13]: Checking against Object 35000000000
+[INFO] PDC_SERVER[13]: Checking against Object 36000000000
+[INFO] PDC_SERVER[13]: Checking against Object 37000000000
+[INFO] PDC_SERVER[13]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[13]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[40]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[40]: Checking against Object 35000000000
+[INFO] PDC_SERVER[40]: Checking against Object 36000000000
+[INFO] PDC_SERVER[40]: Checking against Object 37000000000
+[INFO] PDC_SERVER[40]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[40]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[29]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[29]: Checking against Object 35000000000
+[INFO] PDC_SERVER[29]: Checking against Object 36000000000
+[INFO] PDC_SERVER[29]: Checking against Object 37000000000
+[INFO] PDC_SERVER[29]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[29]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[46]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[46]: Checking against Object 35000000000
+[INFO] PDC_SERVER[46]: Checking against Object 36000000000
+[INFO] PDC_SERVER[46]: Checking against Object 37000000000
+[INFO] PDC_SERVER[46]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[46]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[31]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[31]: Checking against Object 35000000000
+[INFO] PDC_SERVER[31]: Checking against Object 36000000000
+[INFO] PDC_SERVER[31]: Checking against Object 37000000000
+[INFO] PDC_SERVER[31]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[31]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[48]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[23]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[23]: Checking against Object 35000000000
+[INFO] PDC_SERVER[23]: Checking against Object 36000000000
+[INFO] PDC_SERVER[23]: Checking against Object 37000000000
+[INFO] PDC_SERVER[23]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[23]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[54]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[54]: Checking against Object 35000000000
+[INFO] PDC_SERVER[54]: Checking against Object 36000000000
+[INFO] PDC_SERVER[54]: Checking against Object 37000000000
+[INFO] PDC_SERVER[54]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[54]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[4]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[4]: Checking against Object 35000000000
+[INFO] PDC_SERVER[4]: Checking against Object 36000000000
+[INFO] PDC_SERVER[62]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[62]: Checking against Object 35000000000
+[INFO] PDC_SERVER[62]: Checking against Object 36000000000
+[INFO] PDC_SERVER[62]: Checking against Object 37000000000
+[INFO] PDC_SERVER[62]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[62]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[4]: Checking against Object 37000000000
+[INFO] PDC_SERVER[4]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[4]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[39]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[39]: Checking against Object 35000000000
+[INFO] PDC_SERVER[39]: Checking against Object 36000000000
+[INFO] PDC_SERVER[39]: Checking against Object 37000000000
+[INFO] PDC_SERVER[39]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[39]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[17]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[17]: Checking against Object 35000000000
+[INFO] PDC_SERVER[60]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[60]: Checking against Object 35000000000
+[INFO] PDC_SERVER[60]: Checking against Object 36000000000
+[INFO] PDC_SERVER[25]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[25]: Checking against Object 35000000000
+[INFO] PDC_SERVER[25]: Checking against Object 36000000000
+[INFO] PDC_SERVER[60]: Checking against Object 37000000000
+[INFO] PDC_SERVER[60]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[60]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[28]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[28]: Checking against Object 35000000000
+[INFO] PDC_SERVER[28]: Checking against Object 36000000000
+[INFO] PDC_SERVER[28]: Checking against Object 37000000000
+[INFO] PDC_SERVER[28]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[28]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[56]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[56]: Checking against Object 35000000000
+[INFO] PDC_SERVER[56]: Checking against Object 36000000000
+[INFO] PDC_SERVER[56]: Checking against Object 37000000000
+[INFO] PDC_SERVER[1]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[1]: Checking against Object 35000000000
+[INFO] PDC_SERVER[1]: Checking against Object 36000000000
+[INFO] PDC_SERVER[1]: Checking against Object 37000000000
+[INFO] PDC_SERVER[1]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[1]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[56]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[56]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[12]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[12]: Checking against Object 35000000000
+[INFO] PDC_SERVER[12]: Checking against Object 36000000000
+[INFO] PDC_SERVER[12]: Checking against Object 37000000000
+[INFO] PDC_SERVER[52]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[52]: Checking against Object 35000000000
+[INFO] PDC_SERVER[17]: Checking against Object 36000000000
+[INFO] PDC_SERVER[17]: Checking against Object 37000000000
+[INFO] PDC_SERVER[17]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[17]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[44]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[44]: Checking against Object 35000000000
+[INFO] PDC_SERVER[44]: Checking against Object 36000000000
+[INFO] PDC_SERVER[25]: Checking against Object 37000000000
+[INFO] PDC_SERVER[25]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[25]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[52]: Checking against Object 36000000000
+[INFO] PDC_SERVER[52]: Checking against Object 37000000000
+[INFO] PDC_SERVER[52]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[12]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[12]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[44]: Checking against Object 37000000000
+[INFO] PDC_SERVER[44]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[9]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[9]: Checking against Object 35000000000
+[INFO] PDC_SERVER[9]: Checking against Object 36000000000
+[INFO] PDC_SERVER[52]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[9]: Checking against Object 37000000000
+[INFO] PDC_SERVER[9]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[9]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[44]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[15]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[15]: Checking against Object 35000000000
+[INFO] PDC_SERVER[36]: Fetching region for obj_id=51000000000
+[INFO] PDC_SERVER[15]: Checking against Object 36000000000
+[INFO] PDC_SERVER[15]: Checking against Object 37000000000
+[INFO] PDC_SERVER[15]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[15]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[36]: Checking against Object 35000000000
+[INFO] PDC_SERVER[36]: Checking against Object 36000000000
+[INFO] PDC_SERVER[36]: Checking against Object 37000000000
+[INFO] PDC_SERVER[36]: Object 51000000000 NOT found in cache
+[INFO] PDC_SERVER[36]: Fetching region from server for obj_id=51000000000
+[INFO] PDC_SERVER[0]: Starting flush for obj_id 36000000001, ndim=1
+[12:51:12.293811] [WARNING] [pdc_server_region_cache.c:823] PDC_SERVER[0]: Region mapping lookup took 0.000000 s
+[12:51:12.293819] [WARNING] [pdc_server_region_cache.c:828] PDC_SERVER[0]: No region mapping found for obj_id 36000000001
+[12:51:12.304707] [WARNING] [pdc_server_region_cache.c:834] PDC_SERVER[0]: Flushed region via POSIX I/O in 0.010874 s
+[12:51:12.304773] [WARNING] [pdc_server_region_cache.c:850] PDC_SERVER[0]: [2026-12-02 12:51:12.304768] Flushed 4.00 / 4.00 MB to storage
+[INFO] PDC_SERVER[0]: Region flush iteration took 0.010968 s
+[INFO] PDC_SERVER[0]: Starting flush for obj_id 37000000001, ndim=1
+[12:51:12.396720] [WARNING] [pdc_server_region_cache.c:823] PDC_SERVER[0]: Region mapping lookup took 0.000000 s
+[12:51:12.396728] [WARNING] [pdc_server_region_cache.c:828] PDC_SERVER[0]: No region mapping found for obj_id 37000000001
+[12:51:12.407103] [WARNING] [pdc_server_region_cache.c:834] PDC_SERVER[0]: Flushed region via POSIX I/O in 0.010361 s
+[12:51:12.407122] [WARNING] [pdc_server_region_cache.c:850] PDC_SERVER[0]: [2026-12-02 12:51:12.407117] Flushed 4.00 / 4.00 MB to storage
+[INFO] PDC_SERVER[0]: Region flush iteration took 0.010477 s
+[INFO] PDC_SERVER[0]: Starting flush for obj_id 38000000000, ndim=1
+[12:51:12.412217] [WARNING] [pdc_server_region_cache.c:823] PDC_SERVER[0]: Region mapping lookup took 0.000000 s
+[12:51:12.412223] [WARNING] [pdc_server_region_cache.c:828] PDC_SERVER[0]: No region mapping found for obj_id 38000000000
+[12:51:12.453984] [WARNING] [pdc_server_region_cache.c:834] PDC_SERVER[0]: Flushed region via POSIX I/O in 0.041617 s
+[12:51:12.454006] [WARNING] [pdc_server_region_cache.c:850] PDC_SERVER[0]: [2026-12-02 12:51:12.454003] Flushed 4.00 / 4.00 MB to storage
+[INFO] PDC_SERVER[0]: Region flush iteration took 0.041794 s
+[INFO] PDC_SERVER[43]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[43]: Checking against Object 35000000000
+[INFO] PDC_SERVER[43]: Checking against Object 36000000000
+[INFO] PDC_SERVER[43]: Checking against Object 37000000000
+[INFO] PDC_SERVER[43]: Checking against Object 36000000001
+[INFO] PDC_SERVER[43]: Checking against Object 37000000001
+[INFO] PDC_SERVER[43]: Checking against Object 38000000000
+[INFO] PDC_SERVER[43]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[43]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[51]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[51]: Checking against Object 35000000000
+[INFO] PDC_SERVER[51]: Checking against Object 36000000000
+[INFO] PDC_SERVER[51]: Checking against Object 37000000000
+[INFO] PDC_SERVER[51]: Checking against Object 36000000001
+[INFO] PDC_SERVER[51]: Checking against Object 37000000001
+[INFO] PDC_SERVER[51]: Checking against Object 38000000000
+[INFO] PDC_SERVER[51]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[51]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[4]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[4]: Checking against Object 35000000000
+[INFO] PDC_SERVER[4]: Checking against Object 36000000000
+[INFO] PDC_SERVER[4]: Checking against Object 37000000000
+[INFO] PDC_SERVER[4]: Checking against Object 36000000001
+[INFO] PDC_SERVER[4]: Checking against Object 37000000001
+[INFO] PDC_SERVER[4]: Checking against Object 38000000000
+[INFO] PDC_SERVER[4]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[4]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[33]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[33]: Checking against Object 35000000000
+[INFO] PDC_SERVER[33]: Checking against Object 36000000000
+[INFO] PDC_SERVER[33]: Checking against Object 37000000000
+[INFO] PDC_SERVER[33]: Checking against Object 36000000001
+[INFO] PDC_SERVER[33]: Checking against Object 37000000001
+[INFO] PDC_SERVER[33]: Checking against Object 38000000000
+[INFO] PDC_SERVER[33]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[33]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[5]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[5]: Checking against Object 35000000000
+[INFO] PDC_SERVER[5]: Checking against Object 36000000000
+[INFO] PDC_SERVER[5]: Checking against Object 37000000000
+[INFO] PDC_SERVER[5]: Checking against Object 36000000001
+[INFO] PDC_SERVER[5]: Checking against Object 37000000001
+[INFO] PDC_SERVER[5]: Checking against Object 38000000000
+[INFO] PDC_SERVER[5]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[5]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[52]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[52]: Checking against Object 35000000000
+[INFO] PDC_SERVER[52]: Checking against Object 36000000000
+[INFO] PDC_SERVER[52]: Checking against Object 37000000000
+[INFO] PDC_SERVER[52]: Checking against Object 36000000001
+[INFO] PDC_SERVER[52]: Checking against Object 37000000001
+[INFO] PDC_SERVER[52]: Checking against Object 38000000000
+[INFO] PDC_SERVER[52]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[52]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[26]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[26]: Checking against Object 35000000000
+[INFO] PDC_SERVER[26]: Checking against Object 36000000000
+[INFO] PDC_SERVER[26]: Checking against Object 37000000000
+[INFO] PDC_SERVER[26]: Checking against Object 36000000001
+[INFO] PDC_SERVER[26]: Checking against Object 37000000001
+[INFO] PDC_SERVER[26]: Checking against Object 38000000000
+[INFO] PDC_SERVER[26]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[26]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[60]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[60]: Checking against Object 35000000000
+[INFO] PDC_SERVER[60]: Checking against Object 36000000000
+[INFO] PDC_SERVER[60]: Checking against Object 37000000000
+[INFO] PDC_SERVER[60]: Checking against Object 36000000001
+[INFO] PDC_SERVER[60]: Checking against Object 37000000001
+[INFO] PDC_SERVER[60]: Checking against Object 38000000000
+[INFO] PDC_SERVER[60]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[60]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[0]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[0]: Checking against Object 35000000000
+[INFO] PDC_SERVER[0]: Checking against Object 36000000000
+[INFO] PDC_SERVER[0]: Checking against Object 37000000000
+[INFO] PDC_SERVER[0]: Checking against Object 36000000001
+[INFO] PDC_SERVER[0]: Checking against Object 37000000001
+[INFO] PDC_SERVER[0]: Checking against Object 38000000000
+[INFO] PDC_SERVER[0]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[0]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[34]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[34]: Checking against Object 35000000000
+[INFO] PDC_SERVER[34]: Checking against Object 36000000000
+[INFO] PDC_SERVER[34]: Checking against Object 37000000000
+[INFO] PDC_SERVER[34]: Checking against Object 36000000001
+[INFO] PDC_SERVER[34]: Checking against Object 37000000001
+[INFO] PDC_SERVER[34]: Checking against Object 38000000000
+[INFO] PDC_SERVER[34]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[34]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[3]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[3]: Checking against Object 35000000000
+[INFO] PDC_SERVER[3]: Checking against Object 36000000000
+[INFO] PDC_SERVER[36]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[36]: Checking against Object 35000000000
+[INFO] PDC_SERVER[36]: Checking against Object 36000000000
+[INFO] PDC_SERVER[36]: Checking against Object 37000000000
+[INFO] PDC_SERVER[36]: Checking against Object 36000000001
+[INFO] PDC_SERVER[36]: Checking against Object 37000000001
+[INFO] PDC_SERVER[36]: Checking against Object 38000000000
+[INFO] PDC_SERVER[36]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[36]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[6]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[6]: Checking against Object 35000000000
+[INFO] PDC_SERVER[6]: Checking against Object 36000000000
+[INFO] PDC_SERVER[6]: Checking against Object 37000000000
+[INFO] PDC_SERVER[6]: Checking against Object 36000000001
+[INFO] PDC_SERVER[6]: Checking against Object 37000000001
+[INFO] PDC_SERVER[6]: Checking against Object 38000000000
+[INFO] PDC_SERVER[6]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[6]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[58]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[58]: Checking against Object 35000000000
+[INFO] PDC_SERVER[58]: Checking against Object 36000000000
+[INFO] PDC_SERVER[58]: Checking against Object 37000000000
+[INFO] PDC_SERVER[58]: Checking against Object 36000000001
+[INFO] PDC_SERVER[58]: Checking against Object 37000000001
+[INFO] PDC_SERVER[58]: Checking against Object 38000000000
+[INFO] PDC_SERVER[58]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[58]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[8]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[8]: Checking against Object 35000000000
+[INFO] PDC_SERVER[8]: Checking against Object 36000000000
+[INFO] PDC_SERVER[8]: Checking against Object 37000000000
+[INFO] PDC_SERVER[8]: Checking against Object 36000000001
+[INFO] PDC_SERVER[8]: Checking against Object 37000000001
+[INFO] PDC_SERVER[8]: Checking against Object 38000000000
+[INFO] PDC_SERVER[8]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[8]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[32]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[32]: Checking against Object 35000000000
+[INFO] PDC_SERVER[32]: Checking against Object 36000000000
+[INFO] PDC_SERVER[32]: Checking against Object 37000000000
+[INFO] PDC_SERVER[32]: Checking against Object 36000000001
+[INFO] PDC_SERVER[32]: Checking against Object 37000000001
+[INFO] PDC_SERVER[32]: Checking against Object 38000000000
+[INFO] PDC_SERVER[32]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[32]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[9]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[9]: Checking against Object 35000000000
+[INFO] PDC_SERVER[9]: Checking against Object 36000000000
+[INFO] PDC_SERVER[9]: Checking against Object 37000000000
+[INFO] PDC_SERVER[9]: Checking against Object 36000000001
+[INFO] PDC_SERVER[9]: Checking against Object 37000000001
+[INFO] PDC_SERVER[9]: Checking against Object 38000000000
+[INFO] PDC_SERVER[9]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[9]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[37]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[37]: Checking against Object 35000000000
+[INFO] PDC_SERVER[37]: Checking against Object 36000000000
+[INFO] PDC_SERVER[37]: Checking against Object 37000000000
+[INFO] PDC_SERVER[37]: Checking against Object 36000000001
+[INFO] PDC_SERVER[37]: Checking against Object 37000000001
+[INFO] PDC_SERVER[37]: Checking against Object 38000000000
+[INFO] PDC_SERVER[37]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[37]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[11]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[11]: Checking against Object 35000000000
+[INFO] PDC_SERVER[11]: Checking against Object 36000000000
+[INFO] PDC_SERVER[11]: Checking against Object 37000000000
+[INFO] PDC_SERVER[11]: Checking against Object 36000000001
+[INFO] PDC_SERVER[11]: Checking against Object 37000000001
+[INFO] PDC_SERVER[11]: Checking against Object 38000000000
+[INFO] PDC_SERVER[41]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[41]: Checking against Object 35000000000
+[INFO] PDC_SERVER[41]: Checking against Object 36000000000
+[INFO] PDC_SERVER[41]: Checking against Object 37000000000
+[INFO] PDC_SERVER[41]: Checking against Object 36000000001
+[INFO] PDC_SERVER[41]: Checking against Object 37000000001
+[INFO] PDC_SERVER[41]: Checking against Object 38000000000
+[INFO] PDC_SERVER[41]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[41]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[18]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[18]: Checking against Object 35000000000
+[INFO] PDC_SERVER[18]: Checking against Object 36000000000
+[INFO] PDC_SERVER[18]: Checking against Object 37000000000
+[INFO] PDC_SERVER[18]: Checking against Object 36000000001
+[INFO] PDC_SERVER[18]: Checking against Object 37000000001
+[INFO] PDC_SERVER[18]: Checking against Object 38000000000
+[INFO] PDC_SERVER[18]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[18]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[46]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[46]: Checking against Object 35000000000
+[INFO] PDC_SERVER[46]: Checking against Object 36000000000
+[INFO] PDC_SERVER[46]: Checking against Object 37000000000
+[INFO] PDC_SERVER[46]: Checking against Object 36000000001
+[INFO] PDC_SERVER[46]: Checking against Object 37000000001
+[INFO] PDC_SERVER[46]: Checking against Object 38000000000
+[INFO] PDC_SERVER[46]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[46]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[20]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[20]: Checking against Object 35000000000
+[INFO] PDC_SERVER[20]: Checking against Object 36000000000
+[INFO] PDC_SERVER[20]: Checking against Object 37000000000
+[INFO] PDC_SERVER[20]: Checking against Object 36000000001
+[INFO] PDC_SERVER[20]: Checking against Object 37000000001
+[INFO] PDC_SERVER[20]: Checking against Object 38000000000
+[INFO] PDC_SERVER[20]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[20]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[47]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[47]: Checking against Object 35000000000
+[INFO] PDC_SERVER[47]: Checking against Object 36000000000
+[INFO] PDC_SERVER[47]: Checking against Object 37000000000
+[INFO] PDC_SERVER[47]: Checking against Object 36000000001
+[INFO] PDC_SERVER[47]: Checking against Object 37000000001
+[INFO] PDC_SERVER[47]: Checking against Object 38000000000
+[INFO] PDC_SERVER[47]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[47]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[22]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[22]: Checking against Object 35000000000
+[INFO] PDC_SERVER[22]: Checking against Object 36000000000
+[INFO] PDC_SERVER[22]: Checking against Object 37000000000
+[INFO] PDC_SERVER[22]: Checking against Object 36000000001
+[INFO] PDC_SERVER[22]: Checking against Object 37000000001
+[INFO] PDC_SERVER[22]: Checking against Object 38000000000
+[INFO] PDC_SERVER[22]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[22]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[48]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[48]: Checking against Object 35000000000
+[INFO] PDC_SERVER[48]: Checking against Object 36000000000
+[INFO] PDC_SERVER[48]: Checking against Object 37000000000
+[INFO] PDC_SERVER[48]: Checking against Object 36000000001
+[INFO] PDC_SERVER[48]: Checking against Object 37000000001
+[INFO] PDC_SERVER[48]: Checking against Object 38000000000
+[INFO] PDC_SERVER[48]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[48]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[23]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[23]: Checking against Object 35000000000
+[INFO] PDC_SERVER[23]: Checking against Object 36000000000
+[INFO] PDC_SERVER[23]: Checking against Object 37000000000
+[INFO] PDC_SERVER[23]: Checking against Object 36000000001
+[INFO] PDC_SERVER[23]: Checking against Object 37000000001
+[INFO] PDC_SERVER[23]: Checking against Object 38000000000
+[INFO] PDC_SERVER[23]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[23]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[53]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[53]: Checking against Object 35000000000
+[INFO] PDC_SERVER[53]: Checking against Object 36000000000
+[INFO] PDC_SERVER[53]: Checking against Object 37000000000
+[INFO] PDC_SERVER[53]: Checking against Object 36000000001
+[INFO] PDC_SERVER[53]: Checking against Object 37000000001
+[INFO] PDC_SERVER[53]: Checking against Object 38000000000
+[INFO] PDC_SERVER[53]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[53]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[3]: Checking against Object 37000000000
+[INFO] PDC_SERVER[3]: Checking against Object 36000000001
+[INFO] PDC_SERVER[3]: Checking against Object 37000000001
+[INFO] PDC_SERVER[3]: Checking against Object 38000000000
+[INFO] PDC_SERVER[3]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[3]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[55]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[55]: Checking against Object 35000000000
+[INFO] PDC_SERVER[55]: Checking against Object 36000000000
+[INFO] PDC_SERVER[55]: Checking against Object 37000000000
+[INFO] PDC_SERVER[55]: Checking against Object 36000000001
+[INFO] PDC_SERVER[55]: Checking against Object 37000000001
+[INFO] PDC_SERVER[55]: Checking against Object 38000000000
+[INFO] PDC_SERVER[55]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[55]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[11]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[11]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[56]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[56]: Checking against Object 35000000000
+[INFO] PDC_SERVER[56]: Checking against Object 36000000000
+[INFO] PDC_SERVER[56]: Checking against Object 37000000000
+[INFO] PDC_SERVER[56]: Checking against Object 36000000001
+[INFO] PDC_SERVER[56]: Checking against Object 37000000001
+[INFO] PDC_SERVER[56]: Checking against Object 38000000000
+[INFO] PDC_SERVER[56]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[56]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[21]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[21]: Checking against Object 35000000000
+[INFO] PDC_SERVER[21]: Checking against Object 36000000000
+[INFO] PDC_SERVER[21]: Checking against Object 37000000000
+[INFO] PDC_SERVER[21]: Checking against Object 36000000001
+[INFO] PDC_SERVER[21]: Checking against Object 37000000001
+[INFO] PDC_SERVER[21]: Checking against Object 38000000000
+[INFO] PDC_SERVER[21]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[21]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[61]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[61]: Checking against Object 35000000000
+[INFO] PDC_SERVER[61]: Checking against Object 36000000000
+[INFO] PDC_SERVER[61]: Checking against Object 37000000000
+[INFO] PDC_SERVER[61]: Checking against Object 36000000001
+[INFO] PDC_SERVER[61]: Checking against Object 37000000001
+[INFO] PDC_SERVER[61]: Checking against Object 38000000000
+[INFO] PDC_SERVER[61]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[61]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[30]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[30]: Checking against Object 35000000000
+[INFO] PDC_SERVER[30]: Checking against Object 36000000000
+[INFO] PDC_SERVER[30]: Checking against Object 37000000000
+[INFO] PDC_SERVER[30]: Checking against Object 36000000001
+[INFO] PDC_SERVER[30]: Checking against Object 37000000001
+[INFO] PDC_SERVER[30]: Checking against Object 38000000000
+[INFO] PDC_SERVER[30]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[30]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[62]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[62]: Checking against Object 35000000000
+[INFO] PDC_SERVER[62]: Checking against Object 36000000000
+[INFO] PDC_SERVER[62]: Checking against Object 37000000000
+[INFO] PDC_SERVER[62]: Checking against Object 36000000001
+[INFO] PDC_SERVER[62]: Checking against Object 37000000001
+[INFO] PDC_SERVER[62]: Checking against Object 38000000000
+[INFO] PDC_SERVER[62]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[62]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[13]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[13]: Checking against Object 35000000000
+[INFO] PDC_SERVER[13]: Checking against Object 36000000000
+[INFO] PDC_SERVER[13]: Checking against Object 37000000000
+[INFO] PDC_SERVER[13]: Checking against Object 36000000001
+[INFO] PDC_SERVER[63]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[63]: Checking against Object 35000000000
+[INFO] PDC_SERVER[63]: Checking against Object 36000000000
+[INFO] PDC_SERVER[63]: Checking against Object 37000000000
+[INFO] PDC_SERVER[63]: Checking against Object 36000000001
+[INFO] PDC_SERVER[63]: Checking against Object 37000000001
+[INFO] PDC_SERVER[63]: Checking against Object 38000000000
+[INFO] PDC_SERVER[63]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[63]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[1]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[1]: Checking against Object 35000000000
+[INFO] PDC_SERVER[1]: Checking against Object 36000000000
+[INFO] PDC_SERVER[1]: Checking against Object 37000000000
+[INFO] PDC_SERVER[1]: Checking against Object 36000000001
+[INFO] PDC_SERVER[39]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[39]: Checking against Object 35000000000
+[INFO] PDC_SERVER[39]: Checking against Object 36000000000
+[INFO] PDC_SERVER[39]: Checking against Object 37000000000
+[INFO] PDC_SERVER[39]: Checking against Object 36000000001
+[INFO] PDC_SERVER[39]: Checking against Object 37000000001
+[INFO] PDC_SERVER[39]: Checking against Object 38000000000
+[INFO] PDC_SERVER[39]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[39]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[10]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[10]: Checking against Object 35000000000
+[INFO] PDC_SERVER[10]: Checking against Object 36000000000
+[INFO] PDC_SERVER[10]: Checking against Object 37000000000
+[INFO] PDC_SERVER[10]: Checking against Object 36000000001
+[INFO] PDC_SERVER[10]: Checking against Object 37000000001
+[INFO] PDC_SERVER[45]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[45]: Checking against Object 35000000000
+[INFO] PDC_SERVER[45]: Checking against Object 36000000000
+[INFO] PDC_SERVER[45]: Checking against Object 37000000000
+[INFO] PDC_SERVER[45]: Checking against Object 36000000001
+[INFO] PDC_SERVER[45]: Checking against Object 37000000001
+[INFO] PDC_SERVER[45]: Checking against Object 38000000000
+[INFO] PDC_SERVER[45]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[45]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[13]: Checking against Object 37000000001
+[INFO] PDC_SERVER[13]: Checking against Object 38000000000
+[INFO] PDC_SERVER[13]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[13]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[57]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[57]: Checking against Object 35000000000
+[INFO] PDC_SERVER[57]: Checking against Object 36000000000
+[INFO] PDC_SERVER[57]: Checking against Object 37000000000
+[INFO] PDC_SERVER[57]: Checking against Object 36000000001
+[INFO] PDC_SERVER[57]: Checking against Object 37000000001
+[INFO] PDC_SERVER[57]: Checking against Object 38000000000
+[INFO] PDC_SERVER[57]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[57]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[29]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[29]: Checking against Object 35000000000
+[INFO] PDC_SERVER[29]: Checking against Object 36000000000
+[INFO] PDC_SERVER[29]: Checking against Object 37000000000
+[INFO] PDC_SERVER[29]: Checking against Object 36000000001
+[INFO] PDC_SERVER[29]: Checking against Object 37000000001
+[INFO] PDC_SERVER[29]: Checking against Object 38000000000
+[INFO] PDC_SERVER[29]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[29]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[35]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[35]: Checking against Object 35000000000
+[INFO] PDC_SERVER[35]: Checking against Object 36000000000
+[INFO] PDC_SERVER[35]: Checking against Object 37000000000
+[INFO] PDC_SERVER[35]: Checking against Object 36000000001
+[INFO] PDC_SERVER[35]: Checking against Object 37000000001
+[INFO] PDC_SERVER[35]: Checking against Object 38000000000
+[INFO] PDC_SERVER[35]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[35]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[1]: Checking against Object 37000000001
+[INFO] PDC_SERVER[1]: Checking against Object 38000000000
+[INFO] PDC_SERVER[1]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[1]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[44]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[44]: Checking against Object 35000000000
+[INFO] PDC_SERVER[44]: Checking against Object 36000000000
+[INFO] PDC_SERVER[44]: Checking against Object 37000000000
+[INFO] PDC_SERVER[44]: Checking against Object 36000000001
+[INFO] PDC_SERVER[44]: Checking against Object 37000000001
+[INFO] PDC_SERVER[44]: Checking against Object 38000000000
+[INFO] PDC_SERVER[44]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[44]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[10]: Checking against Object 38000000000
+[INFO] PDC_SERVER[10]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[10]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[49]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[49]: Checking against Object 35000000000
+[INFO] PDC_SERVER[49]: Checking against Object 36000000000
+[INFO] PDC_SERVER[49]: Checking against Object 37000000000
+[INFO] PDC_SERVER[49]: Checking against Object 36000000001
+[INFO] PDC_SERVER[49]: Checking against Object 37000000001
+[INFO] PDC_SERVER[49]: Checking against Object 38000000000
+[INFO] PDC_SERVER[49]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[49]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[12]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[12]: Checking against Object 35000000000
+[INFO] PDC_SERVER[12]: Checking against Object 36000000000
+[INFO] PDC_SERVER[12]: Checking against Object 37000000000
+[INFO] PDC_SERVER[12]: Checking against Object 36000000001
+[INFO] PDC_SERVER[12]: Checking against Object 37000000001
+[INFO] PDC_SERVER[42]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[42]: Checking against Object 35000000000
+[INFO] PDC_SERVER[14]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[14]: Checking against Object 35000000000
+[INFO] PDC_SERVER[14]: Checking against Object 36000000000
+[INFO] PDC_SERVER[14]: Checking against Object 37000000000
+[INFO] PDC_SERVER[14]: Checking against Object 36000000001
+[INFO] PDC_SERVER[42]: Checking against Object 36000000000
+[INFO] PDC_SERVER[42]: Checking against Object 37000000000
+[INFO] PDC_SERVER[42]: Checking against Object 36000000001
+[INFO] PDC_SERVER[42]: Checking against Object 37000000001
+[INFO] PDC_SERVER[42]: Checking against Object 38000000000
+[INFO] PDC_SERVER[42]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[17]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[17]: Checking against Object 35000000000
+[INFO] PDC_SERVER[17]: Checking against Object 36000000000
+[INFO] PDC_SERVER[17]: Checking against Object 37000000000
+[INFO] PDC_SERVER[17]: Checking against Object 36000000001
+[INFO] PDC_SERVER[17]: Checking against Object 37000000001
+[INFO] PDC_SERVER[17]: Checking against Object 38000000000
+[INFO] PDC_SERVER[17]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[17]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[50]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[50]: Checking against Object 35000000000
+[INFO] PDC_SERVER[50]: Checking against Object 36000000000
+[INFO] PDC_SERVER[50]: Checking against Object 37000000000
+[INFO] PDC_SERVER[25]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[25]: Checking against Object 35000000000
+[INFO] PDC_SERVER[25]: Checking against Object 36000000000
+[INFO] PDC_SERVER[25]: Checking against Object 37000000000
+[INFO] PDC_SERVER[25]: Checking against Object 36000000001
+[INFO] PDC_SERVER[25]: Checking against Object 37000000001
+[INFO] PDC_SERVER[25]: Checking against Object 38000000000
+[INFO] PDC_SERVER[25]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[25]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[42]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[28]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[28]: Checking against Object 35000000000
+[INFO] PDC_SERVER[28]: Checking against Object 36000000000
+[INFO] PDC_SERVER[28]: Checking against Object 37000000000
+[INFO] PDC_SERVER[28]: Checking against Object 36000000001
+[INFO] PDC_SERVER[28]: Checking against Object 37000000001
+[INFO] PDC_SERVER[28]: Checking against Object 38000000000
+[INFO] PDC_SERVER[28]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[50]: Checking against Object 36000000001
+[INFO] PDC_SERVER[50]: Checking against Object 37000000001
+[INFO] PDC_SERVER[50]: Checking against Object 38000000000
+[INFO] PDC_SERVER[50]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[50]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[12]: Checking against Object 38000000000
+[INFO] PDC_SERVER[12]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[12]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[38]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[38]: Checking against Object 35000000000
+[INFO] PDC_SERVER[38]: Checking against Object 36000000000
+[INFO] PDC_SERVER[38]: Checking against Object 37000000000
+[INFO] PDC_SERVER[38]: Checking against Object 36000000001
+[INFO] PDC_SERVER[38]: Checking against Object 37000000001
+[INFO] PDC_SERVER[38]: Checking against Object 38000000000
+[INFO] PDC_SERVER[38]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[38]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[14]: Checking against Object 37000000001
+[INFO] PDC_SERVER[14]: Checking against Object 38000000000
+[INFO] PDC_SERVER[14]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[14]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[54]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[54]: Checking against Object 35000000000
+[INFO] PDC_SERVER[54]: Checking against Object 36000000000
+[INFO] PDC_SERVER[54]: Checking against Object 37000000000
+[INFO] PDC_SERVER[54]: Checking against Object 36000000001
+[INFO] PDC_SERVER[54]: Checking against Object 37000000001
+[INFO] PDC_SERVER[54]: Checking against Object 38000000000
+[INFO] PDC_SERVER[16]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[16]: Checking against Object 35000000000
+[INFO] PDC_SERVER[16]: Checking against Object 36000000000
+[INFO] PDC_SERVER[16]: Checking against Object 37000000000
+[INFO] PDC_SERVER[16]: Checking against Object 36000000001
+[INFO] PDC_SERVER[16]: Checking against Object 37000000001
+[INFO] PDC_SERVER[16]: Checking against Object 38000000000
+[INFO] PDC_SERVER[16]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[16]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[54]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[54]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[24]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[24]: Checking against Object 35000000000
+[INFO] PDC_SERVER[24]: Checking against Object 36000000000
+[INFO] PDC_SERVER[24]: Checking against Object 37000000000
+[INFO] PDC_SERVER[24]: Checking against Object 36000000001
+[INFO] PDC_SERVER[24]: Checking against Object 37000000001
+[INFO] PDC_SERVER[24]: Checking against Object 38000000000
+[INFO] PDC_SERVER[24]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[24]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[59]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[59]: Checking against Object 35000000000
+[INFO] PDC_SERVER[59]: Checking against Object 36000000000
+[INFO] PDC_SERVER[59]: Checking against Object 37000000000
+[INFO] PDC_SERVER[59]: Checking against Object 36000000001
+[INFO] PDC_SERVER[59]: Checking against Object 37000000001
+[INFO] PDC_SERVER[59]: Checking against Object 38000000000
+[INFO] PDC_SERVER[59]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[59]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[28]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[40]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[40]: Checking against Object 35000000000
+[INFO] PDC_SERVER[40]: Checking against Object 36000000000
+[INFO] PDC_SERVER[40]: Checking against Object 37000000000
+[INFO] PDC_SERVER[40]: Checking against Object 36000000001
+[INFO] PDC_SERVER[40]: Checking against Object 37000000001
+[INFO] PDC_SERVER[40]: Checking against Object 38000000000
+[INFO] PDC_SERVER[40]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[40]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[2]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[2]: Checking against Object 35000000000
+[INFO] PDC_SERVER[2]: Checking against Object 36000000000
+[INFO] PDC_SERVER[2]: Checking against Object 37000000000
+[INFO] PDC_SERVER[2]: Checking against Object 36000000001
+[INFO] PDC_SERVER[2]: Checking against Object 37000000001
+[INFO] PDC_SERVER[2]: Checking against Object 38000000000
+[INFO] PDC_SERVER[2]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[2]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[31]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[31]: Checking against Object 35000000000
+[INFO] PDC_SERVER[31]: Checking against Object 36000000000
+[INFO] PDC_SERVER[31]: Checking against Object 37000000000
+[INFO] PDC_SERVER[31]: Checking against Object 36000000001
+[INFO] PDC_SERVER[31]: Checking against Object 37000000001
+[INFO] PDC_SERVER[31]: Checking against Object 38000000000
+[INFO] PDC_SERVER[31]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[31]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[27]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[19]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[19]: Checking against Object 35000000000
+[INFO] PDC_SERVER[19]: Checking against Object 36000000000
+[INFO] PDC_SERVER[19]: Checking against Object 37000000000
+[INFO] PDC_SERVER[19]: Checking against Object 36000000001
+[INFO] PDC_SERVER[19]: Checking against Object 37000000001
+[INFO] PDC_SERVER[27]: Checking against Object 35000000000
+[INFO] PDC_SERVER[27]: Checking against Object 36000000000
+[INFO] PDC_SERVER[27]: Checking against Object 37000000000
+[INFO] PDC_SERVER[27]: Checking against Object 36000000001
+[INFO] PDC_SERVER[27]: Checking against Object 37000000001
+[INFO] PDC_SERVER[27]: Checking against Object 38000000000
+[INFO] PDC_SERVER[27]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[27]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[19]: Checking against Object 38000000000
+[INFO] PDC_SERVER[19]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[19]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[15]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[15]: Checking against Object 35000000000
+[INFO] PDC_SERVER[15]: Checking against Object 36000000000
+[INFO] PDC_SERVER[15]: Checking against Object 37000000000
+[INFO] PDC_SERVER[15]: Checking against Object 36000000001
+[INFO] PDC_SERVER[15]: Checking against Object 37000000001
+[INFO] PDC_SERVER[15]: Checking against Object 38000000000
+[INFO] PDC_SERVER[15]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[15]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[7]: Fetching region for obj_id=52000000000
+[INFO] PDC_SERVER[7]: Checking against Object 35000000000
+[INFO] PDC_SERVER[7]: Checking against Object 36000000000
+[INFO] PDC_SERVER[7]: Checking against Object 37000000000
+[INFO] PDC_SERVER[7]: Checking against Object 36000000001
+[INFO] PDC_SERVER[7]: Checking against Object 37000000001
+[INFO] PDC_SERVER[7]: Checking against Object 38000000000
+[INFO] PDC_SERVER[7]: Object 52000000000 NOT found in cache
+[INFO] PDC_SERVER[7]: Fetching region from server for obj_id=52000000000
+[INFO] PDC_SERVER[0]: Starting flush for obj_id 37000000002, ndim=1
+[12:51:12.747465] [WARNING] [pdc_server_region_cache.c:823] PDC_SERVER[0]: Region mapping lookup took 0.000000 s
+[12:51:12.747473] [WARNING] [pdc_server_region_cache.c:828] PDC_SERVER[0]: No region mapping found for obj_id 37000000002
+[12:51:12.758858] [WARNING] [pdc_server_region_cache.c:834] PDC_SERVER[0]: Flushed region via POSIX I/O in 0.011375 s
+[12:51:12.758873] [WARNING] [pdc_server_region_cache.c:850] PDC_SERVER[0]: [2026-12-02 12:51:12.758868] Flushed 4.00 / 4.00 MB to storage
+[INFO] PDC_SERVER[0]: Region flush iteration took 0.011415 s
+[INFO] PDC_SERVER[0]: Starting flush for obj_id 38000000001, ndim=1
+[12:51:12.765543] [WARNING] [pdc_server_region_cache.c:823] PDC_SERVER[0]: Region mapping lookup took 0.000000 s
+[12:51:12.765550] [WARNING] [pdc_server_region_cache.c:828] PDC_SERVER[0]: No region mapping found for obj_id 38000000001
+[12:51:12.775212] [WARNING] [pdc_server_region_cache.c:834] PDC_SERVER[0]: Flushed region via POSIX I/O in 0.009653 s
+[12:51:12.775224] [WARNING] [pdc_server_region_cache.c:850] PDC_SERVER[0]: [2026-12-02 12:51:12.775220] Flushed 4.00 / 4.00 MB to storage
+[INFO] PDC_SERVER[0]: Region flush iteration took 0.009687 s
+[INFO] PDC_SERVER[0]: Starting flush for obj_id 39000000000, ndim=1
+[12:51:12.871473] [WARNING] [pdc_server_region_cache.c:823] PDC_SERVER[0]: Region mapping lookup took 0.000000 s
+[12:51:12.871482] [WARNING] [pdc_server_region_cache.c:828] PDC_SERVER[0]: No region mapping found for obj_id 39000000000
+[12:51:12.913733] [WARNING] [pdc_server_region_cache.c:834] PDC_SERVER[0]: Flushed region via POSIX I/O in 0.042245 s
+[12:51:12.913755] [WARNING] [pdc_server_region_cache.c:850] PDC_SERVER[0]: [2026-12-02 12:51:12.913752] Flushed 4.00 / 4.00 MB to storage
+[INFO] PDC_SERVER[0]: Region flush iteration took 0.042287 s
+[INFO] PDC_SERVER[2]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[2]: Checking against Object 35000000000
+[INFO] PDC_SERVER[2]: Checking against Object 36000000000
+[INFO] PDC_SERVER[2]: Checking against Object 37000000000
+[INFO] PDC_SERVER[2]: Checking against Object 36000000001
+[INFO] PDC_SERVER[2]: Checking against Object 37000000001
+[INFO] PDC_SERVER[2]: Checking against Object 38000000000
+[INFO] PDC_SERVER[2]: Checking against Object 37000000002
+[INFO] PDC_SERVER[2]: Checking against Object 38000000001
+[INFO] PDC_SERVER[2]: Checking against Object 39000000000
+[INFO] PDC_SERVER[2]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[2]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[10]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[10]: Checking against Object 35000000000
+[INFO] PDC_SERVER[10]: Checking against Object 36000000000
+[INFO] PDC_SERVER[10]: Checking against Object 37000000000
+[INFO] PDC_SERVER[10]: Checking against Object 36000000001
+[INFO] PDC_SERVER[10]: Checking against Object 37000000001
+[INFO] PDC_SERVER[10]: Checking against Object 38000000000
+[INFO] PDC_SERVER[10]: Checking against Object 37000000002
+[INFO] PDC_SERVER[10]: Checking against Object 38000000001
+[INFO] PDC_SERVER[10]: Checking against Object 39000000000
+[INFO] PDC_SERVER[10]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[10]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[37]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[37]: Checking against Object 35000000000
+[INFO] PDC_SERVER[37]: Checking against Object 36000000000
+[INFO] PDC_SERVER[37]: Checking against Object 37000000000
+[INFO] PDC_SERVER[37]: Checking against Object 36000000001
+[INFO] PDC_SERVER[37]: Checking against Object 37000000001
+[INFO] PDC_SERVER[37]: Checking against Object 38000000000
+[INFO] PDC_SERVER[37]: Checking against Object 37000000002
+[INFO] PDC_SERVER[37]: Checking against Object 38000000001
+[INFO] PDC_SERVER[37]: Checking against Object 39000000000
+[INFO] PDC_SERVER[37]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[37]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[26]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[26]: Checking against Object 35000000000
+[INFO] PDC_SERVER[26]: Checking against Object 36000000000
+[INFO] PDC_SERVER[26]: Checking against Object 37000000000
+[INFO] PDC_SERVER[26]: Checking against Object 36000000001
+[INFO] PDC_SERVER[26]: Checking against Object 37000000001
+[INFO] PDC_SERVER[26]: Checking against Object 38000000000
+[INFO] PDC_SERVER[26]: Checking against Object 37000000002
+[INFO] PDC_SERVER[26]: Checking against Object 38000000001
+[INFO] PDC_SERVER[26]: Checking against Object 39000000000
+[INFO] PDC_SERVER[26]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[26]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[53]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[53]: Checking against Object 35000000000
+[INFO] PDC_SERVER[53]: Checking against Object 36000000000
+[INFO] PDC_SERVER[53]: Checking against Object 37000000000
+[INFO] PDC_SERVER[53]: Checking against Object 36000000001
+[INFO] PDC_SERVER[53]: Checking against Object 37000000001
+[INFO] PDC_SERVER[53]: Checking against Object 38000000000
+[INFO] PDC_SERVER[53]: Checking against Object 37000000002
+[INFO] PDC_SERVER[53]: Checking against Object 38000000001
+[INFO] PDC_SERVER[53]: Checking against Object 39000000000
+[INFO] PDC_SERVER[53]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[53]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[1]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[1]: Checking against Object 35000000000
+[INFO] PDC_SERVER[1]: Checking against Object 36000000000
+[INFO] PDC_SERVER[1]: Checking against Object 37000000000
+[INFO] PDC_SERVER[1]: Checking against Object 36000000001
+[INFO] PDC_SERVER[1]: Checking against Object 37000000001
+[INFO] PDC_SERVER[1]: Checking against Object 38000000000
+[INFO] PDC_SERVER[1]: Checking against Object 37000000002
+[INFO] PDC_SERVER[1]: Checking against Object 38000000001
+[INFO] PDC_SERVER[1]: Checking against Object 39000000000
+[INFO] PDC_SERVER[1]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[1]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[61]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[61]: Checking against Object 35000000000
+[INFO] PDC_SERVER[61]: Checking against Object 36000000000
+[INFO] PDC_SERVER[61]: Checking against Object 37000000000
+[INFO] PDC_SERVER[61]: Checking against Object 36000000001
+[INFO] PDC_SERVER[61]: Checking against Object 37000000001
+[INFO] PDC_SERVER[61]: Checking against Object 38000000000
+[INFO] PDC_SERVER[61]: Checking against Object 37000000002
+[INFO] PDC_SERVER[61]: Checking against Object 38000000001
+[INFO] PDC_SERVER[61]: Checking against Object 39000000000
+[INFO] PDC_SERVER[61]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[61]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[13]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[13]: Checking against Object 35000000000
+[INFO] PDC_SERVER[13]: Checking against Object 36000000000
+[INFO] PDC_SERVER[13]: Checking against Object 37000000000
+[INFO] PDC_SERVER[13]: Checking against Object 36000000001
+[INFO] PDC_SERVER[13]: Checking against Object 37000000001
+[INFO] PDC_SERVER[13]: Checking against Object 38000000000
+[INFO] PDC_SERVER[13]: Checking against Object 37000000002
+[INFO] PDC_SERVER[13]: Checking against Object 38000000001
+[INFO] PDC_SERVER[13]: Checking against Object 39000000000
+[INFO] PDC_SERVER[13]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[32]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[32]: Checking against Object 35000000000
+[INFO] PDC_SERVER[32]: Checking against Object 36000000000
+[INFO] PDC_SERVER[32]: Checking against Object 37000000000
+[INFO] PDC_SERVER[32]: Checking against Object 36000000001
+[INFO] PDC_SERVER[32]: Checking against Object 37000000001
+[INFO] PDC_SERVER[32]: Checking against Object 38000000000
+[INFO] PDC_SERVER[32]: Checking against Object 37000000002
+[INFO] PDC_SERVER[32]: Checking against Object 38000000001
+[INFO] PDC_SERVER[32]: Checking against Object 39000000000
+[INFO] PDC_SERVER[32]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[32]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[17]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[17]: Checking against Object 35000000000
+[INFO] PDC_SERVER[17]: Checking against Object 36000000000
+[INFO] PDC_SERVER[17]: Checking against Object 37000000000
+[INFO] PDC_SERVER[17]: Checking against Object 36000000001
+[INFO] PDC_SERVER[17]: Checking against Object 37000000001
+[INFO] PDC_SERVER[17]: Checking against Object 38000000000
+[INFO] PDC_SERVER[17]: Checking against Object 37000000002
+[INFO] PDC_SERVER[17]: Checking against Object 38000000001
+[INFO] PDC_SERVER[17]: Checking against Object 39000000000
+[INFO] PDC_SERVER[17]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[17]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[40]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[40]: Checking against Object 35000000000
+[INFO] PDC_SERVER[40]: Checking against Object 36000000000
+[INFO] PDC_SERVER[40]: Checking against Object 37000000000
+[INFO] PDC_SERVER[40]: Checking against Object 36000000001
+[INFO] PDC_SERVER[40]: Checking against Object 37000000001
+[INFO] PDC_SERVER[40]: Checking against Object 38000000000
+[INFO] PDC_SERVER[40]: Checking against Object 37000000002
+[INFO] PDC_SERVER[40]: Checking against Object 38000000001
+[INFO] PDC_SERVER[40]: Checking against Object 39000000000
+[INFO] PDC_SERVER[40]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[40]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[21]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[21]: Checking against Object 35000000000
+[INFO] PDC_SERVER[21]: Checking against Object 36000000000
+[INFO] PDC_SERVER[21]: Checking against Object 37000000000
+[INFO] PDC_SERVER[21]: Checking against Object 36000000001
+[INFO] PDC_SERVER[21]: Checking against Object 37000000001
+[INFO] PDC_SERVER[21]: Checking against Object 38000000000
+[INFO] PDC_SERVER[21]: Checking against Object 37000000002
+[INFO] PDC_SERVER[21]: Checking against Object 38000000001
+[INFO] PDC_SERVER[21]: Checking against Object 39000000000
+[INFO] PDC_SERVER[21]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[21]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[56]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[56]: Checking against Object 35000000000
+[INFO] PDC_SERVER[56]: Checking against Object 36000000000
+[INFO] PDC_SERVER[56]: Checking against Object 37000000000
+[INFO] PDC_SERVER[56]: Checking against Object 36000000001
+[INFO] PDC_SERVER[56]: Checking against Object 37000000001
+[INFO] PDC_SERVER[56]: Checking against Object 38000000000
+[INFO] PDC_SERVER[56]: Checking against Object 37000000002
+[INFO] PDC_SERVER[56]: Checking against Object 38000000001
+[INFO] PDC_SERVER[56]: Checking against Object 39000000000
+[INFO] PDC_SERVER[56]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[56]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[25]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[25]: Checking against Object 35000000000
+[INFO] PDC_SERVER[25]: Checking against Object 36000000000
+[INFO] PDC_SERVER[25]: Checking against Object 37000000000
+[INFO] PDC_SERVER[25]: Checking against Object 36000000001
+[INFO] PDC_SERVER[25]: Checking against Object 37000000001
+[INFO] PDC_SERVER[25]: Checking against Object 38000000000
+[INFO] PDC_SERVER[25]: Checking against Object 37000000002
+[INFO] PDC_SERVER[25]: Checking against Object 38000000001
+[INFO] PDC_SERVER[25]: Checking against Object 39000000000
+[INFO] PDC_SERVER[25]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[25]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[33]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[33]: Checking against Object 35000000000
+[INFO] PDC_SERVER[33]: Checking against Object 36000000000
+[INFO] PDC_SERVER[33]: Checking against Object 37000000000
+[INFO] PDC_SERVER[33]: Checking against Object 36000000001
+[INFO] PDC_SERVER[33]: Checking against Object 37000000001
+[INFO] PDC_SERVER[33]: Checking against Object 38000000000
+[INFO] PDC_SERVER[33]: Checking against Object 37000000002
+[INFO] PDC_SERVER[33]: Checking against Object 38000000001
+[INFO] PDC_SERVER[33]: Checking against Object 39000000000
+[INFO] PDC_SERVER[33]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[33]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[29]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[29]: Checking against Object 35000000000
+[INFO] PDC_SERVER[29]: Checking against Object 36000000000
+[INFO] PDC_SERVER[29]: Checking against Object 37000000000
+[INFO] PDC_SERVER[29]: Checking against Object 36000000001
+[INFO] PDC_SERVER[29]: Checking against Object 37000000001
+[INFO] PDC_SERVER[29]: Checking against Object 38000000000
+[INFO] PDC_SERVER[29]: Checking against Object 37000000002
+[INFO] PDC_SERVER[29]: Checking against Object 38000000001
+[INFO] PDC_SERVER[29]: Checking against Object 39000000000
+[INFO] PDC_SERVER[29]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[29]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[35]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[35]: Checking against Object 35000000000
+[INFO] PDC_SERVER[35]: Checking against Object 36000000000
+[INFO] PDC_SERVER[35]: Checking against Object 37000000000
+[INFO] PDC_SERVER[35]: Checking against Object 36000000001
+[INFO] PDC_SERVER[35]: Checking against Object 37000000001
+[INFO] PDC_SERVER[35]: Checking against Object 38000000000
+[INFO] PDC_SERVER[35]: Checking against Object 37000000002
+[INFO] PDC_SERVER[35]: Checking against Object 38000000001
+[INFO] PDC_SERVER[35]: Checking against Object 39000000000
+[INFO] PDC_SERVER[35]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[13]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[38]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[38]: Checking against Object 35000000000
+[INFO] PDC_SERVER[38]: Checking against Object 36000000000
+[INFO] PDC_SERVER[38]: Checking against Object 37000000000
+[INFO] PDC_SERVER[38]: Checking against Object 36000000001
+[INFO] PDC_SERVER[38]: Checking against Object 37000000001
+[INFO] PDC_SERVER[38]: Checking against Object 38000000000
+[INFO] PDC_SERVER[38]: Checking against Object 37000000002
+[INFO] PDC_SERVER[38]: Checking against Object 38000000001
+[INFO] PDC_SERVER[38]: Checking against Object 39000000000
+[INFO] PDC_SERVER[38]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[38]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[14]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[14]: Checking against Object 35000000000
+[INFO] PDC_SERVER[14]: Checking against Object 36000000000
+[INFO] PDC_SERVER[14]: Checking against Object 37000000000
+[INFO] PDC_SERVER[14]: Checking against Object 36000000001
+[INFO] PDC_SERVER[14]: Checking against Object 37000000001
+[INFO] PDC_SERVER[14]: Checking against Object 38000000000
+[INFO] PDC_SERVER[14]: Checking against Object 37000000002
+[INFO] PDC_SERVER[14]: Checking against Object 38000000001
+[INFO] PDC_SERVER[14]: Checking against Object 39000000000
+[INFO] PDC_SERVER[14]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[14]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[41]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[41]: Checking against Object 35000000000
+[INFO] PDC_SERVER[41]: Checking against Object 36000000000
+[INFO] PDC_SERVER[41]: Checking against Object 37000000000
+[INFO] PDC_SERVER[41]: Checking against Object 36000000001
+[INFO] PDC_SERVER[41]: Checking against Object 37000000001
+[INFO] PDC_SERVER[41]: Checking against Object 38000000000
+[INFO] PDC_SERVER[41]: Checking against Object 37000000002
+[INFO] PDC_SERVER[41]: Checking against Object 38000000001
+[INFO] PDC_SERVER[41]: Checking against Object 39000000000
+[INFO] PDC_SERVER[41]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[41]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[22]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[22]: Checking against Object 35000000000
+[INFO] PDC_SERVER[22]: Checking against Object 36000000000
+[INFO] PDC_SERVER[22]: Checking against Object 37000000000
+[INFO] PDC_SERVER[22]: Checking against Object 36000000001
+[INFO] PDC_SERVER[22]: Checking against Object 37000000001
+[INFO] PDC_SERVER[22]: Checking against Object 38000000000
+[INFO] PDC_SERVER[22]: Checking against Object 37000000002
+[INFO] PDC_SERVER[22]: Checking against Object 38000000001
+[INFO] PDC_SERVER[22]: Checking against Object 39000000000
+[INFO] PDC_SERVER[22]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[22]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[46]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[46]: Checking against Object 35000000000
+[INFO] PDC_SERVER[46]: Checking against Object 36000000000
+[INFO] PDC_SERVER[46]: Checking against Object 37000000000
+[INFO] PDC_SERVER[46]: Checking against Object 36000000001
+[INFO] PDC_SERVER[46]: Checking against Object 37000000001
+[INFO] PDC_SERVER[46]: Checking against Object 38000000000
+[INFO] PDC_SERVER[46]: Checking against Object 37000000002
+[INFO] PDC_SERVER[46]: Checking against Object 38000000001
+[INFO] PDC_SERVER[46]: Checking against Object 39000000000
+[INFO] PDC_SERVER[46]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[46]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[30]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[30]: Checking against Object 35000000000
+[INFO] PDC_SERVER[30]: Checking against Object 36000000000
+[INFO] PDC_SERVER[30]: Checking against Object 37000000000
+[INFO] PDC_SERVER[30]: Checking against Object 36000000001
+[INFO] PDC_SERVER[30]: Checking against Object 37000000001
+[INFO] PDC_SERVER[30]: Checking against Object 38000000000
+[INFO] PDC_SERVER[30]: Checking against Object 37000000002
+[INFO] PDC_SERVER[30]: Checking against Object 38000000001
+[INFO] PDC_SERVER[30]: Checking against Object 39000000000
+[INFO] PDC_SERVER[30]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[30]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[49]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[49]: Checking against Object 35000000000
+[INFO] PDC_SERVER[49]: Checking against Object 36000000000
+[INFO] PDC_SERVER[49]: Checking against Object 37000000000
+[INFO] PDC_SERVER[49]: Checking against Object 36000000001
+[INFO] PDC_SERVER[49]: Checking against Object 37000000001
+[INFO] PDC_SERVER[49]: Checking against Object 38000000000
+[INFO] PDC_SERVER[49]: Checking against Object 37000000002
+[INFO] PDC_SERVER[49]: Checking against Object 38000000001
+[INFO] PDC_SERVER[49]: Checking against Object 39000000000
+[INFO] PDC_SERVER[49]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[49]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[3]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[3]: Checking against Object 35000000000
+[INFO] PDC_SERVER[3]: Checking against Object 36000000000
+[INFO] PDC_SERVER[3]: Checking against Object 37000000000
+[INFO] PDC_SERVER[3]: Checking against Object 36000000001
+[INFO] PDC_SERVER[3]: Checking against Object 37000000001
+[INFO] PDC_SERVER[3]: Checking against Object 38000000000
+[INFO] PDC_SERVER[3]: Checking against Object 37000000002
+[INFO] PDC_SERVER[3]: Checking against Object 38000000001
+[INFO] PDC_SERVER[3]: Checking against Object 39000000000
+[INFO] PDC_SERVER[3]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[3]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[51]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[51]: Checking against Object 35000000000
+[INFO] PDC_SERVER[51]: Checking against Object 36000000000
+[INFO] PDC_SERVER[51]: Checking against Object 37000000000
+[INFO] PDC_SERVER[51]: Checking against Object 36000000001
+[INFO] PDC_SERVER[51]: Checking against Object 37000000001
+[INFO] PDC_SERVER[51]: Checking against Object 38000000000
+[INFO] PDC_SERVER[51]: Checking against Object 37000000002
+[INFO] PDC_SERVER[51]: Checking against Object 38000000001
+[INFO] PDC_SERVER[51]: Checking against Object 39000000000
+[INFO] PDC_SERVER[51]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[51]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[11]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[11]: Checking against Object 35000000000
+[INFO] PDC_SERVER[11]: Checking against Object 36000000000
+[INFO] PDC_SERVER[11]: Checking against Object 37000000000
+[INFO] PDC_SERVER[11]: Checking against Object 36000000001
+[INFO] PDC_SERVER[11]: Checking against Object 37000000001
+[INFO] PDC_SERVER[11]: Checking against Object 38000000000
+[INFO] PDC_SERVER[11]: Checking against Object 37000000002
+[INFO] PDC_SERVER[11]: Checking against Object 38000000001
+[INFO] PDC_SERVER[11]: Checking against Object 39000000000
+[INFO] PDC_SERVER[11]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[11]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[54]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[54]: Checking against Object 35000000000
+[INFO] PDC_SERVER[54]: Checking against Object 36000000000
+[INFO] PDC_SERVER[54]: Checking against Object 37000000000
+[INFO] PDC_SERVER[54]: Checking against Object 36000000001
+[INFO] PDC_SERVER[54]: Checking against Object 37000000001
+[INFO] PDC_SERVER[54]: Checking against Object 38000000000
+[INFO] PDC_SERVER[54]: Checking against Object 37000000002
+[INFO] PDC_SERVER[54]: Checking against Object 38000000001
+[INFO] PDC_SERVER[54]: Checking against Object 39000000000
+[INFO] PDC_SERVER[54]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[54]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[19]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[19]: Checking against Object 35000000000
+[INFO] PDC_SERVER[19]: Checking against Object 36000000000
+[INFO] PDC_SERVER[19]: Checking against Object 37000000000
+[INFO] PDC_SERVER[19]: Checking against Object 36000000001
+[INFO] PDC_SERVER[19]: Checking against Object 37000000001
+[INFO] PDC_SERVER[19]: Checking against Object 38000000000
+[INFO] PDC_SERVER[19]: Checking against Object 37000000002
+[INFO] PDC_SERVER[19]: Checking against Object 38000000001
+[INFO] PDC_SERVER[19]: Checking against Object 39000000000
+[INFO] PDC_SERVER[19]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[19]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[57]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[57]: Checking against Object 35000000000
+[INFO] PDC_SERVER[57]: Checking against Object 36000000000
+[INFO] PDC_SERVER[57]: Checking against Object 37000000000
+[INFO] PDC_SERVER[57]: Checking against Object 36000000001
+[INFO] PDC_SERVER[57]: Checking against Object 37000000001
+[INFO] PDC_SERVER[57]: Checking against Object 38000000000
+[INFO] PDC_SERVER[57]: Checking against Object 37000000002
+[INFO] PDC_SERVER[57]: Checking against Object 38000000001
+[INFO] PDC_SERVER[57]: Checking against Object 39000000000
+[INFO] PDC_SERVER[57]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[57]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[27]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[27]: Checking against Object 35000000000
+[INFO] PDC_SERVER[27]: Checking against Object 36000000000
+[INFO] PDC_SERVER[27]: Checking against Object 37000000000
+[INFO] PDC_SERVER[27]: Checking against Object 36000000001
+[INFO] PDC_SERVER[27]: Checking against Object 37000000001
+[INFO] PDC_SERVER[27]: Checking against Object 38000000000
+[INFO] PDC_SERVER[27]: Checking against Object 37000000002
+[INFO] PDC_SERVER[27]: Checking against Object 38000000001
+[INFO] PDC_SERVER[27]: Checking against Object 39000000000
+[INFO] PDC_SERVER[27]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[27]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[59]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[59]: Checking against Object 35000000000
+[INFO] PDC_SERVER[59]: Checking against Object 36000000000
+[INFO] PDC_SERVER[59]: Checking against Object 37000000000
+[INFO] PDC_SERVER[59]: Checking against Object 36000000001
+[INFO] PDC_SERVER[59]: Checking against Object 37000000001
+[INFO] PDC_SERVER[59]: Checking against Object 38000000000
+[INFO] PDC_SERVER[59]: Checking against Object 37000000002
+[INFO] PDC_SERVER[59]: Checking against Object 38000000001
+[INFO] PDC_SERVER[59]: Checking against Object 39000000000
+[INFO] PDC_SERVER[59]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[59]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[8]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[8]: Checking against Object 35000000000
+[INFO] PDC_SERVER[8]: Checking against Object 36000000000
+[INFO] PDC_SERVER[8]: Checking against Object 37000000000
+[INFO] PDC_SERVER[8]: Checking against Object 36000000001
+[INFO] PDC_SERVER[8]: Checking against Object 37000000001
+[INFO] PDC_SERVER[8]: Checking against Object 38000000000
+[INFO] PDC_SERVER[8]: Checking against Object 37000000002
+[INFO] PDC_SERVER[8]: Checking against Object 38000000001
+[INFO] PDC_SERVER[8]: Checking against Object 39000000000
+[INFO] PDC_SERVER[8]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[8]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[62]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[62]: Checking against Object 35000000000
+[INFO] PDC_SERVER[62]: Checking against Object 36000000000
+[INFO] PDC_SERVER[62]: Checking against Object 37000000000
+[INFO] PDC_SERVER[62]: Checking against Object 36000000001
+[INFO] PDC_SERVER[62]: Checking against Object 37000000001
+[INFO] PDC_SERVER[62]: Checking against Object 38000000000
+[INFO] PDC_SERVER[62]: Checking against Object 37000000002
+[INFO] PDC_SERVER[62]: Checking against Object 38000000001
+[INFO] PDC_SERVER[62]: Checking against Object 39000000000
+[INFO] PDC_SERVER[62]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[62]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[15]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[15]: Checking against Object 35000000000
+[INFO] PDC_SERVER[15]: Checking against Object 36000000000
+[INFO] PDC_SERVER[15]: Checking against Object 37000000000
+[INFO] PDC_SERVER[34]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[34]: Checking against Object 35000000000
+[INFO] PDC_SERVER[34]: Checking against Object 36000000000
+[INFO] PDC_SERVER[34]: Checking against Object 37000000000
+[INFO] PDC_SERVER[34]: Checking against Object 36000000001
+[INFO] PDC_SERVER[34]: Checking against Object 37000000001
+[INFO] PDC_SERVER[34]: Checking against Object 38000000000
+[INFO] PDC_SERVER[34]: Checking against Object 37000000002
+[INFO] PDC_SERVER[34]: Checking against Object 38000000001
+[INFO] PDC_SERVER[34]: Checking against Object 39000000000
+[INFO] PDC_SERVER[34]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[34]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[16]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[16]: Checking against Object 35000000000
+[INFO] PDC_SERVER[16]: Checking against Object 36000000000
+[INFO] PDC_SERVER[16]: Checking against Object 37000000000
+[INFO] PDC_SERVER[16]: Checking against Object 36000000001
+[INFO] PDC_SERVER[16]: Checking against Object 37000000001
+[INFO] PDC_SERVER[16]: Checking against Object 38000000000
+[INFO] PDC_SERVER[16]: Checking against Object 37000000002
+[INFO] PDC_SERVER[16]: Checking against Object 38000000001
+[INFO] PDC_SERVER[16]: Checking against Object 39000000000
+[INFO] PDC_SERVER[16]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[16]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[35]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[23]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[23]: Checking against Object 35000000000
+[INFO] PDC_SERVER[23]: Checking against Object 36000000000
+[INFO] PDC_SERVER[23]: Checking against Object 37000000000
+[INFO] PDC_SERVER[23]: Checking against Object 36000000001
+[INFO] PDC_SERVER[23]: Checking against Object 37000000001
+[INFO] PDC_SERVER[23]: Checking against Object 38000000000
+[INFO] PDC_SERVER[23]: Checking against Object 37000000002
+[INFO] PDC_SERVER[23]: Checking against Object 38000000001
+[INFO] PDC_SERVER[39]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[39]: Checking against Object 35000000000
+[INFO] PDC_SERVER[39]: Checking against Object 36000000000
+[INFO] PDC_SERVER[39]: Checking against Object 37000000000
+[INFO] PDC_SERVER[39]: Checking against Object 36000000001
+[INFO] PDC_SERVER[39]: Checking against Object 37000000001
+[INFO] PDC_SERVER[39]: Checking against Object 38000000000
+[INFO] PDC_SERVER[39]: Checking against Object 37000000002
+[INFO] PDC_SERVER[39]: Checking against Object 38000000001
+[INFO] PDC_SERVER[39]: Checking against Object 39000000000
+[INFO] PDC_SERVER[39]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[39]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[24]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[24]: Checking against Object 35000000000
+[INFO] PDC_SERVER[24]: Checking against Object 36000000000
+[INFO] PDC_SERVER[24]: Checking against Object 37000000000
+[INFO] PDC_SERVER[24]: Checking against Object 36000000001
+[INFO] PDC_SERVER[24]: Checking against Object 37000000001
+[INFO] PDC_SERVER[24]: Checking against Object 38000000000
+[INFO] PDC_SERVER[24]: Checking against Object 37000000002
+[INFO] PDC_SERVER[24]: Checking against Object 38000000001
+[INFO] PDC_SERVER[24]: Checking against Object 39000000000
+[INFO] PDC_SERVER[24]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[24]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[42]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[42]: Checking against Object 35000000000
+[INFO] PDC_SERVER[42]: Checking against Object 36000000000
+[INFO] PDC_SERVER[42]: Checking against Object 37000000000
+[INFO] PDC_SERVER[42]: Checking against Object 36000000001
+[INFO] PDC_SERVER[42]: Checking against Object 37000000001
+[INFO] PDC_SERVER[42]: Checking against Object 38000000000
+[INFO] PDC_SERVER[42]: Checking against Object 37000000002
+[INFO] PDC_SERVER[42]: Checking against Object 38000000001
+[INFO] PDC_SERVER[42]: Checking against Object 39000000000
+[INFO] PDC_SERVER[42]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[42]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[31]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[31]: Checking against Object 35000000000
+[INFO] PDC_SERVER[31]: Checking against Object 36000000000
+[INFO] PDC_SERVER[31]: Checking against Object 37000000000
+[INFO] PDC_SERVER[31]: Checking against Object 36000000001
+[INFO] PDC_SERVER[31]: Checking against Object 37000000001
+[INFO] PDC_SERVER[31]: Checking against Object 38000000000
+[INFO] PDC_SERVER[31]: Checking against Object 37000000002
+[INFO] PDC_SERVER[31]: Checking against Object 38000000001
+[INFO] PDC_SERVER[31]: Checking against Object 39000000000
+[INFO] PDC_SERVER[31]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[31]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[44]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[44]: Checking against Object 35000000000
+[INFO] PDC_SERVER[44]: Checking against Object 36000000000
+[INFO] PDC_SERVER[44]: Checking against Object 37000000000
+[INFO] PDC_SERVER[44]: Checking against Object 36000000001
+[INFO] PDC_SERVER[44]: Checking against Object 37000000001
+[INFO] PDC_SERVER[44]: Checking against Object 38000000000
+[INFO] PDC_SERVER[44]: Checking against Object 37000000002
+[INFO] PDC_SERVER[44]: Checking against Object 38000000001
+[INFO] PDC_SERVER[44]: Checking against Object 39000000000
+[INFO] PDC_SERVER[44]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[44]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[7]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[7]: Checking against Object 35000000000
+[INFO] PDC_SERVER[7]: Checking against Object 36000000000
+[INFO] PDC_SERVER[7]: Checking against Object 37000000000
+[INFO] PDC_SERVER[7]: Checking against Object 36000000001
+[INFO] PDC_SERVER[7]: Checking against Object 37000000001
+[INFO] PDC_SERVER[7]: Checking against Object 38000000000
+[INFO] PDC_SERVER[7]: Checking against Object 37000000002
+[INFO] PDC_SERVER[7]: Checking against Object 38000000001
+[INFO] PDC_SERVER[7]: Checking against Object 39000000000
+[INFO] PDC_SERVER[7]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[7]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[47]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[47]: Checking against Object 35000000000
+[INFO] PDC_SERVER[47]: Checking against Object 36000000000
+[INFO] PDC_SERVER[47]: Checking against Object 37000000000
+[INFO] PDC_SERVER[47]: Checking against Object 36000000001
+[INFO] PDC_SERVER[47]: Checking against Object 37000000001
+[INFO] PDC_SERVER[47]: Checking against Object 38000000000
+[INFO] PDC_SERVER[47]: Checking against Object 37000000002
+[INFO] PDC_SERVER[47]: Checking against Object 38000000001
+[INFO] PDC_SERVER[47]: Checking against Object 39000000000
+[INFO] PDC_SERVER[47]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[47]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[12]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[12]: Checking against Object 35000000000
+[INFO] PDC_SERVER[12]: Checking against Object 36000000000
+[INFO] PDC_SERVER[12]: Checking against Object 37000000000
+[INFO] PDC_SERVER[12]: Checking against Object 36000000001
+[INFO] PDC_SERVER[12]: Checking against Object 37000000001
+[INFO] PDC_SERVER[12]: Checking against Object 38000000000
+[INFO] PDC_SERVER[12]: Checking against Object 37000000002
+[INFO] PDC_SERVER[12]: Checking against Object 38000000001
+[INFO] PDC_SERVER[12]: Checking against Object 39000000000
+[INFO] PDC_SERVER[12]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[12]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[50]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[50]: Checking against Object 35000000000
+[INFO] PDC_SERVER[50]: Checking against Object 36000000000
+[INFO] PDC_SERVER[50]: Checking against Object 37000000000
+[INFO] PDC_SERVER[50]: Checking against Object 36000000001
+[INFO] PDC_SERVER[50]: Checking against Object 37000000001
+[INFO] PDC_SERVER[50]: Checking against Object 38000000000
+[INFO] PDC_SERVER[50]: Checking against Object 37000000002
+[INFO] PDC_SERVER[50]: Checking against Object 38000000001
+[INFO] PDC_SERVER[50]: Checking against Object 39000000000
+[INFO] PDC_SERVER[50]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[50]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[15]: Checking against Object 36000000001
+[INFO] PDC_SERVER[15]: Checking against Object 37000000001
+[INFO] PDC_SERVER[15]: Checking against Object 38000000000
+[INFO] PDC_SERVER[15]: Checking against Object 37000000002
+[INFO] PDC_SERVER[15]: Checking against Object 38000000001
+[INFO] PDC_SERVER[15]: Checking against Object 39000000000
+[INFO] PDC_SERVER[15]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[15]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[52]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[52]: Checking against Object 35000000000
+[INFO] PDC_SERVER[52]: Checking against Object 36000000000
+[INFO] PDC_SERVER[52]: Checking against Object 37000000000
+[INFO] PDC_SERVER[52]: Checking against Object 36000000001
+[INFO] PDC_SERVER[52]: Checking against Object 37000000001
+[INFO] PDC_SERVER[52]: Checking against Object 38000000000
+[INFO] PDC_SERVER[52]: Checking against Object 37000000002
+[INFO] PDC_SERVER[52]: Checking against Object 38000000001
+[INFO] PDC_SERVER[52]: Checking against Object 39000000000
+[INFO] PDC_SERVER[52]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[52]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[18]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[18]: Checking against Object 35000000000
+[INFO] PDC_SERVER[18]: Checking against Object 36000000000
+[INFO] PDC_SERVER[18]: Checking against Object 37000000000
+[INFO] PDC_SERVER[18]: Checking against Object 36000000001
+[INFO] PDC_SERVER[18]: Checking against Object 37000000001
+[INFO] PDC_SERVER[18]: Checking against Object 38000000000
+[INFO] PDC_SERVER[18]: Checking against Object 37000000002
+[INFO] PDC_SERVER[18]: Checking against Object 38000000001
+[INFO] PDC_SERVER[18]: Checking against Object 39000000000
+[INFO] PDC_SERVER[18]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[18]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[55]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[55]: Checking against Object 35000000000
+[INFO] PDC_SERVER[55]: Checking against Object 36000000000
+[INFO] PDC_SERVER[55]: Checking against Object 37000000000
+[INFO] PDC_SERVER[55]: Checking against Object 36000000001
+[INFO] PDC_SERVER[55]: Checking against Object 37000000001
+[INFO] PDC_SERVER[55]: Checking against Object 38000000000
+[INFO] PDC_SERVER[55]: Checking against Object 37000000002
+[INFO] PDC_SERVER[55]: Checking against Object 38000000001
+[INFO] PDC_SERVER[55]: Checking against Object 39000000000
+[INFO] PDC_SERVER[55]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[55]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[20]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[20]: Checking against Object 35000000000
+[INFO] PDC_SERVER[20]: Checking against Object 36000000000
+[INFO] PDC_SERVER[20]: Checking against Object 37000000000
+[INFO] PDC_SERVER[20]: Checking against Object 36000000001
+[INFO] PDC_SERVER[20]: Checking against Object 37000000001
+[INFO] PDC_SERVER[20]: Checking against Object 38000000000
+[INFO] PDC_SERVER[20]: Checking against Object 37000000002
+[INFO] PDC_SERVER[20]: Checking against Object 38000000001
+[INFO] PDC_SERVER[20]: Checking against Object 39000000000
+[INFO] PDC_SERVER[20]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[20]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[58]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[58]: Checking against Object 35000000000
+[INFO] PDC_SERVER[58]: Checking against Object 36000000000
+[INFO] PDC_SERVER[58]: Checking against Object 37000000000
+[INFO] PDC_SERVER[58]: Checking against Object 36000000001
+[INFO] PDC_SERVER[58]: Checking against Object 37000000001
+[INFO] PDC_SERVER[58]: Checking against Object 38000000000
+[INFO] PDC_SERVER[58]: Checking against Object 37000000002
+[INFO] PDC_SERVER[58]: Checking against Object 38000000001
+[INFO] PDC_SERVER[58]: Checking against Object 39000000000
+[INFO] PDC_SERVER[58]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[58]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[23]: Checking against Object 39000000000
+[INFO] PDC_SERVER[23]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[23]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[60]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[60]: Checking against Object 35000000000
+[INFO] PDC_SERVER[60]: Checking against Object 36000000000
+[INFO] PDC_SERVER[60]: Checking against Object 37000000000
+[INFO] PDC_SERVER[60]: Checking against Object 36000000001
+[INFO] PDC_SERVER[60]: Checking against Object 37000000001
+[INFO] PDC_SERVER[60]: Checking against Object 38000000000
+[INFO] PDC_SERVER[60]: Checking against Object 37000000002
+[INFO] PDC_SERVER[60]: Checking against Object 38000000001
+[INFO] PDC_SERVER[60]: Checking against Object 39000000000
+[INFO] PDC_SERVER[60]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[60]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[28]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[28]: Checking against Object 35000000000
+[INFO] PDC_SERVER[28]: Checking against Object 36000000000
+[INFO] PDC_SERVER[28]: Checking against Object 37000000000
+[INFO] PDC_SERVER[28]: Checking against Object 36000000001
+[INFO] PDC_SERVER[28]: Checking against Object 37000000001
+[INFO] PDC_SERVER[28]: Checking against Object 38000000000
+[INFO] PDC_SERVER[28]: Checking against Object 37000000002
+[INFO] PDC_SERVER[28]: Checking against Object 38000000001
+[INFO] PDC_SERVER[28]: Checking against Object 39000000000
+[INFO] PDC_SERVER[28]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[28]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[63]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[63]: Checking against Object 35000000000
+[INFO] PDC_SERVER[63]: Checking against Object 36000000000
+[INFO] PDC_SERVER[63]: Checking against Object 37000000000
+[INFO] PDC_SERVER[63]: Checking against Object 36000000001
+[INFO] PDC_SERVER[63]: Checking against Object 37000000001
+[INFO] PDC_SERVER[63]: Checking against Object 38000000000
+[INFO] PDC_SERVER[63]: Checking against Object 37000000002
+[INFO] PDC_SERVER[63]: Checking against Object 38000000001
+[INFO] PDC_SERVER[63]: Checking against Object 39000000000
+[INFO] PDC_SERVER[63]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[63]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[0]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[0]: Checking against Object 35000000000
+[INFO] PDC_SERVER[0]: Checking against Object 36000000000
+[INFO] PDC_SERVER[0]: Checking against Object 37000000000
+[INFO] PDC_SERVER[0]: Checking against Object 36000000001
+[INFO] PDC_SERVER[0]: Checking against Object 37000000001
+[INFO] PDC_SERVER[0]: Checking against Object 38000000000
+[INFO] PDC_SERVER[0]: Checking against Object 37000000002
+[INFO] PDC_SERVER[0]: Checking against Object 38000000001
+[INFO] PDC_SERVER[0]: Checking against Object 39000000000
+[INFO] PDC_SERVER[0]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[0]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[36]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[36]: Checking against Object 35000000000
+[INFO] PDC_SERVER[36]: Checking against Object 36000000000
+[INFO] PDC_SERVER[36]: Checking against Object 37000000000
+[INFO] PDC_SERVER[36]: Checking against Object 36000000001
+[INFO] PDC_SERVER[36]: Checking against Object 37000000001
+[INFO] PDC_SERVER[36]: Checking against Object 38000000000
+[INFO] PDC_SERVER[4]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[4]: Checking against Object 35000000000
+[INFO] PDC_SERVER[4]: Checking against Object 36000000000
+[INFO] PDC_SERVER[4]: Checking against Object 37000000000
+[INFO] PDC_SERVER[4]: Checking against Object 36000000001
+[INFO] PDC_SERVER[4]: Checking against Object 37000000001
+[INFO] PDC_SERVER[4]: Checking against Object 38000000000
+[INFO] PDC_SERVER[4]: Checking against Object 37000000002
+[INFO] PDC_SERVER[4]: Checking against Object 38000000001
+[INFO] PDC_SERVER[4]: Checking against Object 39000000000
+[INFO] PDC_SERVER[4]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[4]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[45]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[45]: Checking against Object 35000000000
+[INFO] PDC_SERVER[45]: Checking against Object 36000000000
+[INFO] PDC_SERVER[45]: Checking against Object 37000000000
+[INFO] PDC_SERVER[45]: Checking against Object 36000000001
+[INFO] PDC_SERVER[45]: Checking against Object 37000000001
+[INFO] PDC_SERVER[45]: Checking against Object 38000000000
+[INFO] PDC_SERVER[45]: Checking against Object 37000000002
+[INFO] PDC_SERVER[45]: Checking against Object 38000000001
+[INFO] PDC_SERVER[45]: Checking against Object 39000000000
+[INFO] PDC_SERVER[45]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[9]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[9]: Checking against Object 35000000000
+[INFO] PDC_SERVER[9]: Checking against Object 36000000000
+[INFO] PDC_SERVER[9]: Checking against Object 37000000000
+[INFO] PDC_SERVER[9]: Checking against Object 36000000001
+[INFO] PDC_SERVER[9]: Checking against Object 37000000001
+[INFO] PDC_SERVER[9]: Checking against Object 38000000000
+[INFO] PDC_SERVER[9]: Checking against Object 37000000002
+[INFO] PDC_SERVER[9]: Checking against Object 38000000001
+[INFO] PDC_SERVER[9]: Checking against Object 39000000000
+[INFO] PDC_SERVER[9]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[9]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[36]: Checking against Object 37000000002
+[INFO] PDC_SERVER[36]: Checking against Object 38000000001
+[INFO] PDC_SERVER[36]: Checking against Object 39000000000
+[INFO] PDC_SERVER[36]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[36]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[6]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[6]: Checking against Object 35000000000
+[INFO] PDC_SERVER[6]: Checking against Object 36000000000
+[INFO] PDC_SERVER[45]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[6]: Checking against Object 37000000000
+[INFO] PDC_SERVER[6]: Checking against Object 36000000001
+[INFO] PDC_SERVER[6]: Checking against Object 37000000001
+[INFO] PDC_SERVER[6]: Checking against Object 38000000000
+[INFO] PDC_SERVER[6]: Checking against Object 37000000002
+[INFO] PDC_SERVER[6]: Checking against Object 38000000001
+[INFO] PDC_SERVER[43]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[43]: Checking against Object 35000000000
+[INFO] PDC_SERVER[6]: Checking against Object 39000000000
+[INFO] PDC_SERVER[6]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[43]: Checking against Object 36000000000
+[INFO] PDC_SERVER[43]: Checking against Object 37000000000
+[INFO] PDC_SERVER[43]: Checking against Object 36000000001
+[INFO] PDC_SERVER[43]: Checking against Object 37000000001
+[INFO] PDC_SERVER[6]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[48]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[48]: Checking against Object 35000000000
+[INFO] PDC_SERVER[48]: Checking against Object 36000000000
+[INFO] PDC_SERVER[48]: Checking against Object 37000000000
+[INFO] PDC_SERVER[5]: Fetching region for obj_id=53000000000
+[INFO] PDC_SERVER[5]: Checking against Object 35000000000
+[INFO] PDC_SERVER[43]: Checking against Object 38000000000
+[INFO] PDC_SERVER[43]: Checking against Object 37000000002
+[INFO] PDC_SERVER[43]: Checking against Object 38000000001
+[INFO] PDC_SERVER[43]: Checking against Object 39000000000
+[INFO] PDC_SERVER[43]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[43]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[5]: Checking against Object 36000000000
+[INFO] PDC_SERVER[5]: Checking against Object 37000000000
+[INFO] PDC_SERVER[5]: Checking against Object 36000000001
+[INFO] PDC_SERVER[5]: Checking against Object 37000000001
+[INFO] PDC_SERVER[5]: Checking against Object 38000000000
+[INFO] PDC_SERVER[48]: Checking against Object 36000000001
+[INFO] PDC_SERVER[48]: Checking against Object 37000000001
+[INFO] PDC_SERVER[48]: Checking against Object 38000000000
+[INFO] PDC_SERVER[48]: Checking against Object 37000000002
+[INFO] PDC_SERVER[48]: Checking against Object 38000000001
+[INFO] PDC_SERVER[5]: Checking against Object 37000000002
+[INFO] PDC_SERVER[5]: Checking against Object 38000000001
+[INFO] PDC_SERVER[5]: Checking against Object 39000000000
+[INFO] PDC_SERVER[5]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[5]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[48]: Checking against Object 39000000000
+[INFO] PDC_SERVER[48]: Object 53000000000 NOT found in cache
+[INFO] PDC_SERVER[48]: Fetching region from server for obj_id=53000000000
+[INFO] PDC_SERVER[0]: Starting flush for obj_id 35000000000, ndim=1
+[INFO] PDC_SERVER[0]: Starting flush for obj_id 36000000000, ndim=1
+[INFO] PDC_SERVER[0]: Starting flush for obj_id 37000000000, ndim=1
+[INFO] PDC_SERVER[0]: Starting flush for obj_id 36000000001, ndim=1
+[INFO] PDC_SERVER[0]: Starting flush for obj_id 37000000001, ndim=1
+[INFO] PDC_SERVER[0]: Starting flush for obj_id 38000000000, ndim=1
+[INFO] PDC_SERVER[0]: Starting flush for obj_id 37000000002, ndim=1
+[INFO] PDC_SERVER[0]: Starting flush for obj_id 38000000001, ndim=1
+[INFO] PDC_SERVER[0]: Starting flush for obj_id 39000000000, ndim=1
+[INFO] PDC_SERVER[0]: Starting flush for obj_id 35000000000, ndim=1
+[INFO] PDC_SERVER[0]: Starting flush for obj_id 36000000000, ndim=1
+[INFO] PDC_SERVER[0]: Starting flush for obj_id 37000000000, ndim=1
+[INFO] PDC_SERVER[0]: Starting flush for obj_id 36000000001, ndim=1
+[INFO] PDC_SERVER[0]: Starting flush for obj_id 37000000001, ndim=1
+[INFO] PDC_SERVER[0]: Starting flush for obj_id 38000000000, ndim=1
+[INFO] PDC_SERVER[0]: Starting flush for obj_id 37000000002, ndim=1
+[INFO] PDC_SERVER[0]: Starting flush for obj_id 38000000001, ndim=1
+[INFO] PDC_SERVER[0]: Starting flush for obj_id 39000000000, ndim=1
+[12:51:17.958650] [WARNING] [pdc_server.c:1323] PDC_SERVER[0]: Checkpoint start
+[INFO] PDC_SERVER[0]: Checkpoint file [/pscratch/sd/n/nlewi26/pdc_test//0/metadata_checkpoint.0]
+[12:51:17.960709] [WARNING] [pdc_server.c:1536] PDC_SERVER[0]: Writing checkpoint transformations start
+[12:51:17.960719] [WARNING] [pdc_server.c:1718] PDC_SERVER[0]: Writing checkpoint transformations done
+[12:51:17.960725] [WARNING] [pdc_server.c:1721] PDC_SERVER[0]: Writing checkpoint region-analysis state start
+[12:51:17.960734] [WARNING] [pdc_server.c:1724] PDC_SERVER[0]: Writing checkpoint region-analysis state done
+[12:51:17.986560] [WARNING] [pdc_server.c:1761] PDC_SERVER[0]: Rank[ALL]: Total checkpoint time = 0.027904
+[12:51:17.986572] [WARNING] [pdc_server.c:1770] PDC_SERVER[0]: Checkpointing done
+[12:51:17.986594] [WARNING] [pdc_client_server_common.c:119] PDC_SERVER[0]: metric,rank0_avg_s/n,rank1_avg_s/n,rank2_avg_s/n,rank3_avg_s/n,rank4_avg_s/n,rank5_avg_s/n,rank6_avg_s/n,rank7_avg_s/n,rank8_avg_s/n,rank9_avg_s/n,rank10_avg_s/n,rank11_avg_s/n,rank12_avg_s/n,rank13_avg_s/n,rank14_avg_s/n,rank15_avg_s/n,rank16_avg_s/n,rank17_avg_s/n,rank18_avg_s/n,rank19_avg_s/n,rank20_avg_s/n,rank21_avg_s/n,rank22_avg_s/n,rank23_avg_s/n,rank24_avg_s/n,rank25_avg_s/n,rank26_avg_s/n,rank27_avg_s/n,rank28_avg_s/n,rank29_avg_s/n,rank30_avg_s/n,rank31_avg_s/n,rank32_avg_s/n,rank33_avg_s/n,rank34_avg_s/n,rank35_avg_s/n,rank36_avg_s/n,rank37_avg_s/n,rank38_avg_s/n,rank39_avg_s/n,rank40_avg_s/n,rank41_avg_s/n,rank42_avg_s/n,rank43_avg_s/n,rank44_avg_s/n,rank45_avg_s/n,rank46_avg_s/n,rank47_avg_s/n,rank48_avg_s/n,rank49_avg_s/n,rank50_avg_s/n,rank51_avg_s/n,rank52_avg_s/n,rank53_avg_s/n,rank54_avg_s/n,rank55_avg_s/n,rank56_avg_s/n,rank57_avg_s/n,rank58_avg_s/n,rank59_avg_s/n,rank60_avg_s/n,rank61_avg_s/n,rank62_avg_s/n,rank63_avg_s/n
+[12:51:17.986695] [WARNING] [pdc_client_server_common.c:144] PDC_SERVER[0]: compress,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0
+[12:51:17.986727] [WARNING] [pdc_client_server_common.c:144] PDC_SERVER[0]: decompress,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0
+[12:51:17.986761] [WARNING] [pdc_client_server_common.c:144] PDC_SERVER[0]: magnitude,0.010912/3,0.010479/3,0.009663/3,0.010084/3,0.011812/3,0.009987/3,0.009788/3,0.009677/3,0.009369/3,0.009400/3,0.009152/3,0.009164/3,0.009420/3,0.009072/3,0.009106/3,0.009271/3,0.009308/3,0.009149/3,0.009196/3,0.009077/3,0.009207/3,0.009034/3,0.009160/3,0.009099/3,0.009247/3,0.009181/3,0.009163/3,0.009121/3,0.009291/3,0.009006/3,0.008999/3,0.009061/3,0.012285/3,0.009824/3,0.009352/3,0.010014/3,0.011085/3,0.009834/3,0.009681/3,0.010447/3,0.009400/3,0.009279/3,0.009166/3,0.009123/3,0.009479/3,0.009267/3,0.009139/3,0.009161/3,0.009462/3,0.009319/3,0.009076/3,0.009137/3,0.009483/3,0.009128/3,0.009170/3,0.009213/3,0.009452/3,0.009219/3,0.009131/3,0.009132/3,0.009390/3,0.009066/3,0.009233/3,0.009142/3
+[12:51:17.986800] [WARNING] [pdc_client_server_common.c:144] PDC_SERVER[0]: posix_open,0.000584/24,0.000755/24,0.000722/24,0.000662/24,0.000907/24,0.000642/24,0.000609/24,0.000918/24,0.000861/24,0.000645/24,0.000697/24,0.000672/24,0.000865/24,0.000744/24,0.000750/24,0.001092/24,0.000868/24,0.000742/24,0.000833/24,0.000689/24,0.000863/24,0.000919/24,0.000989/24,0.000856/24,0.000754/24,0.000853/24,0.000717/24,0.000765/24,0.000803/24,0.000849/24,0.000734/24,0.000868/24,0.000818/24,0.000893/24,0.001290/24,0.001027/24,0.000853/24,0.000853/24,0.000827/24,0.000839/24,0.000954/24,0.001103/24,0.001457/24,0.000982/24,0.000917/24,0.000860/24,0.001000/24,0.000875/24,0.000910/24,0.001698/24,0.001037/24,0.001007/24,0.000913/24,0.001055/24,0.000975/24,0.000955/24,0.000776/24,0.001144/24,0.000960/24,0.000758/24,0.001070/24,0.000891/24,0.000778/24,0.000918/24
+[12:51:17.986830] [WARNING] [pdc_client_server_common.c:144] PDC_SERVER[0]: posix_close,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0,0.000000/0
+[12:51:17.986863] [WARNING] [pdc_client_server_common.c:144] PDC_SERVER[0]: posix_write,0.008728/12,0.008491/12,0.008286/12,0.008293/12,0.009514/12,0.008300/12,0.008198/12,0.008041/12,0.007941/12,0.007989/12,0.007750/12,0.007817/12,0.008058/12,0.007736/12,0.007695/12,0.007846/12,0.007609/12,0.007571/12,0.007780/12,0.007650/12,0.007729/12,0.007604/12,0.007939/12,0.007706/12,0.007739/12,0.008033/12,0.007803/12,0.007880/12,0.008217/12,0.008343/12,0.007750/12,0.007694/12,0.009466/12,0.008631/12,0.008358/12,0.008448/12,0.008996/12,0.008897/12,0.008238/12,0.009160/12,0.007782/12,0.008123/12,0.007750/12,0.008074/12,0.007914/12,0.007912/12,0.007670/12,0.007790/12,0.007872/12,0.007859/12,0.008044/12,0.008287/12,0.007746/12,0.007605/12,0.007572/12,0.007731/12,0.008131/12,0.007716/12,0.008080/12,0.007684/12,0.007779/12,0.007824/12,0.007604/12,0.008076/12
+[12:51:17.986935] [WARNING] [pdc_client_server_common.c:144] PDC_SERVER[0]: posix_read,0.003673/12,0.003221/12,0.003045/12,0.003157/12,0.003656/12,0.002762/12,0.003019/12,0.003006/12,0.002896/12,0.002886/12,0.002843/12,0.002770/12,0.002870/12,0.002744/12,0.002756/12,0.002888/12,0.002898/12,0.002776/12,0.002913/12,0.002798/12,0.002725/12,0.002646/12,0.002837/12,0.002711/12,0.002927/12,0.002743/12,0.002873/12,0.002811/12,0.002834/12,0.002708/12,0.002730/12,0.002798/12,0.003225/12,0.003380/12,0.002855/12,0.002813/12,0.003587/12,0.002926/12,0.003021/12,0.003192/12,0.002873/12,0.003063/12,0.002727/12,0.002705/12,0.003032/12,0.002766/12,0.002930/12,0.003016/12,0.002793/12,0.003059/12,0.002882/12,0.002667/12,0.003028/12,0.002952/12,0.002946/12,0.003010/12,0.003024/12,0.003039/12,0.002883/12,0.002676/12,0.003080/12,0.002929/12,0.002882/12,0.002989/12
