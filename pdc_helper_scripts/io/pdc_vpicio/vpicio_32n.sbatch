@@ -76,7 +76,7 @@ for SERVERS_PER_NODE in $SERVER_SWEEP; do
   export SERVER_TOTAL_TASKS=$((NUM_NODES * SERVERS_PER_NODE))
 
   echo "=== $(date +%T) ${SERVERS_PER_NODE} servers/node; job steps still running:"
-  squeue -h -s -j "$SLURM_JOB_ID" -o '%i %j %T %M'
+  squeue -h -s -j "$SLURM_JOB_ID" -o '%i %j %M'
 
   ./srun_server_vpicio_32n.sh
   ./srun_client_vpicio_32n.sh
